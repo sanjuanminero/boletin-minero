@@ -78,8 +78,13 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sin cambios esta semana."
           else
-            git commit -m "Datos: actualización semanal $(date +%F)"
-            git push
+            git commit -q -m "Datos: actualización semanal $(date +%F)"
+            # Si alguien subió algo a la rama durante la corrida, rebasear antes de pushear.
+            if ! OUT_GIT=$( { git pull -q --rebase -X theirs && git push -q; } 2>&1 ); then
+              echo "::error title=push::$(echo "$OUT_GIT" | tr '\n' ' ' | cut -c1-900)"
+              exit 1
+            fi
+            echo "::notice title=datos::Commit $(git rev-parse --short HEAD) publicado"
           fi
 
       - name: Avisar si el Boletín no se pudo leer
