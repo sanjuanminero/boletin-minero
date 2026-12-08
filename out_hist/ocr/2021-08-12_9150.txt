@@ -1,0 +1,231 @@
+Boletín Oficial
+
+EDICTOS DE MINAS
+
+EDICTO DE MENSURA
+Expediente N* 296.704-M-89
+El H. Consejo del Ministerio de Minería, comunica que se ha presentado Minera del Carmen
+
+S.A. Solicitando la Mensura de la Mina "LORE:NA V", en el Opto. De Iglesia -, la labor
+
+Legal se encuentra Graficada Catastralmente enlassiguientes coordenadas:
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICE x Y
+LL. 6.701.917,58 2.414.560,94
+
+PLANILLAS DE COORDENADAS GAUSS KRUGER PGA '94
+
+LABOR LEGAL X (NORTE) Y (ESTE)
+A 6.704.942,57 AL LIMITE INTERNACIONAL
+B 6.702.942,58 2.414.310,94
+[ 6.702.942,58 2.415.010,94
+D 6.702.942,58 2.415.010,94
+E 6.701.942,59 2.415.010,94
+F 6.701.942,59 2.415.410,94
+G 6.700.942,59 2.415.410,94
+H 6.700.942,59 2.414.410,94
+! 6.701.942,59 2.414.410,94
+J 6.701.942,59 2.413.432,24
+K 6.702.116,08 2.413.258,74
+L AL LIMITE INTERNACIONAL 2.413.099,21
+
+AREA COMPRENDIDA. 836,60 HAS.
+
+OBSERVACI ONES. Se registran las coordenadas de los vértices que
+conforman el perímetro de la mina de autos, se tienen presentes las
+coordenadas de 9 pertenencia consignada en Fs. 68/70, adjuntándose
+las mismas al límite Internacional, para este ajuste se utilizan como
+referencia los datos del límite aportados por el Instituto Geográfico
+Nacional (1.G.N.) Dichas coordenadas serán verificadas al momento de
+las operaciones de mensura se procederá a la registración definitiva.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE x Y VERTICE x Y
+Vi 6704942,5700| 2412310,9500 Vi 6704942,5700 | 2413310,9400
+v2 6704942,5700| 2413310,9400 VB 6704942,5700 | 2413310,9400
+va 6703942,5800| 2413310,9400 va 6703942,5800 | 2414310,9400
+v4 6703942,5800| 2412310,9500 _ V4 6703942,5800 2414310,9400
+
+San Juan, Jueves 12 de Agosto de 2021 Pág. 217.733
+
+Boletín Oficial
+
+SUPERFICIE. 100,00 HAS.
+
+SUPERFICIE. 100,00 HAS.
+
+PERTENENCIA 3
+
+PERTENENCIA 4
+Xx Y
+
+VERTICE x Y VERTICE
+Vi 6.703942,5800| 2.412310,9500| — V1 6703942,5800 | 2413310,9400
+V2 6.703942,5800| 2.413310,9400| — V2 6703942,5800 | 2414310,9400
+V3 6.702942,5800| 2413310,9400 Ne 6702942,5800 | 2414310,9400
+Vva4 6.702942,5800| 2412310,9500 v4 6702942,5800 | 2413310,9400
+
+SUPERFICIE. 100,00 HAS.
+
+SUPERFICIE. 100,00 HAS.
+
+PERTENENCIA 5 PERTENENCIA 6
+VERTICE Xx Y VERTICE x Y
+Vi 6702942,5800| 2414010,3400 Vi 6701942,5900 | 2414410,9400
+VD 6702942,5800| 2415010,9300 VF 6701942,5900 | 2415410,9300
+VE 6701942,5900| 2415010,3300 VG 6700942,5900 | 2415410,9300
+v4 6701942,5900| 2414010,3400 VH 6700942,5900 | 2414410,9400
+
+SUPERFICIE. 100,00 HAS.
+
+SUPERFICIE. 100,00 HAS
+
+SUPERFICIE. 92,95 HAS.
+
+SUPERFICIE. 80,26
+
+PERTENENCIA 7 PERTENENCIA 8
+VERTICE Xx Y VERTICE x Y
+Vi 6702942,5800| 2412929,3616| — VA 6704942,5745 | 2412128,0679
+V2 6702942,5800| 2414010,2400 6704942,5700 | 2412310,9500
+V3 6701942,5872| 2414010,9400 6702942,5800 | 2412310,9500
+VJ 6701942,5873| 2413432,2434 6703931,5707 | 2411816,4522
+VK 6702116,0298| 2413258,7981
+VL AL LIMITE 2413106,5794
+V7 AL LIMITE 2412929,8616
+
+PERTENENCIA 9
+
+SUPERFICIE. 63,40 HAS.
+
+Pág. 217.734
+
+San Juan, Jueves 12 de Agosto de 2021
+
+Boletín Oficial
+
+E DICTO DE MINA
+
+EXPTE. N” 296.782-N-90. -
+
+La Manifestación Registrada Catastralmente: Departamento de Iglesia, tomando como
+punto de referencia las coordenadas Y= 2.416.610,93 e X= 6.693.192,62 determinando así
+el lugar de extracción de muestras (LEM).
+
+PLANILLA DE COORDENADAS GAUSS KRUGER - POSGAR 94-
+
+VERTICES PLANAS X PLANAS Y
+L.E.M. 6.693.192,62 2.416.610,93
+vil 6.693.942,62 2.415.410,93
+v2 6.693.942,62 2.417.410,92
+v3 6.692.942,62 2.417.410,92
+va 6.692.942,62 2.417.910,92
+VS 6.685.942,65 2.417.910,92
+V6 6.685.942,65 | 2.416.910,92
+v7 6.686.942,65 2.416.910,92
+va 6.686.942,65 2.415.910,93
+v9 6.692.942,62 2.415.910,93
+v10 6.692.942,62 2.415.410,93
+
+SUPERFICIE: 1499,98 Has.
+Por Resolución N” 57-ST-21, se ordena la inscripción de un yacimiento de “ORO, PLATA
+Y COBRE”, en el Departamento “IGLESIA”, denominándola “EDELWEISS III” a
+nombre de “MINERA DEL CARMEN S.A. ”--——————======= ==
+Publíquese en el Boletín Oficial por tres (3) veces en el término de quince días y fijese
+cartel aviso en la puerta de la oficina, llamando por sesenta (60) días a quienes se
+consideren con derecho a deducir oposición, acredite el peticionante en el término de treinta
+(30) días haber efectuado la publicación ordenada------------------===========ececeee
+Fdo. Dra. Velia Barrera, Escribana de Minas, Ministerio de Minería.
+
+San Juan, 28 de Julio de 2.021. —
+
+N* 75.842 Agosto 05-12-19 $ 1.100.-
+Pág. 217.736 San Juan, Jueves 12 de Agosto de 2021
+
+
+Boletín Oficial
+
+E DICTO DE MINA '
+
+EXPTE. N” 296.781-N-90. -
+
+La Manifestación Registrada Catastralmente: Departamento de Iglesia, tomando como
+punto de referencia las coordenadas Y= 2.414.710,94 e X= 6.694.009,62 determinando así
+el lugar de extracción de muestras (LEM).
+
+PLANILLA DE COORDENADAS GAUSS KRUGER — POSGAR 94-
+VERTICES PLANAS X PLANAS Y
+L.E.M. 6.694.009,62 2.414.710,94
+v1 6.694.942,62 Hasta Interceptar El Limite
+v2 6.694.942,62 2.414.910,94
+V3 6.693.942,62 2.414.910,94
+va4 6.693.942,62 2.414.410,94
+VS 6.692.942,63 2.414.410,94
+V6 6.692.942,63 2.414.910,94
+v7 6.685.942,66 2.414.910,94
+NAS 6.685.942,66 Hasta Interceptar El Limite
+
+SUPERFICIE: 4528,63 Has.
+
+OBSERVACIONES. Se informa que la manifestación de Descubrimiento solicitada deberá
+respetar la manifestación LA FRONTERIZA, Expte. N* 2303-C-62.
+
+Por Resolución N” 56-ST-21, se ordena la inscripción de un yacimiento de “ORO, PLATA
+Y COBRE”, en el Departamento “IGLESIA”, denominándola “EDELWEISS II” a
+nombre de “MINERA DEL CARMEN S.A, ”---=———= ===
+Publíquese en el Boletín Oficial por tres (3) veces en el término de quince días y fijese
+cartel aviso en la puerta de la oficina, llamando por sesenta (60) días a quienes se
+consideren con derecho a deducir oposición, acredite el peticionante en el término de treinta
+(30) días haber efectuado la publicación ordenada--------------====================eeeeo
+Fdo. Dra. Velia Barrera, Escribana de Minas, Ministerio de Minería.
+
+San Juan, 28 de Julio de 2.021. —
+
+N* 75.843 Agosto 05-12-19 $ 1.200.-
+
+San Juan, Jueves 12 de Agosto de 2021 Pág. 217.737
+
+Boletín Oficial
+
+E DICTO
+
+DE MINA
+
+EXPTE. N” 296.793-C-90. -
+
+La Manifestación Registrada Catastralmente: Departamento de Iglesia, tomando como
+punto de referencia las coordenadas Y= 2.415.559,02 e X= 6.709.166,34 determinando así
+el lugar de extracción de muestras (LEM).
+
+PLANILLA DE COORDENADAS GAUSS KRUGER - POSGAR 94-
+VERTICES PLANAS X PLANAS Y
+L.E.M. 6.709.166,34 2.415.559,02
+Vi 6.713.942,57 Al Limite Internacional
+v2 6.713.942,53 2.415.110,94
+v3 6.711.942,55 2.415.110,94
+v4 6.711.942,54 2.416.910,93
+VS 6.707.942,56 2.416.910,93
+V6 6.707.942,56 Al Limite Internacional
+
+SUPERFICIE: 1257,22 Has.
+Por Resolución N* 55-ST-21, se ordena la inscripción de un yacimiento de “ORO, PLATA
+Y COBRE,”, en el Departamento “IGLESIA”, denominándola “TAMPA II” a nombre de
+
+“MINERA DEL CARMEN S.A.”.
+
+Publíquese en el Boletín Oficial por tres (3) veces en el término de quince días y fijese
+cartel aviso en la puerta de la oficina, llamando por sesenta (60) días a quienes se
+consideren con derecho a deducir oposición, acredite el peticionante en el término de treinta
+(30) días haber efectuado la publicación ordenada-------------------==-=============
+Fdo. Dra. Velia Barrera, Escribana de Minas, Ministerio de Minería.
+
+San Juan, 28 de Julio de 2.021. —
+
+N* 75.844 Agosto 05-12-19 $ 1.100.-
+
+Pág. 217.738
+
+San Juan, Jueves 12 de Agosto de 2021

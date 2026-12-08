@@ -1,0 +1,206 @@
+Boletín Oficial
+
+EDICTOS DE MINAS
+
+EDICTO DE MENSURA
+
+Expediente N* 583-R-95
+
+El Director de Minería comunica que se ha presentado Darío Becerra, Paz Eric Martín,
+
+solicitando la Mensura de la Mina LOS CRISOLES 3, en el Dpto. De Iglesia-
+
+ENCUENTRA EN LAS SIGUIENTES COORDENADAS..
+
+SE
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+VERTICE Xx Y
+LL. 6.708.600.00 2.434.300.00
+| COORDENADAS PERIMETRO MINA- GAUSS- KRUGER PGA 94 |
+VERTICE PLANA X | PLANA Y
+Vi 6.710.392.55 2.430.910.87
+v2 6.710.392.55 2.438.910.84
+v3 6.706.392.56 2.438.910.84
+v4 6.706.392.57 2.434.210.86
+V5 6.707.392.56 2.434.210.86
+VE 6.707.392.56 2.430.910.87
+
+PERTENENCIA 2
+
+Xx Y
+
+PERTENENCIA 1
+VERTICE DA Y VERTICE |
+1 6.708.680.07 | 2.430.910.87 1 6.708.680.07 2.431.910.87
+
+2 6.708.680.07 2.431.910.87 2 6.708.680.07 2.432.910.86
+3 6.707.680.07 | 2.431.910.87 3 6.707.680.07 | 2.432.910.86
+4 6.707.680.07 | 2.430.910.87 4 6.707.680.07 | 2.431.910.87
+SUPERFICIE. 100. HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 3 PERTENENCIA 4
+VERTICE Xx Y VERTICE Xx Y
+1 FET 2.432.910.86 1 6.708.680.07 | 2.433.910.86
+2 6.708.680.07 | 2.433.910.86 2 6.708.680.07 | 2.434.910.85
+3 6.707.680.07 | 2.433.910.86 3 6.707.680.07 | 2.434.910.65
+4 6.707.680.07 | 2.432.910.86 4 6.707.680.07 | 2.433.910.86
+SUPERFICIE. 100. HAS. SUPERFICIE. 100 HAS.
+
+1"
+
+San Juan, Jueves 03 de Septiembre de 2026
+
+7
+
+r
+
+T—
+
+%
+
+—
+
+Pág. 296.809
+
+VERTICE
+
+Boletín Oficial
+
+PERTENENCIA 5
+
+PERTENENCIA 6
+
+Xx | Y
+
+x
+
+6.708.680.07 | 2.434.910.85
+6.708.680.07 | 2.435.910.85
+6.707.680.07 | 2.435.910.85
+
+SUPERFICIE. 100. HAS.
+
+PERTENENCIA 7
+
+Y
+6.708.680.07 | 2.435.910.85 |
+6.708.680.07 |2.436.910.84 |
+6.707.680.07 | 2.436.910.84
+6.707.680.07 | 2.435.910.85 |
+SUPERFICIE. 100 HAS.
+
+PERTENENCIA 8
+
+VERTICE
+d
+
+DA Y
+6.708.680.07 | 2.436.910.84
+
+Nu: 6.707.680.07
+
+6.708.680.07 2.437.910.84
+2.437.910.84
+6.707.680.07 | 2.436.910.84
+
+EURTI 100. HAS.
+
+VERTICE Y
+
+6.708.680.07 | 2.437.910.84
+6.708.680.07 | 2.438.910.84
+6.707.680.07 | 2.438.910.84
+6.707.680.07 | 2.437.910.84
+
+SUPERFICIE. 100 HAS.
+
+| PERTENENCIA 9 PERTENENCIA 10
+VERTICE x Y VERTICE x Y
+1 6.707.680.07 | 2.430.910.87 1 6.707.680.07 | 2.434.389.01
+2 6.707.680.07 | 2.434.389.01 2 6.707.680.07 | 2.434.910.85
+3 6.707.392.56 | 2.434.389.01 3 6.706.680.07 | 2.434.910.85
+6.707.392.56 | 2.430.910.87 4 6.706.680.07 | 2.435.432.70
+_— _— 5 |6.706.392.57|2.435.432.70
+_ _ _ 6 6.706.392.57 | 2.434.210.86
+— — — 7 2.434.210.86
+_— _— _ 8 6.707.392.56 | 2.434.389.01
+SUPERFICIE. 100. HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 11 PERTENENCIA 12
+VERTICE x | Y Y
+1 6.707.680.07 |2.434.910.85 6.707.680.07 | 2.435.910.85
+2 6.707.680.07 | 2.435.910.85 6.707.680.07 | 2.436.910.84
+3 6.706.680.07 | 2.435.910.85 6.706.680.07 | 2.436.910.84
+mm 6.706.680.07 | 2.434.910.85 2.435.910.85
+
+SUPERFICIE. 100. HAS.
+
+UA
+
+Pág. 296.810
+
+San Juan, Jueves 03 de Septiembre de 2026
+
+Boletín Oficial
+
+4 6.706.680.07 | 2.436.910.84
+SUPERFICIE. 100. HAS.
+
+PERTENENCIA 15
+
+VERTICE Xx Y
+1 6.706.680.07 | 2.435.432.70
+
+— 2  |6.706.680.07| 2.438.910.84
+— 3 |6.706.392.56 | 2.438.910.84
+SUPERFICIE. 100. HAS.
+
+6.706.392.57 | 2.435.432.70
+
+AREA DE RECONOCIMIENTO 2869.98 Has.
+
+AREA DE PEDIDO DE MENSURA 1500.00 HAS.
+
+PERTENENCIA 13
+
+VERTICE| _X _l| Y  [|vVERTICE) XX | Y
+
+1 6.707.680.07 | 2.436.910.84 E 6.707.680.07
+
+2 6.707.680.07 | 2.437.910.84 6.707.680.07
+
+— 3 |6706.680.07|2.437.910.84| 3  |6.706.680.07 |2.438.910.84
+a |
+
+SUPERFICIE. 100 HAS.
+
+6.706.680.07 | 2.437.910.84
+
+OBSERVACIONES: Se informa que las coordenadas de los vértices que conforman
+el perímetro de la mina de autos, se tienen presente, las coordenadas de cada una
+de las 15 pertenencias consignadas en Fs. 153/159 las que verificadas en campo al
+momento de las operaciones de Mensura, para posteriormente procederse a la
+registración definitiva, conforme al Código de Minería y Código de procedimientos
+
+Mineros.
+
+Colindante. Cateo Expte. N* 112400672-23, Servidumbre de Antena Expte. N* 425-
+255-B-03, La Labor Legal denunciada a Fs. 158, se ubica dentro de la pertenencia
+
+N* 4.
+
+Por Resolución N* 75-DDM-2026, Ppublíquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, Llamando
+por 15 días Art. 84 del Código de Minería, Acredite la peticionante en el termino de
+
+30 días haber efectuado la publicación ordenada.
+
+San Juan
+
+San Juan, Jueves 03 de Septiembre de 2026
+
+Agosto del 2.026. -
+
+N” 18.288 Septiembre 01/03 $ 103.860.-
+
+Pág. 296.811

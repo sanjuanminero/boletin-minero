@@ -1,0 +1,361 @@
+BOS Boletín Oficial
+
+EDICTOS DE MINAS
+
+| EDICTO DE MINA
+EXPTE. N” 545.605-C-94. -
+La Manifestación Registrada Catastralmente: Departamento de Ullum tomando como punto
+de referencia las coordenadas Y= 2.504.147.55 X= 6.595.576.03 determinando, así el lugar
+de extracción de muestras (LEM).
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICES PLANAS X PLANAS Y
+
+LEM | 6.595.576.03 2.504.147.55
+v1 | 6.598.473.35 2.503.830.62
+v2 | 6.598.098.51 2.504.698.08
+v3 6.595.826.52 2.504.298.19
+v4 6.594.148.19 2.504.796.02
+NE 6.593.978.75 2.504.227.78
+VO 6.596.026.34 2.503.600.23 |
+
+SUPERFICIE REGISTRADA: 310.83 ha.
+
+OBSERVACIONES. Se da cumplimiento a la Res. N* 260-CM-2011, se cumple en
+informar, que la Manifestación de Descubrimiento solicitada se encuentra sobre el Cateo
+Expte. N* 339152-R-92.
+
+Por Resolución N* 41-DDM.-21 se ordena la inscripción de un yacimiento de “COBRE,
+PLOMO Y MOLIBDENO.”, en el Departamento de ULLUM, denominándola
+“SOLITARIO 1-4” a nombre de “GOLDEN MINING S.A. Y ALIAS RICARDO
+ROMERO.”.- Publíquese en el Boletín Oficial por tres (3) veces en el término de quince
+(15) días y fijese cartel aviso en la puerta de la oficina, llamando por sesenta (60) días a
+quienes se consideren con derecho a deducir oposición, acredite el peticionante en el
+término de treinta (30) días haber efectuado la publicación ordenada------------=-==-==========-
+
+San Juan, 14 de Febrero de 2.023. —
+
+Ser. M. Ferna dea "a
+e n 1 Llarena
+
+MINISTERIO DE MINERÍA
+
+N 83.106 Febrero 22/24 $ 1.200.-
+
+Pág. 245.542 San Juan, Miércoles 22 de Febrero de 2023
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 182.184-B-91.-
+
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+
+presentado Batías H. Atilio, Solicitando la Mensura de la Mina SORPRESA, en el
+
+Dpto. De Iglesia, se encuentra en las siguientes coordenadas:
+
+AREA DE RECONOCIMIENTO- PLANILLA D
+
+KRUGER PGA *94.
+
+E COORDENADAS - GAUSS
+
+TEN
+
+VERTICE PLANA X PLANA Y
+A 6.627.74290 — | 2.429.980.86
+B 6.627.742.90 2.430.980.86
+e 6.626.442.91 2.430.980.86
+D 6.626.442.91 2.430.680.86
+E 6.622.742.92 2.430.680.86
+F 6.622.742.92 2.429.680.86
+G 6.626.442.91 2.429.680.86
+H | 6.626.442.91 2.429.680.86
+
+“PLANILLA DE COORDENADAS - GAUSS KRUGER PGA 94.
+
+PERMANECIA 1 PERMANECIA 2
+VERTICE Xx Y VERTICE Xx Y
+A — |6.627.742.90|2.429.980.86 1 GOTO [20D
+— BB 16.627.742.90|2.430.980.86 2 — |6.626.743.00]2.430.980.86
+3 6.626.743.00 | 2.430.980.86 Cc |6.626.442.91 | 2.430.980.86
+4 — |6.626.743.00|2.429.980.86 D 6.626.442.91 | 2.430.680.86
+_ - _- 5 6.625.743.00 | 2.430.680.86
+" -- | -- 6 6.625.743.00 | 2.429.680.86
+_ - + - G 6.626.442.91 | 2.429.680.86
+-- -- H 6.626.442.91 | 2.429.980.86
+
+SUPERFICIE. 100 HAS.
+
+| SUPERFICIE. 100 HAS.
+
+San Juan, Miércoles 22 de Febrero de 2023 Pág. 245.543
+
+Pág. 245.544
+
+7
+PLANILLA DE COORDENADAS - GAUSS KRUGER PGA '94.
+PERMANECIA 3 PERTENENCIA 4 |
+VERTICE Xx Y — | VERTICE x Y
+1 6.625.743.00 | 2.429.680.86 1 6.624.743.00 | 2.429.680.86
+2 6.625.743.00 | 2.430.680.86| 2 6.624.743.00 | 2.430.680.86
+3 e 3 6.623.743.00 | 2.430.680.86
+4 6.624.743.00 | 2.429.680.86 4 6.623.743.00 | 2.429.680.86
+SUPERFICIE. 100 HAS. | SUPERFICIE. 100 HAS.
+PERMANECIA 5
+VERTICE Xx Y
+1 6.623.743.00 | 2.429.680.86
+2 6.623.743.00 | 2.430.680.86
+E 6.622.742.92 | 2.430.680.86
+F 6.622.742.92 | 2.429.680.86
+SUPERFICIE. 100 HAS.
+
+AREA COMPRENDIDA. 500 HAS. :
+OBSERVACIONES. Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de cada una de las
+5 pertenencias consignadas a fs. 110/112 y Labor 'Legal denunciada a fs. 100,
+Respectivamente, las que verificadas al momento de las operaciones de mensura, se
+procederá a la registración definitiva, conforme al Código de Minería y Código de
+procedimientos Mineros, Los colindante de autos son, los siguientes derechos
+mineros CATEO, Expte. N* 338.054-B-93, Manifestación de Descubrimiento
+1124000149-2020 (GAP), Manifestación de Descubrimiento 181.931-B-91
+(POPOSA), Manifestación de Descubrimiento 182.064898-B-91 (FERMIN).
+Manifestación de Descubrimiento 181.899-B-91 (POPOSA ID). Manifestación de
+Descubrimiento 339.139-B-93 (DORE).
+Por Res. N* 03-DDM-23, Art. 1*, Publíquese por tres veces en el termino de 15 días,
+Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante en el
+término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+derechos.
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería
+San Juan, 13 de Febrero del 2023
+
+i Escr. M. Femanda Llarena
+Escribana de Minas.
+MINISTERIO DE MINERÍA
+
+Boletín Oficial
+
+No 83.084 Febrero 17/23 $ 2.480.-
+
+San Juan, Miércoles 22 de Febrero de 2023
+
+Boletín Oficial 2BON
+
+EDICTO DE MENSURA
+
+Expediente N* 182.065-B-91.-
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+presentado Batías H. Atilio, Solicitando la Mensura de la Mina ABELARDO, en el
+
+Dpto. De Iglesia, se encuentra en las siguientes coordenadas:
+
+PLANILLA DE COORDENADAS - GAUSS KRUGER PGA *94.
+
+VERTICE PLANA X PLANA Y
+6.623.243.00 2.434.326.00
+
+OBSERVACIONES. Se registran la Labor legal denunciada a fs. 99/100, en la
+
+coordenada que antecede.
+
+Por Res. N* 04-DDM-23, Art. 1*, Publíquese por tres veces en el termino de 15 días,
+
+Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante en el
+
+término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+
+derechos.
+
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería
+San Juan, 13 de Febrero del 2023
+
+Escr. M, Femanda Llarena
+Escribana de Minas
+MINISTERIO DE MINERÍA
+
+No 83.085 Febrero 17/23 $ 920.-
+
+San Juan, Miércoles 22 de Febrero de 2023 Pág. 245.545
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N” 182.101-B-91.-
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+
+presentado Epitermal S.A. Solicitando la Mensura de la Mina ALFIL, en el Dpto. De
+
+Iglesia, se encuentra en las siguientes coordenadas:
+
+PLANILLA DE COORDENADAS - GAUSS KRUGER PGA *94.
+
+VERTICE PLANA X PLANA Y
+6.625.289.99 2.435.929.99
+
+PLANILLA DE COORDENADAS - GAUSS KRUGER PGA *94.
+
+PERMANECIA 1 PERMANECIA 2
+
+Y
+
+x Y x | y |
+
+A |6.628.642.90 2.435.680.85 1 6.627.642.90 | 2.435.680.83
+
+— Bo |6.628.642.90 | 2.436.680.83 2 6.627.642.90 | 2.436.680.82
+3
+
+6.627.642.90 | 2.436.680.83 3 6.626.642.90 | 2.436.680.82
+6.627.642.90 | 2.435.680.85 4 6.626.642.90 | 2.435.680.83
+
+SUPERFICIE. 100 HAS. SUPERFICIE. 100 HAS.
+
+PLANILLA DE COORDENADAS - GAUSS KRUGER PGA *94. ]
+PERMANECIA 3 PERTENENCIA 4
+VERTICE
+
+Y Y
+
+6.624.642.90 | 2.435.680.83
+SUPERFICIE. 100 HAS.
+
+6.623.642.92 | 2.435.680.83
+SUPERFICIE. 100 HAS.
+
+AREA COMPRENDIDA. 500 HAS.
+
+Pág. 245.546 San Juan, Miércoles 22 de Febrero de 2023
+
+Boletín Oficial ha
+
+7/0
+OBSERVACIONES. Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de cada una de las
+5 pertenencias consignadas a fs. 120/121 y Labor Legal denunciada a fs. 81,
+Respectivamente, las que verificadas al momento de las operaciones de mensura, se
+procederá a la registración definitiva, conforme al Código de Minería y Código de
+procedimientos Mineros, Los colindante de autos son, los siguientes derechos
+mineros Mina Expte. 1124444-B-18 (LODO II), Manifestación de Descubrimiento
+339.138-B-93 (AURO1), Manifestación de Descubrimiento 182.065-B-91
+(ABELARDO), Manifestación de Descubrimiento 181.898-B-91 (POPOSA), Cateos,
+33190-B92.
+Por Res. N* 06-DDM-23, Art. 1*, Publíquese por tres veces en el termino de 15 días,
+Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante en el
+término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+derechos.
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería
+San Juan, 13 de Febrero del 2023
+
+7"
+EéCr. M. Femanda Llarena
+Escribana de Minas
+MINISTERIO DE MINERÍA
+
+No 83.086 Febrero 17/23 $ 2.190.-
+
+San Juan, Miércoles 22 de Febrero de 2023 Pág. 245.547
+
+2504 Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 338.222-B-93.-
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+
+presentado Batías H. Atilio y Bastías H. Enrique, Solicitando la Mensura de la Mina
+
+VETA 1, en el Dpto. De Iglesia, se encuentra en las siguientes coordenadas:
+
+PLANILLA DE COORDENADAS - GAUSS KRUGER PGA 94,
+
+VERTICE PLANA X PLANA Y
+L.L. 6.622.442.92 2.432.760.85
+VERTICE PLANA X PLANA Y
+A 6.622.542.92 2.430.680.86
+B 6.622.542.92 2.432.680.85
+C 6.622.642.92 2.432.680.85
+D 6.622.642.92 2.433.680.85
+E 6.622.442.92 2.433.680.85
+F 6.622.442.92 2.434.680.84
+, G 6.620.442.93 2.434.680.84
+H 6.620.442.93 2.433.680.85
+I 6.621.642.93 2.433.680.85
+J 6.621.642.93 2.432.680.85 l
+K 6.621.542.93 2.432.680.85
+M 6.621.542.93 2.430.680.86
+
+e * A Pa y
+¡| ; e >
+
+n Escribana de Minas
+MINISTERIO DE MINERÍA
+
+Pág. 245.548 San Juan, Miércoles 22 de Febrero de 2023
+
+Boletín Oficial
+
+PLANILLA DE COORDENADAS - GAUSS KRUGER PGA *94.
+PERMANECIA 1 PERMANECIA 2
+Xx Y VERTICE Y
+
+6.621.442.93 | 2.433.680.85| E — |6.622.442.92|2.433.680.85
+
+6.621.442.93 | 2.434.680.84 | F 6.622.442.92 | 2.434.680.84
+6.620.442.93 | 2.434.680.84 3 6.621.442.93 | 2.434.680.84
+6.620.442.93 | 2.433.680.85 4 6.621.442.93 | 2.433.680.85
+
+SUPERFICIE. 100 HAS. 000M2 SUPERFICIE. 100 HAS. 000M2
+
+VERTICE
+
+PLANILLA DE COORDENADAS - GAUSS KRUGER PGA *94.
+PERTENENCIA 4
+VERTICE
+
+Cc 6.622.642.92 | 2.432.680.85 1 6.622.542.92 | 2.431.680.86
+DD 16.622.642.92|2.433.680.85 B— |6.622.542.92|2.432.680.85
+
+K | 6.621.542.93 | 2.432.680.85
+4 6.621.542.93 | 2.431.680.86
+SUPERFICIE. 100 HAS.000M2
+
+LU 6.621.642.93 | 2.433.680.85
+J 6.621.642.93 | 2.432.680.85
+SUPERFICIE. 100 HAS.000M2
+
+PERMANECIAS _ ]
+
+6.621.542.93 | 2.430.680.86
+SUPERFICIE. 100 HAS.000M2 |
+
+AREA COMPRENDIDA. 500 HAS.
+OBSERVACIONES. Se realiza la actualización de coordenadas e informe de
+petición de mensura que consta a fs. 62 del Expte. de autos, a fin de dar cumplimiento
+a lo dispuesto por la Resolución 260-CM-11 y lo solicitado por DRM y C. a fs. 147,
+además los colindantes a la mina de autos son los siguientes derechos. Expte. N*
+181899-B-91, POPOSA II, Expte. N* 182065-B-91, ABELARDO, Expte. N*
+339141-B-93, BROSA II, Expte. N* 339139-B-93, DORE, Cateos,
+1124000278/2020, 1124000631/2022.
+Por Res. N* 05-DDM-23, Art. 1*, Publíquese por tres veces en el termino de 15 días,
+Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante en el
+término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+derechos.
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería
+
+- San Juan, 13 de Febrero del 2023..
+
+Me Llarena
+
+Escribana de Minas
+NISTERIO DE MINERÍA
+
+N” 83.087 Febrero 17/23 $ 2.310.-
+San Juan, Miércoles 22 de Febrero de 2023 Pág. 245.549

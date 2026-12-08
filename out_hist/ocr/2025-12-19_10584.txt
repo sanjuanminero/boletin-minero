@@ -1,0 +1,582 @@
+Boletín Oficial
+
+EDICTOS DE MINAS
+
+EDICTO DE MENSURA
+
+EXPTE. N* 1124-305078-R-1988. —
+
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha presentado
+Minera Sud Argentina S.A., Solicitando la Mensura de la Mina GABRIELA, en el Dpto.
+
+Iglesia, se encuentra en las siguientes coordenadas:
+
+PLANILLA COORDENADAS GAUSS KRUGER PGA 94
+VERTICES x Y
+
+LL 6618318.00 2451031.00
+
+NOTA: la Labor Legal se encuentra dentro del área de reconocimiento, ubicada en la pertenencia N" 4 y
+se registra según las coordenadas antes puestas.
+
+COORDENADAS PERIMETRO MINA - GAUSS KRUGER - PGA "94
+
+VERTICES PLANAS X PLANAS Y
+VI 6618623.92 2450024.16
+
+v2 6618312.99 2451491.57
+
+NE 6618117.34 2451450.11
+2449982.70
+
+v4 6618428.27
+Nota: por convención el vértice A corresponde al esquinero superior-izquierdo (NO), y los siguientes en
+sentido horario
+
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE | Xx Y VERTICE | Xx Y
+1 | 6618623.92 | 2450024.16 1 6618561.74 | 2450317.64
+2 | 6618561.74 | 2450317.64 2 6618499.56 | 2450611.12
+3 6618366.08 | 2450276.18 3 6618303.90 | 2450569.66
+4 6618428.27 | 2449982.70 4 6618366.09 | 2450276.18
+SUPERFICIE 6 ha SUPERFICIE 6 ha
+PERTENENCIA 3 PERTENENCIA 4
+VERTICE Xx Y VERTICE a Y
+1 6618499.55 | 2450611.13 1 6618437.37 | 2450904.61
+2 6618237.37 | 2450904.61 z 6618375.18 | 2451198.09
+3 6618241.71 | 2450863.15 3 6618179.52 | 2451156.64
+4 6618303.91 | 2450569,67 4 6618241.73 | 2450863.15
+SUPERFICIE 6 ha 1 SUPERFICIE 6 ha
+
+San Juan, Viernes 19 de Diciembre de 2025
+
+Pág. 287.960
+
+Boletín Oficial
+
+| PERTENENCIA 5
+VERTICE Xx Y
+1 6618375.18 | 2451198.09
+
+6618312.99 | 2451491.57
+6618117.34 | 2451450.11
+6618179.52 | 2451156.64 |
+SUPERFICIE 6 ha
+
+AREA COMPRENDIDA.-.30,00 has.
+
+Observaciones: Se registran las coordenadas de los vértices que conforman el perímetro de
+la mina de autos. Se tienen presentes, las coordenadas de las 5 pertenencias consignadas en
+fs.250 y 250 vía.- respectivamente, las que, verificadas al momento de las operaciones de
+mensura, se procederá a la registración definitiva, conforme al Código de Minería y Código
+de Procedimientos Mineros.
+
+Gn |
+
+a
+
+Colindantes: Cateo Expediente N* , Manifestación de Descubrimiento Expediente N*
+1124-000167-S-2006 “CHITA 1V”, Manifestación de Descubrimiento Expediente N*1124-
+000062-2024“CUARENTA”. ////
+
+1111
+
+Por Res. N* -DDM-, Art. 1%, Publíquese por tres veces en el termino de 15 días, Cartel
+aviso en la puerta de la oficina, por quince días. Acrediten el peticiónate en el término de
+treinta (30) días de haber efectuado la publicación ordenada, bajo apercibimiento de tener
+por no presentado el pedido de mensura y caducar sus derechos.
+
+Fdo. Leandro Bazán Fernández, Director Despacho Minero, Ministerio de Minería
+
+San Juan, 14 de N bre del 2025.
+
+Eser, Vi. Florencia Beltrán
+E Enibana de Minas
+isterio de Minería
+
+N” 14.976 Diciembre 09-15-19 $ 69.120.-
+San Juan, Viernes 19 de Diciembre de 2025 Pág. 287.961
+
+Pág. 287.962
+
+Boletín Oficial
+
+EDICTO DE REQUERIMIENTO
+
+Expte. N” 1124-786-D-24.
+
+El Sr. Director de Despacho Minero del Ministerio de Minería, comunica en
+
+autos, que se ha presentado DEPROMINSA. s/ Servidumbre de Ocupación,
+
+en el Departamento de Iglesia, quedando graficada de la siguiente manera. —
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+VERTICE PLANA X PLANA Y
+A 6.853.857.34 2.449.070.11
+vz2 6.853.011.64 2.452.127.92
+v3 6.848.484.06 2.458.227.18
+va 6.837.799.64 2.459.861.68
+v5 6.833.499.75 2.463.070.11
+v6 6.829.677.86 2.466.952.45
+v7 6.827.560.04 2.469.712.79
+va 6.812.357.43 2.485.285.64
+
+v9
+
+6.792.063.81
+
+2.490.224.49
+
+v10
+
+6.759.889.11
+
+2.492.355.26
+
+1
+
+ZE] 6.788.389.13 2.494.838.12
+V12 6.784.389.11 | 2.495.122.07
+Vv13 6.782.131.32 —_ | 2.493.717.90
+vi4 6.780.575.47 | 2.493.854.83
+V15 6.780.551.68 2.493.814.27
+V16 2.493.672.67
+vi7 2.495.076.96
+V18 6.788.364.65 2.494.797.01
+v19 6.789.854.09 2.492.326.73
+V20 6.792.041.23 2.490.184.61
+V21 6.812.334.59 2.485.248.82
+V22 6.827.525.76 2.469.683.57
+V23 6.829.643.62 2.466.923.20
+
+6.833.470.45
+
+6.837.782.99
+
+2.463.035.87
+2.459.819.14
+
+San Juan, Viernes 19 de Diciembre de 2025
+
+Boletín Oficial
+
+6.848.460.26 2.458.186.85
+6.852.971.59 2.452.106.63
+
+6.853.812.72 2.449.063.02
+
+Superficie Registrada Total. 410.04 has.
+
+OBSERVACIONES. Se informa que la Servidumbre de autos, se
+encuentra dentro de los siguientes derechos Mineros. Cateo Expte. N*
+1124000383-18, Cateo Expte. N* 1124-000072-23, Cateo Expte. N*
+1124-000103-24, Cateo Expte. N* 1124-000369-21, Cateo Expte. N*
+1124-000366-21, Cateo Expte. N* 1124-203-C-17, Cateo Expte. N*
+1124-392-D-18, Cateo Expte. N* 1124-393-D-18, Cateo Expte. N*
+1124-000182-22, Cateo Expte. N* 1124-000110-24, Cateo Expte. N*
+338.231-M-93, Cateo Expte. N* 1124-237-D-19, Manifestacion de
+Descubrimiento Expte. N* 1124-000253-20, LOS SAPITOS |,
+Manifestacion de Descubrimiento Expte. N* 0615-C-96, LA BREA II,
+Manifestacion de Descubrimiento Expte. N* 1124000207-95,
+MERCEDES IX, Manifestacion de Descubrimiento Expte. N*
+1124000205-95, MERCEDES VII, Manifestacion de Descubrimiento
+Expte. N* 1124-321-D-18, JOSEMARIA 5, Manifestacion de
+Descubrimiento Expte. N* 1124-322-D-18, JOSEMARIA 4,
+Manifestacion de Descubrimiento Expte. N* 1124-284-D-14,
+JOSEMARIA 3, Manifestacion de Descubrimiento Expte. N* 66-C-01,
+BATIDERO |, Mina Pasma Expte. N* 157.265-S-73, VIRGEN DE
+FATIMA, Mina Pasma Expte. N* 157.264-S-73, SANTA TERESITA,
+Mina Pasma Expte. N* 157.262-S-73, SANTA MARIA, Mina Pasma
+Expte. N* 157.261-S-73, SANTA ENRIQUETA, Mina Pasma Expte. N*
+157.260-S-73, SANTA FILOMENA, Mina Pasma Expte. N* 157.253-S-
+73, SAN CARLOS, Mina Pasma Expte. N* 157.252-S-73, SAN
+MAURICIO, Mina Pasma Expte. N* 157.254-S-73, SANTA BARBARA,
+Mina Pasma Expte. N* 156.308-S-76, PORTEZUELO 4, Mina Pasma
+Expte. N*156.307-S-76, PORTEZUELO 3.
+
+Ademas se informa que la presente Servidumbre atraviesa los
+siguientes derechos Mineros, Servidumbre Expte. N* 425-000354-02
+CAMINO, servidumbre Expte. N* 1124-000638-24, OCUPACION,
+Servidumbre Expte. N* 1124-0000304-06, CAMINO, Servidumbre
+Expte. N* 1124314-D-18, CAMINO Y OCUPACION.
+
+San Juan, Viernes 19 de Diciembre de 2025 Pág. 287.963
+
+Boletín Oficial
+
+Por Resolución N% 109-DDM-2025, se ordena practíquese el
+requerimiento al propietario superficiales donde se ubica la
+Servidumbre de Camino solicitada en autos, identificado en el informe
+adjunto de D.G. y Catastro Parcela N.C. N* 17-90-690210, Poseedor
+Gobierno de la Provincia de San Juan CUIT N* 30-99901516-2,
+Ubicación Ruta Prov. 412 s/n, Parque Nacional San Guillermo, Dpto.
+Iglesia. No registra Inscripción de Dominio. Parcela N.C. N* 17-90-
+850200, Poseedor Lancaster William s/n Doc., Ubicación Ruta Prov.
+412 s/n, Dpto. Iglesia. No registra Inscripción de Dominio. Parcela
+N.C. N* 17-90-800250, Poseedor Lancaster William s/n Doc.,
+Ubicación Ruta Prov. 412 s/n, Dpto. Iglesia. No registra Inscripción de
+Dominio. Parcela N.C. N* 17-90-700350, Propietario Alonso Lidia Ines
+D.N.I.N* 10.222.899, Ubicación Ruta Prov. 412 s/n, Dpto. Iglesia.
+Inscripción de Dominio N* 50 F* 50 T* 10- Iglesia año 1992.
+Publíquese en el Boletín Oficial por dos veces en el término de diez
+(10) días. Acredite la solicitante en el termino de treinta (30) días
+haber efectuado la publicación ordenada, bajo apercibimiento de
+tenerla por desistida. -
+San Juan, 10 de Diciembre de 2.025. -
+
+N” 15.120 Diciembre 18-19 $ 68.760.-
+
+Pág. 287.964 San Juan, Viernes 19 de Diciembre de 2025
+
+Boletín Oficial
+
+EDICTO DE REQUERIMIENTO
+
+Expte. N” 1124-744-D-24.
+El Sr. Director de Despacho Minero del Ministerio de Minería, comunica en autos, que se
+ha presentado DEPROMINSA. s/ Servidumbre de Ocupación, en el Departamento de
+Iglesia, quedando graficada de la siguiente manera. —
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICE PLANA X PLANA Y
+
+v1 6.851.641.9200 2.444.660.8200
+v2 6.851.641.9200 2.444.670.8200
+
+v3 6.851.651.9200 2.444.670.8200
+va4 6.851.651.9200 2.445.860.8200
+VS 6.847.351.9400 2.445.860.8200
+Y6 6.847.351.9400 2.445.460.8200
+
+6.850.641.9200 2.445.460.8200
+
+v8 6.850.641.9200 2.444.660.8200
+
+Superficie. 252.7892 Hac.
+OBSERVACIONES, Teniendo en cuenta las coordenadas presentadas a fs. 6, se cumple en
+informar que se registra la Servidumbre según las coordenadas que anteceden, se aclara que
+dicha instalaciones sirven a las minas, JOSEMARIA 1, EXPTE. 414280-L-04,
+JOSEMARIA 2, EXPTE. N* 414281-L-04, JOSEMARIA 3, EXPTE. N* 1124-284-D-14,
+BATIDERO I, EXPTE. N* 425-066-C-01, BATIDERO II, EXPTE. N* 425-065-C-01,
+RIO BLANCO I, EXPTE. N* 520-347-D-99, VICUÑA 4, EXPTE. n* 520-447-B-99,
+NACIMIENTO 2, EXPTE. N* 1124-285-F-14, VICUÑA 3, EXPTE. n* 520-101-B-98,
+JOSEMARIA 4, EXPTE. N* 1124-322-D-18, JOSEMARIA 5, EXPTE. N* 1124-321-D-
+18, JOSEMARIA 6, EXPTE. N* 1124-034-D-22, JOSEMARIA 7, EXPTE. N* 1124-035-
+D-22, Queda registrado el pedido en las coordenadas que anteceden.
+Por Resolución N* 114-DDM-2025, se ordena practíquese el requerimiento a los
+propietario superficiales donde se ubica la servidumbre ocupación solicitada en autos,
+identificado en el informe adjunto de D.G. y Catastro Parcela NC N*. 17.90-690210,
+Poseedor, Gobierno de la Provincia de San Juan CUIT N* 30-99901516-2, Domicilio, Ruta
+Prov. 412 s/n, Parque Nacional San Guillermo, Dpto. Iglesia, No registra inscripción de
+Dominio. Parcela N.C.N* 17-90-850200, Poseedor, Lancaster William s/n Doc. Domicilio
+Ruta Prov. 412 s/n Dpto. Iglesia, No registra Inscripción de Dominio Publíquese en el
+Boletín Oficial por dos veces en el término de diez (10) días. Acredite la solicitante en el
+termino de treinta (30) días haber efectuado la publicación ordenada, bajo apercibimiento
+de tenerla por desistida. —
+Fdo. Dr. Leandro Bazan Fernández, Director de Despacho Minero, Ministerio de Minería
+San Juan, 16 de Diciembre de 2.025, -
+
+San Juan, Viernes 19 de Diciembre de 2025
+
+N* 15.121 Diciembre 18-19 $ 40.920.-
+Pág. 287.965
+
+Pág. 287.966
+
+EDICTO DE REQUERIMIENTO
+
+Expte. N” 1124-00091-D-25.
+El Sr. Director de Despacho Minero del Ministerio de Minería, comunica en
+
+autos, que se ha presentado DEPROMINSA. s/ Servidumbre de Ocupación,
+
+*Línea Eléctrica de Extra Alta Tensión) en el Departamento de lelesia,
+
+quedando graficada de la siguiente manera. —
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+SERVIDUMBRE. OCUPACION (Línea Eléctrica de Extra Alta Tensión)
+
+VERTICE PLANA X PLANA Y
+vi 6.779.992.75 2.494.084.50
+v2 ' 6.779.805.24 2.494.176.02
+v3 6.773.795.18 2.492.388.80
+va 6.770.562.24 2.492.968.46
+v5 6.767.902.38 2.492.226.30
+VE 6.766.187.26 2.492.071.15
+v7 6.763.318.32 2.491.607.48
+va 6.762.495.06 2.491.912.38
+v9 6.761.958.22 2.491.799.76
+v10 6.761.417.81 2.491.765.08
+v11 6.760.216.22 2.491.766.96
+v12 6.757.344.23
+
+v13 6.756.820.62 2.490.826.01
+v14 6.751.676.25 2.489.231.07
+v15 6.748.398.18 2.488.922.08
+v16 6.740.224.18 2.490.281.39
+v17 6.731.990.22 2.489.037.71
+v18 6.730.029.91 2.488.121.64
+v19 6.729.070.58 2.487.944.37
+v20 6.727.473.84 2.487.526.27
+v21 6.726.002.41 2.486.638.58
+v22 6.725.360.59 2.465.813.28
+v23 6.725.177.88 2.485.095.88
+v24 6.724.697.19 2.484.728.29
+
+Boletín Oficial
+
+San Juan, Viernes 19 de Diciembre de 2025
+
+Boletín Oficial
+
+v29
+
+v25 | 6.721.007.73 2.484.424.00
+Vv26 | 6.719.218.62 2.485.256.60
+v27 6.716.227.92 2.486.126.35
+v28 6.714.686.27 2.485.699.43
+
+6.713.327.05
+
+2.485.757.95
+
+6.712.100.56 2.485.724.60 — |
+V31 6.711.617.77 2.485.941.91
+V32 6.710.856.37 2.485.862.25
+V33 6.710.728.75 2.485.894.58
+Vv34 6.709.077.14 2.487.815.38
+V35 6.706.952.91 2.488.768.69
+V36 6.705.721.88 2.488.887.73
+6.702.824.07 2.490.024.17
+6.702.097.42 2.490.132.15
+6.700.264.83 2.490.118.09
+6.698.510.56 2.489.722.21
+6.697.722.38 2.489.901.09
+6.695.002.41 2.489.907.86
+V43 6.694.256.21 2.490.063.93
+Vv44 6.693.212.19 2.489.799.05
+6.691.466.67 2.489.745.22
+6.690.024.70 2.489.529.60
+6.671.318.37 2.490.155.21
+6.657.083.40 2.481.560.30
+6.642.522.26
+V50 6.626.792.70 2.473.906.68
+V51 6.626.824.61 2.473.798.30
+V52 6.642.539.80
+V53 6.657.097.37 2.481.447.00
+V54 6.671.345.75 2.490.047.28
+V55 6.690.027.84 2.489.420.46
+V56 6.691.478.13 2.489.636.74
+6.693.226.43 — | 2.489.690.66
+6.694.257.39 | 2.489.953.48
+6.694.990.10 | 2.489.799.27
+6.697.709.61 | 2.489.792.51
+
+UT
+
+San Juan, Viernes 19 de Diciembre de 2025
+
+Pág. 287.967
+
+di Boletín Oficial
+
+Ve1 6.698.510.52
+6.700.277.68 2.490.009.53
+
+V63 6.702.093.78 2.490.023.12 |
+6.702.796.08 2.489.918.38
+6.709.012.77 2.487.725.79
+
+V68 6.710.667.68 2.485.801.13
+
+v72 6.713.326.62 2.485.648.92
+
+V73 6.714.699.11 2.485.590.51
+
+v74 6.716.231.74 2.486.015.43
+
+V75 6.719.180.04 2.485.154.49
+
+V76 6.720.984.77 2.484.315.59
+
+V77 6.724.736.93 2.484.624.33
+2.485.033.16
+6.726.075.35 2.486.556.35
+2.487.424.58
+2.487.837.54
+
+v90 6.760.217.96 2.491.657.96
+6.761.972.32 2.491.691.53
+V93 6.762.484.40
+
+6.766.198.98 2.491.962.76
+II
+
+Pág. 287.968 San Juan, Viernes 19 de Diciembre de 2025
+
+Boletín Oficial
+
+V96 6.767.922.58 2.492.119.06
+v97 6.770.567.45 2.492.856.75
+Vv98 6.773.801.53 2.492.276.97
+| v99 6.779.795.60 2.494.059.43
+l v100 6.779.941.45 2.493.988.25
+
+Superficie Registrada Total. 1766.27 has.
+
+OBSERVACIONES. Se informa que la Servidumbre de autos, se
+encuentra dentro de los siguientes derechos Mineros. Cateo Expte. N*
+1124007-M-17, Cateo Expte. N* 1124-198-A-18, Cateo Expte. N*
+1124-000152-24, Cateo Expte. N* 1124-000489-22, Cateo Expte. N*
+1124-000466-23, Cateo Expte. N* 1124-269-C-06, Cateo Expte. N*
+1124-264-C-06, Cateo Expte. N* 1124-266-C-06, Cateo Expte. N*
+1124-000139-20, Cateo Expte. N* 1124-000124-24, Cateo Expte. N*
+0558-L-95, Cateo Expte. N* 1124-317-24, Cateo Expte. N* 1124-630-
+24, Cateo Expte. N* 1124-0628-24, Cateo Expte. N* 1124-569-22,
+Cateo Expte. N* 1124-314-V-19, Cateo Expte. N* 1124-300-23, Cateo
+Expte. N* 1124-0383-18, Manifestacion de Descubrimiento Expte. N*
+1124-309-B-10, SOL, Manifestacion de Descubrimiento Expte. N*
+0437-V-96, NELLY, Manifestacion de Descubrimiento Expte. N* 520-
+254-A-98, ANGUALASTO, Manifestacion de Descubrimiento Expte. N*
+128-1-03, CHINGUILLOS, Manifestacion de Descubrimiento Expte. N*
+1124-072-24, CARRIZALITO, Mina Expte. N" 296.975-B-89, EMILIO,
+Mina Expte. N* 2001-P-69, DIFUNTA CORREA, Además se informa
+que la presente servidumbre atraviesa los siguientes derechos
+Mineros, Servidumbre Expte. N* 425-354-2002, (CAMINO).
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+SERVIDUMBRE OCUPACION (ET CHAPARRO)
+
+VERTICE PLANA X PLANA Y
+vi | — 6.780.829.73 2.494.288.52
+V2 | 6.780.239.14 2.494.548.85
+[ V3 | 6.779.939.08 2.493.983.11
+v4 | 6.780.503.06 2.493.730.57
+
+San Juan, Viernes 19 de Diciembre de 2025
+
+Pág. 287.969
+
+a Boletín Oficial
+
+SUPERFICIE REGISTRADA TOTAL. 40.47 HAS.
+
+OBSERVACIONES. Se informa que la Servidumbre de autos, se
+encuentra dentro del Cateo Expte. N* 1124-000383-2018
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+SERVIDUMBRE OCUPACION (INGRESO ET CHAPARRO)
+
+VERTICE PLANA X PLANA Y
+V1 6.784.012.21 | 2.495.274.43
+V2 6.783.747.55 | 2.495.564.32
+VE) 6.783.314.37 | 2.495.519.77
+v4 6.782.726.14 2.495.049.63
+V5 6.781.795.39 2.494.782.55
+V6 6.781.310.35 2.494.928.10
+v7 6.780.804.34 2.494.299.32
+V8 6.780.827.62 2.494.289.07
+v9 6.781.317.62 2.494.902.68
+v10 6.781.795.28 2.494.757.01
+ZE 6.782.738.25 2.495.027.48
+V12 6.783.323.60 2.495.495.98
+v13 6.783.738.28 2.495.539.48
+v14 6.783.995.03 | 2.495.256.22 |
+
+SUPERFICIE REGISTRADA TOTAL. 9.23 HAS.
+
+OBSERVACIONES. Se informa que la Servidumbre de autos, se
+encuentra dentro de los siguientes derechos mineros, Cateo Expte. N*
+1124-00383-2018, Cateo Expte. N* 1124-000722-2023.
+
+HI
+
+Pág. 287.970 San Juan, Viernes 19 de Diciembre de 2025
+
+Boletín Oficial E
+
+Por Resolución N% 110-DDM-2025, se ordena practíquese el
+requerimiento al propietario superficiales donde se ubica la
+Servidumbre de Ocupación solicitada en autos, identificado en el
+informe adjunto de D.G. y Catastro Parcela N.C. N* 17-90-700300,
+Propietario Alonso Lidia Inés, D.N.I.N* 10.222.899, Ubicación Ruta
+Prov. 412 s/n, Dpto. Iglesia. Inscripción de Dominio N* 50 F* 50 T* 10-
+Iglesia año 1992.
+
+Publíquese en el Boletín Oficial por dos veces en el término de diez
+(10) días. Acredite la solicitante en el termino de treinta (30) días
+haber efectuado la publicación ordenada, bajo apercibimiento de
+tenerla por desistida. -
+
+San Juan, 11 de Diciembre de 2.025. -
+
+N” 15.122 Diciembre 18-19 $ 94.560.-
+
+San Juan, Viernes 19 de Diciembre de 2025 Pág. 287.971
+
+Pág. 287.972
+
+EDICTO DE REQUERIMIENTO
+BOLETIN OFICIAL DE LA PROVINCIA DE SAN JUAN
+
+Expte. N” 1124-186-A-23. -
+
+El Sr. Director de Despacho Minero del Ministerio de Minería, comunica
+en autos, que se ha presentado Aurora Mining S.A. - s/Servidumbre de
+Ocupacion, en el Dpto. de Calingasta, quedando registrada de la siguiente
+manera.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICE PLANA X PLANA Y
+
+1 6.598.851.9000 2.448.396.8100
+
+2 6.598.851.9000 2.448.435.5800
+
+3 6.598.782.3100 2.448.435.8000
+
+4 6.598.782.3100 2.448.396.8100
+
+Superficie Registrada. 027 Has.
+
+Observaciones. Se informa que el pedido tramitado en autos, Servirá a las
+manifestaciones, Santa Barbara I, Santa Barbara II y Santa Barbara, con
+expte. 1124210-2020, 1124211-2020 y 414715-A-2004, respectivamente y
+se encuentra totalmente comprendido en el siguiente derecho minero N*
+1124000449-2021, Naty.
+
+Por Resolución N* 82-DDM-25, Practíquese el requerimiento a los
+propietarios donde se ubica la servidumbre de Camino solicitada en autos,
+identificados en los informes adjuntos de D.G, y Catastro y R. de la
+Propiedad, a quienes se consideren con derecho a deducir oposición a la
+Servidumbre peticionada Parcela N.C.N* 16-20-800200, Propietario
+Estomonte S.A. s/n Doc., Ubicación Ruta Prov. 412 s/n Dpto. Calingasta-
+Dominio N* 827, F* 027, T* 9- Calingasta- Calingasta año 1980, Parcela
+N.C.N* 16-20-700300, Propietario National Lead Company S.A. s/n Doc.,
+Ubicación Ruta Prov. 412 s/n Dpto. Calingasta- Dominio N* 566, F* 166,
+T* 2- Calingasta- año 1952. Publíquese en el Boletín Oficial por Dos (2)
+veces en el espacio de Diez (10). Dentro de los 10 días siguientes al de la
+notificación deberán los propietarios hacer valer sus derechos. Acredite el
+peticionante en el término de 30 días haber efectuado la publicación
+ordenada. -
+
+Fdo. Prof. Roberto Ariel Villegas, Director Despacho Minero, Ministerio
+de Minería,
+
+San Juan, 15 de iembre de 2025
+
+: M. orencia Beltrán
+Escribana de Minas
+Ministerio de Mineria
+
+Boletín Oficial
+
+N” 15.068 Diciembre 18-19 $ 34.920.-
+
+San Juan, Viernes 19 de Diciembre de 2025

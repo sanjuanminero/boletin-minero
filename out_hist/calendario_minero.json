@@ -11352,5 +11352,397 @@
     "paginas": 60,
     "minas": true,
     "eventos": 1
+  },
+  {
+    "fecha": "2026-09-10",
+    "item_id": "10758",
+    "paginas": 40,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-09-14",
+    "item_id": "10759",
+    "paginas": 72,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-09-15",
+    "item_id": "10760",
+    "paginas": 32,
+    "minas": true,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-09-16",
+    "item_id": "10761",
+    "paginas": 44,
+    "minas": true,
+    "eventos": 2
+  },
+  {
+    "fecha": "2026-09-17",
+    "item_id": "10762",
+    "paginas": 52,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-09-18",
+    "item_id": "10763",
+    "paginas": 56,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-09-21",
+    "item_id": "10764",
+    "paginas": 64,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-09-22",
+    "item_id": "10765",
+    "paginas": 48,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-09-23",
+    "item_id": "10766",
+    "paginas": 80,
+    "minas": true,
+    "eventos": 2
+  },
+  {
+    "fecha": "2026-09-24",
+    "item_id": "10767",
+    "paginas": 72,
+    "minas": true,
+    "eventos": 3
+  },
+  {
+    "fecha": "2026-09-25",
+    "item_id": "10768",
+    "paginas": 52,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-09-28",
+    "item_id": "10769",
+    "paginas": 52,
+    "minas": true,
+    "eventos": 2
+  },
+  {
+    "fecha": "2026-09-29",
+    "item_id": "10770",
+    "paginas": 48,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-09-30",
+    "item_id": "10771",
+    "paginas": 56,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-01",
+    "item_id": "10772",
+    "paginas": 44,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-02",
+    "item_id": "10773",
+    "paginas": 76,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-05",
+    "item_id": "10774",
+    "paginas": 76,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-10-06",
+    "item_id": "10775",
+    "paginas": 52,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-10-07",
+    "item_id": "10776",
+    "paginas": 80,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-10-08",
+    "item_id": "10777",
+    "paginas": 76,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-10-09",
+    "item_id": "10778",
+    "paginas": 76,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-10-13",
+    "item_id": "10779",
+    "paginas": 56,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-14",
+    "item_id": "10780",
+    "paginas": 60,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-15",
+    "item_id": "10781",
+    "paginas": 64,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-16",
+    "item_id": "10782",
+    "paginas": 60,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-19",
+    "item_id": "10783",
+    "paginas": 52,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-20",
+    "item_id": "10784",
+    "paginas": 60,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-21",
+    "item_id": "10785",
+    "paginas": 32,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-22",
+    "item_id": "10786",
+    "paginas": 48,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-23",
+    "item_id": "10787",
+    "paginas": 64,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-26",
+    "item_id": "10788",
+    "paginas": 32,
+    "minas": true,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-27",
+    "item_id": "10789",
+    "paginas": 24,
+    "minas": true,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-28",
+    "item_id": "10790",
+    "paginas": 20,
+    "minas": true,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-10-29",
+    "item_id": "10791",
+    "paginas": 52,
+    "minas": true,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-02",
+    "item_id": "10793",
+    "paginas": 32,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-03",
+    "item_id": "10794",
+    "paginas": 100,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-04",
+    "item_id": "10795",
+    "paginas": 124,
+    "minas": true,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-05",
+    "item_id": "10796",
+    "paginas": 108,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-06",
+    "item_id": "10797",
+    "paginas": 68,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-11-10",
+    "item_id": "10798",
+    "paginas": 36,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-11-11",
+    "item_id": "10799",
+    "paginas": 68,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-11-12",
+    "item_id": "10800",
+    "paginas": 80,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-11-13",
+    "item_id": "10801",
+    "paginas": 92,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-11-16",
+    "item_id": "10802",
+    "paginas": 64,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-17",
+    "item_id": "10803",
+    "paginas": 40,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-18",
+    "item_id": "10804",
+    "paginas": 68,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-19",
+    "item_id": "10805",
+    "paginas": 52,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-20",
+    "item_id": "10806",
+    "paginas": 60,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-24",
+    "item_id": "10807",
+    "paginas": 80,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-25",
+    "item_id": "10808",
+    "paginas": 68,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-11-26",
+    "item_id": "10809",
+    "paginas": 60,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-11-27",
+    "item_id": "10810",
+    "paginas": 68,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-11-30",
+    "item_id": "10811",
+    "paginas": 84,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-12-01",
+    "item_id": "10812",
+    "paginas": 84,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-12-02",
+    "item_id": "10813",
+    "paginas": 96,
+    "minas": true,
+    "eventos": 2
+  },
+  {
+    "fecha": "2026-12-03",
+    "item_id": "10814",
+    "paginas": 80,
+    "minas": true,
+    "eventos": 1
   }
 ]

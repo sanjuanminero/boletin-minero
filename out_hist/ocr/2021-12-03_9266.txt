@@ -1,0 +1,570 @@
+Boletín Oficial
+
+EDICTOS DE MINAS
+EDICTO DE MENSURA
+
+Expediente N? 1124-422-1-12
+
+El Director de despacho Minero del Ministerio de Minería comunica que se ha presentado Desarrollo
+
+de Recursos S.A., solicitando Mensura de la mina “YANSOMINE 4”, de mineral de Oro, diseminado,
+
+en el Dpto. De Jachal; la Labor Legal se encuentra en las siguientes coordenadas X= 6.697.084,00 y
+
+Y=2.540.267,00, los vértices del área son los siguientes.
+
+PLANILLAS DE COORDENADAS GAUSS KRUGER PGA 94
+
+NOTA: Por convención el vértice V1 corresponde al esquinero superior izquierdo, los siguientes en sentido horario
+
+VERTICE Xx Y
+
+Lal. 6.697.084,00 2.540.267,00
+VERTICE x Y
+
+A 6.700.397,56 2.540.203,07
+
+B 6.700.397,56 2.545.910,37
+
+C 6.696.900,72 2.545.910,37
+
+D 6.696.900,72 2.540.178,80
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA-94
+
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE Xx Y VERTICE x Y
+A 6.700.397,56 | 2.540.203,07 1 6.700.397,56 | 2.541.203,97
+2 6.700.397,56 | 2.541.203,97 2 6.700.397,56 | 2.542.203,97
+
+3 6.699.397,56 | 2.541.203,97
+
+3 6.699.397,56 | 2.542.203,97
+
+4 6.699.397,61
+
+2.540.196,13
+
+4 6.699.397,56 | 2.541.203,97
+
+SUPERFICIE 100 HAS.
+
+SUPERFICIE. 100 HAS.
+
+PERTENENCIA 3
+
+PERTENENCIA 4
+
+VERTICE Xx
+
+Y
+
+VERTICE Xx
+
+Y
+
+1 6.700.397,56 | 2.542.203,97
+
+1 6.700.397,56 | 2.543.203,97
+
+2 6.700.397,56 | 2.543.203,97
+
+2 6.700.397,56 | 2.544.203,97
+
+3 6.699.397,56 | 2.543.203,97
+
+3 6.699.397,56 | 2.544.203,97
+
+4 6.699.397,56 | 2.542.203,97
+
+4 6.699.397,56 | 2.543.203,97
+
+SUPERFICIE 100 HAS.
+
+SUPERFICIE. 100 HAS.
+
+PERTENENCIA 5 PERTENENCIA 6
+VERTICE Xx Y VERTICE Xx Y
+1 6.700.397,56 | 2.544.203,97 1 6.700.397,56 | 2.545.203,97
+2 6.700.397,56 | 2.545.203,97 B 6.700.397,56 | 2.545.910,37
+3 6.699.397,56 | 2.545.203,97 3 6.698.981,92 | 2.545.910,37
+
+4 6.699.397,56 | 2.544.203,97
+
+4 6.698.981,92 | 2.545.203,97
+
+SUPERFICIE 100 HAS.
+
+SUPERFICIE. 100 HAS.
+
+Pág. 223.376
+
+San Juan, Viernes 03 de Diciembre de 2021
+
+Boletín Oficial
+
+PERTENENCIA 7 PERTENENCIA 8 —a
+VERTICE Xx Y VERTICE * Y
+1 6.699.397,61 | 2.540.196,13 1 6.699.397,56 | 2.541.203,97
+2 6.699.397,56 | 2.541.203,97 2 6.699.397,56 | 2.542.203,97
+3 6.698.397,56 | 2.541.203,97 3 6.698.397,56 | 2.542.203,97
+4 6.698.397,66 | 2.540.189,19 4 6.698.397,56 | 2.541.203,97
+SUPERFICIE 100 HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 9 PERTENENCIA 10
+VERTICE Xx Y VERTICE a Y
+1 6.699.397,56 | 2.542.203,97 1 6.699.397,56 | 2.543.203,97
+a 6.699.397,56 | 2.543.203,97 2 6.699.397,56 | 2.544.203,97
+3 6.698.397,56 | 2.543.203,97 3 6.698.397,56 | 2.544.203,97
+4 6.698.397,56 | 2.542.203,97 4 6.698.397,56 | 2.543.203,97
+SUPERFICIE 100 HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 11 PERTENENCIA 12
+VERTICE Y VERTICE x Y
+1 6.699.397,56 | 2.544.203,97 1 6.698.981,92 | 2.545.203,97
+2 6.699.397,56 | 2.545.203,97 2 6.698.981,92 | 2.545.910,37
+3 6.698.397,56 | 2.545.203,97 3 6.697.566,28 | 2.545.910,37
+4 6.698.397,56 | 2.544.203,97 4 6.697.566,28 | 2.545.203,97
+SUPERFICIE 100 HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 13 PERTENENCIA 14
+VERTICE x Y VERTICE x Y
+1 6.698.397,66 | 2.540.189,19 1 6.698.397,56 | 2.541.203,97
+2 6.698.397,56 | 2.541.203,97 2 6.698.397,56 | 2.542.203,97
+3 6.697.397,56 | 2.541.203,97 3 6.697.397,56 | 2.542.203,97
+4 6.697.397,56 | 2.540.189,19 4 6.697.397,56 | 2.541.203,97
+SUPERFICIE 100 HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 15 PERTENENCIA 16
+VERTICE a Y VERTICE x Y
+1 6.698.397,56 | 2.542.203,97 1 2.543.203,97
+2 6.698.397,56 | 2.543.203,97 2 2.544.203,97
+3 6.697.397,56 | 2.543.203,97 3 2.544.203,97
+4 6.697.397,56 | 2.542.203,97 4 2.543.203,97 |
+SUPERFICIE 100 HAS. SUPERFICIE. 100 HAS:-
+PERTENENCIA 17 PERTENENCIA 18
+VERTICE x Y VERTICE x Y
+1 6.698.397,56 | 2.544.203,97 1 6.697.397,56 | 2.540.182,25
+2 6.698.397,56 | 2.545.203,97 2 6.697.397,56 | 2.542.195,05
+3 6.697.397,56 | 2.545.203,97 S 6.696.900,72 | 2.542.195,05
+4 6.697.397,56 | 2.544.203,97 6.696.900,72 | 2.540.178,80
+SUPERFICIE 100 HAS. SUPERO 100 HAS.
+San Juan, Viernes 03 de Diciembre de 2021 Pág. 223.377
+
+l Boletín Oficial
+
+==
+PERTENENCIA 19 PERTENENCIA 20
+
+VERTICE Xx Y VERTICE Xx | Y
+1 6.697.397,56 | 2.542.195,05 1 6.697.397,56 | 2.544.207,72
+2 6.697.397,56 | 2 6.697.397,56 | 2.545.203,97
+3 6.696.900,72 | 3 6.697.566,28 | 2.545.203,97
+D Somone coma 4 6.697.566,28 | 2.545.910,37
+o =_ C 6.696.900,72 | 2.545.910,37
+_— _— | _ 6 6.696.900,72 | 2.544.207,72
+
+SUPERFICIE 100 HAS. SUPERFICIE. 96,51 HAS.
+
+AREA COMPRENDIDA: 2000 Has.
+
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos. Se tienen presentes las coordenadas de cada una de
+las 20 pertenencias consignadas en Fs. 62/68, las que verificadas al momento de las
+operaciones de mensura, se procederá a la registración definitiva, conforme al
+código de Minería y Código de procedimientos Mineros.
+
+Además los colindantes al Expte. de autos son los siguientes derechos Minero
+Expte.. N% 1341-1-05 (DURAZNO), 1315-1-05 (DURAZNO 1), 1124423-1-12
+(YANSOMINE 5) CATEO. 425267-M-2000.
+
+Por Resolución N* 127-DDM-2021, Publiquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, llamando
+por quince días (art. 84 del Código de Minas) a quienes se consideren con derecho a
+deducir oposición, Acredite la peticionante en el termino de 30 días haber efectuado
+la publicación ordenada. —
+
+N* 77.820 Diciembre 03-07-13 $ 4.100.-
+Pág. 223.378 San Juan, Viernes 03 de Diciembre de 2021
+
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 270.365-C-86
+El Secretario Técnico del Ministerio de Minería comunica que se ha presentado José Aníbal Samper,
+solicitando Mensura de la mina “Soberana D”, de mineral de Oro, Plata y Cobre diseminado, en el
+
+Dpto. De Iglesia; la Labor Legal se encuentra en las siguientes coordenadas X= 6.665.753,00 y Y=
+
+2.428.534,00, los vértices del área son los siguientes.
+
+PLANILLAS DE COORDENADAS GAUSS KRUGER PGA 94
+[ NOTA: Por convención el vértice V1 corresponde al esquinero superior izquierdo, los siguientes en sentido horario
+
+[ VERTICE Xx Y
+
+Ll. 6.665.753,00 2.428.534,00
+VERTICE Xx Y
+
+1 6.667.251,73 2.428.059,50
+
+2 6.667.251,73 2.429.059,50
+
+6 6.665.251,73 2.429.059,50
+
+5 6.665.251,73 2.428.059,50
+
+AREA COMPRENDIDA: 200 Has.
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de las 2
+pertenencia consignadas a Fs. 58/71, las que verificadas al momento de las
+operaciones de mensura, se procederá a la registración definitiva, conforme al
+Código de Minería y código de procedimientos Mineros.
+Además los colindantes al Expte. de autos, son los siguientes derechos Mineros
+cuyos N” de Expte. son 258.955-C-85 (AGUA BLANCA C), 258954-C-85 (AGUA
+BLANCA B), 1124323-1-17, (PUX-TU).
+Por Resolución N* 119-STM-2020, Publiquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, llamando
+por quince días (art. 84 del Código de Minas), a quienes se consideren con derecho
+a deducir oposición, Acredite la peticionante en el termino de 30 días haber
+efectuado la publicación ordenada. -
+
+San Juan, 25 de Octubre del 2.021. -
+
+San Juan, Viernes 03 de Diciembre de 2021 Pág. 223.379
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 258.957-C-85
+
+El Secretario Técnico del Ministerio de Minería comunica que se ha presentado JOSE ANIBAL
+
+SAMPER., solicitando Mensura de la mina “AGUA BLANCA E”, de mineral de Oro, Plata y Cobre
+
+diseminado, en el Dpto. De Iglesia; la Labor Legal se encuentra en las siguientes coordenadas X=
+
+6.662.251,00 y Y= 2.426.182,00, los vértices del área son los siguientes.
+
+PLANILLAS DE COORDENADAS GAUSS KRUGER PGA '94
+
+NOTA: Por convención el vértice V1 corresponde al esquinero superior izquierdo, los siguientes en sentido horario
+
+VERTICE x Y
+LL. 6.662.251,00 2.426.182,00
+VERTICE x Y
+A 6.663.162,75 2.425.680,88
+B 6.663.162,75 2.426.680,88
+C 6.661.162,75 2.426.680,88
+D 6.661.162,75 2.425.680,88
+
+AREA COMPRENDIDA: 200 Has.
+
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de las 2
+pertenencia consignadas a Fs. 55/61, las que verificadas al momento de las
+operaciones de mensura, se procederá a la registración definitiva, conforme al
+Código de Minería y código de procedimientos Mineros.
+
+Además los colindantes al Expte. De autos, son los siguientes derechos Mineros
+cuyos N* de Expte. Son 270808-C-86 (SOBERANA Q), 1124317-1-17(SAYANCA).
+Por Resolución N* 119-STM-2021, Publiquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, llamando
+por quince días (art. 84 del Código de Minas), a quienes se consideren con derecho
+a deducir oposición, Acredite la peticionante en el termino de 30 días haber
+efectuado la publicación ordenada. —
+
+FDO. Velia Barrera, Escribana Auxiliar, Ministerio de Minería.
+
+San Juan, 29 de Octubre del 2.021. -
+
+Pág. 223.380
+
+San Juan, Viernes 03 de Diciembre de 2021
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 270.800-C-86
+
+El Secretario Técnico del Ministerio de Minería comunica que se ha presentado José Aníbal Sampei
+
+solicitando Mensura de la mina “Soberana L”, de mineral de Oro, Plata y Cobre diseminado, en e
+
+Dpto. De Iglesia; la Labor Legal se encuentra en las siguientes coordenadas X= 6.671.608,00 y Y:
+
+2.425.115,00, los vértices del área son los siguientes.
+
+PLANILLAS DE COORDENADAS GAUSS KRUGER PGA '94
+
+NOTA: Por convención el vértice V1 corresponde al esquinero superior izquierdo, los siguientes en sentido horario
+
+VERTICE Xx Y
+Lab. 6.671.608,00 2.425.115,00
+VERTICE Xx Y
+A 6.673.293,50 2.425.565,00
+B 6.672.614,58 2.426.299,21
+[e] 6.672.228,71 2.425.942,40
+D 6.672.228,71 _ 2.425.443,42
+E 6.671.689,10 2.425.443,42
+E 6.671.146,16 2.424.941,37
+G 6.671.825,08 2.424.207,16
+
+AREA COMPRENDIDA: 186,54 Has.
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de las 2
+pertenencia consignadas a Fs. 97/99, las que verificadas al momento de las
+operaciones de mensura, se procederá a la registración definitiva, conforme al
+Código de Minería y código de procedimientos Mineros.
+Además los colindantes al Expte. de autos, son los siguientes derechos Mineros
+cuyos N” de Expte. son 296547-C-90 (SOBERANA A-6), 296207-C-89 (SOBERANA
+B-B), CATEO 1124525-L-12.
+Por Resolución N* 119-STM-2020, Publiquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, llamando
+por quince días (art. 84 del Código de Minas), a quienes se consideren con derecho
+a deducir oposición, Acredite la peticionante en el termino de 30 días haber
+efectuado la publicación ordenada. -
+
+San Juan, 25 de Octubre del 2.021. -
+
+San Juan, Viernes 03 de Diciembre de 2021
+
+Pág. 223.381
+
+Boletín Oficial
+
+EDICTO. DE MENSURA
+
+Expediente N* 270.366-C-86
+
+El Secretario Técnico del Ministerio de Minería comunica que se ha presentado José Aníbal Samper,
+
+solicitando Mensura de la mina “Soberana E”, de mineral de Oro, Plata y Cobre diseminado, en el
+
+Dpto. De Iglesia; la Labor Legal se encuentra en las siguientes coordenadas X= 6.664.263,00 y Y=
+
+2.429.676,00, los vértices del área son los siguientes.
+
+PLANILLAS DE COORDENADAS GAUSS KRUGER PGA "94
+
+LNOTA: Por convención el vértice V1 corresponde al esquinero superior izquierdo, los siguientes en sentido horario
+
+VERTICE Xx Y
+Leo 6.664.263,00 2.429.676,00
+VERTICE x Y
+1 6.665.251,75 2.429.059,50
+2 6.665.251,75 2.430.059,50
+6 6.663.251,75 2.430.059,50
+5 6.663.251,75 2.429.059,50
+
+AREA COMPRENDIDA: 200 Has.
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de las 2
+pertenencia consignadas a Fs. 98/100, las que verificadas al momento de las
+operaciones de mensura, se procederá a la registración definitiva, conforme al
+Código de Minería y código de procedimientos Mineros.
+Además los colindantes al Expte. de autos, son los siguientes derechos Mineros
+cuyos N* de Expte. son 270.807-C-86 (SOBERANA Q), 1124317-1-17 (SAYANCA),
+1124323-1-17, (PUX-TU).
+Por Resolución N* 118-STM-2020, Publiquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, llamando
+por quince días (art. 84 del Código de Minas), a quienes se consideren con derecho
+a deducir oposición, Acredite la peticionante en el termino de 30 días haber
+efectuado la publicación ordenada. -
+
+San Juan, 25 de Octubre del 2.021. -
+
+TEROL.
+
+Pág. 223.382
+
+San Juan, Viernes 03 de Diciembre de 2021
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-132-A-14
+El Secretario Técnico del Ministerio de Minería comunica que se ha presentado Argentina Minera
+S.A., solicitando Mensura de la mina “DORITA 10", de mineral de Oro, Plata y Cobre diseminado,
+en el Dpto. De Calingasta; la Labor Legal se encuentra en las siguientes coordenadas X=
+
+6.533.759,55 y Y=2.424.563,47, los vértices del área son los siguientes.
+
+| PLANILLAS DE COORDENADAS GAUSS KRUGER PGA *94
+
+[NOTA: Por convención el vértice V1 corresponde al esquinero superior izquierdo, los siguientes en sentido horario
+
+| VERTICE x Y
+| LL. 6.533.759,55 2.424.563,47
+VERTICE x Y
+1 6.537.230,55 2.422.517,63
+- 6.537.245,28 2.424.510,88
+17 6.534.423,29 2.424.510,88
+20 6.534.423,29 2.427.524,30
+| 51 6.529.561,61 2.427.524,30
+| 5 6.529.561,61 2.422.517,63
+
+AREA COMPRENDIDA: 2996,58 Has.
+
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos. Se tienen presentes las coordenadas de cada una de
+las 30 pertenencias consignadas en Fs. 63/73 y Labor Legal de fs. 63/73, las que
+verificadas al momento de las operaciones de mensura, se procederá a la
+registración definitiva, conforme al código de Minería y Código de procedimientos
+Mineros. Además los colindantes al Expte. de autos son los siguientes CATEOS
+414146-D-04, 414147-D-04, 546314-A-94 y las Manifestaciones Expte. N” 1124131-
+A-14 (DORITA 9), 1124319-1-17 (KITECK), 165-D-02 (DORIT 4) y 1124243-A-14
+(DORITA 12).
+
+Por Resolución N? 140-DDM-2021, Publiquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, llamando
+por quince días (art. 84 del Código de Minas) Según Dcto 456/97 del P.E.N., a
+quienes se consideren con derecho a deducir oposición, Acredite la peticionante en
+el termino de 30 días haber efectuado la publicación ordenada. —
+
+FDO. Velia Barrera, Escribana Auxiliar, Ministerio de Minería.
+
+San Juan, 10 de Noviembre del 2.021. -
+
+San Juan, Viernes 03 de Diciembre de 2021 Pág. 223.383
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-536-A-18
+
+El Secretario Técnico del Ministerio de Minería comunica que se ha presentado Argentina Minera
+S.A., solicitando Mensura de la mina “DORITA 20", de mineral de Oro, Plata y Cobre diseminado,
+en el Dpto. De Calingasta; la Labor Legal se encuentra en las siguientes coordenadas X=
+
+6.517.514,09 y Y= 2.421.557,05, los vértices del área son los siguientes.
+
+PLANILLAS DE COORDENADAS GAUSS KRUGER PGA 94
+
+NOTA: Por convención el vértice V1 corresponde al esquinero superior izquierdo, los siguientes en sentido horario
+
+VERTICE x Y
+Ll 6.517.514,09 2.421.557,05
+VERTICE Xx Y
+A | 6.519.783,35 2.419.831,89
+B 6.519.783,35 2.424.735,87
+[e] 6.513.484,37 2.424.735,87
+D 6.513.484,40 2.422.860,90
+E 6.516.343,36 2.422.860,88
+E —  6.516.343,36 2.419.831,89
+
+AREA COMPRENDIDA: 2223 Has.
+
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de las 23
+pertenencia consignadas a Fs. 47/52, las que verificadas al momento de las
+operaciones de mensura, se procederá a la registración definitiva, conforme al
+Código de Minería y código de procedimientos Mineros.
+
+Además los colindantes al Expte. De autos, son los siguientes derechos Mineros
+cuyos N* de Expte. Son 1124092-AC19 (FLORENCIA 11), 1124536-A-18 (DORITA
+20), 1124555-A-18 (DORITA 22), 1124151-M-14 (DORITA 11), CATEOS 414146-D-
+04, 414378-J-04, 414177-D-04. Al momento de la mensura, deberá respetar la mina
+PSMA Expte. 2567-C-68 (BUITRE)
+
+Por Resolución N* 134-STM-2021, Publiquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, llamando
+por quince días (art. 84 del Código de Minas), Según Dcto. 456/97 del P.E.N. a
+quienes se consideren con derecho a deducir oposición, Acredite la peticionante en
+el termino de 30 días haber efectuado la publicación ordenada. —
+
+FDO. Velia Barrera, Escribana Auxiliar, Ministerio de Minería.
+
+San Juan, 04 de Noviembre del 2.021. -
+
+Pág. 223.384 San Juan, Viernes 03 de Diciembre de 2021
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-296210-C-1989
+
+El Director de despacho Minero del Ministerio de Minería comunica que se ha presentado José
+Aníbal Samper, solicitando Mensura de la mina “SOBERANA E-E", de mineral de Oro, Plata y
+Cobre Diseminado , en el Dpto. IGLESIA; la Labor Legal se encuentra en las siguientes coordenadas
+
+X= 6668983 00 y Y= 2430628,00, los vértices del área son los siguientes.
+
+PLANILLAS DE COORDENADAS GAUSS KRUGER PGA “94
+
+[ VERTICE x Y
+tl 6668983,00 2430628.00
+NOTA: La Labor Legal se encuentra dentro del área de reconocimiento, ubicada en la pertenencia N* 1 y se registra según las
+coordenadas antes puestas
+VERTICE x Y
+L A 6669228.73 2430395.87
+| B 6669228.72 2432395.87
+C 6668228,73 le 2432395.87
+D 6668228.73 2432442.97
+E 6667251.73 2432442.97
+| F 6667251.73 2430395.87
+
+L
+NOTA: Por convención el vértice VA corresponde al esquinero superior izquierdo, y los siguientes en sentido horario
+
+Observaciones: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos. Se tienen presentes las coordenadas de las 4
+pertenencias consignadas en la petición de mensura y denuncio de Labor Legal de
+fs 86/92; las que verificadas al momento de las operaciones de mensura, se
+procederá a la registración definitiva, conforme al código de Minería y Código de
+Procedimientos Mineros.
+
+Además los colindantes al expediente de autos son los siguientes derechos minero
+cuyos números de expedientes son: 258954-C-1985 (AGUA BLANCA B), 296207-C-
+1989 (SOBERANA B-B), 258952-C-1985 (AGUA BLANCA), 296213-C-1989
+(SOBERANA H-H), 1124317-1-2017 (SAYANCA), Cateo 1124033-F-2017,
+Servidumbres: 1124402-S-2017 (SERVIDUMBRE DE CAMINO )
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA-94
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE x Y VERTICE Xx Y
+A 6669228.73  2430395.87 a 6669228.73 | 2431395.87
+2 6669228.73 | 2431395.87 B 6669228.72 | 2432395.87 |
+3 6668228.73 | 2431395.87 [o] 6668228.73 | 2432395.87
+| 4 6668228.73 | 2430395.87 | 4 6668228.73 | 2431395.87
+SUPERFICIE 100 HAS. SUPERFICIE. 100 HAS.
+
+San Juan, Viernes 03 de Diciembre de 2021 Pág. 223.385
+
+Y Boletín Oficial
+PERTENENCIA 3 PERTENENCIA 4
+
+VERTICE x Y VERTICE x Y
+
+1 6668228.73 | 2430395.87 q 6668228.73 | 2431419.42
+
+2 6668228.73 | 2431419.42 D 6668228.73 | 2432442.97
+
+3 6667251.73 | 2431419.42 E 6667251.73 | 2432442.97
+
+F 6667251.73 | 2430395.87 4 6667251.73 | 2431419.42
+SUPERFICIE 100 HAS. SUPERFICIE. 100 HAS.
+
+Por Resolución N? 120-DDM-2021, Publíquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, llamando
+por quince días (art. 84 del Código de Minas) a quienes se consideren con derecho a
+deducir oposición, Acredite la peticionante en el término de 30 días haber efectuado
+la publicación ordenada. —
+
+San Juan, 23 de Noviembre d
+
+GOMEZ
+GOBIEANE
+
+C.
+_NELIDA DI
+DECBANA MAJOR OE
+
+N* 77.104 Diciembre 02/06 $ 12.500.-
+
+San Juan, Viernes 03 de Diciembre de 2021
+
+Pág. 223.386

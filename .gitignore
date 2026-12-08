@@ -1,6 +1,9 @@
 # Cachés y datos pesados (no se necesitan para el sitio web)
 out_*/pdf/
 out_*/ocr/
+# ...salvo el caché OCR de la base histórica: la actualización semanal en la nube
+# (GitHub Actions) lo necesita para no re-bajar/re-OCR-ear 38 GB de PDFs.
+!out_hist/ocr/
 logs/
 *.log
 

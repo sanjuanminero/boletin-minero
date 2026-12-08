@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generado": "2026-09-11T07:15:18-03:00",
+    "generado": "2026-12-08T07:16:45-03:00",
     "desde": "2020-01-01",
-    "hasta": "2026-09-11",
+    "hasta": "2026-12-08",
     "datum": "posgar2007",
-    "n_ediciones": 1646,
-    "n_ediciones_con_minas": 800,
-    "n_expedientes": 836,
+    "n_ediciones": 1702,
+    "n_ediciones_con_minas": 830,
+    "n_expedientes": 853,
     "calendario": [
       {
         "fecha": "2020-01-02",
@@ -11361,6 +11361,398 @@
         "paginas": 60,
         "minas": true,
         "eventos": 1
+      },
+      {
+        "fecha": "2026-09-10",
+        "item_id": "10758",
+        "paginas": 40,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-09-14",
+        "item_id": "10759",
+        "paginas": 72,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-09-15",
+        "item_id": "10760",
+        "paginas": 32,
+        "minas": true,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-09-16",
+        "item_id": "10761",
+        "paginas": 44,
+        "minas": true,
+        "eventos": 2
+      },
+      {
+        "fecha": "2026-09-17",
+        "item_id": "10762",
+        "paginas": 52,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-09-18",
+        "item_id": "10763",
+        "paginas": 56,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-09-21",
+        "item_id": "10764",
+        "paginas": 64,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-09-22",
+        "item_id": "10765",
+        "paginas": 48,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-09-23",
+        "item_id": "10766",
+        "paginas": 80,
+        "minas": true,
+        "eventos": 2
+      },
+      {
+        "fecha": "2026-09-24",
+        "item_id": "10767",
+        "paginas": 72,
+        "minas": true,
+        "eventos": 3
+      },
+      {
+        "fecha": "2026-09-25",
+        "item_id": "10768",
+        "paginas": 52,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-09-28",
+        "item_id": "10769",
+        "paginas": 52,
+        "minas": true,
+        "eventos": 2
+      },
+      {
+        "fecha": "2026-09-29",
+        "item_id": "10770",
+        "paginas": 48,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-09-30",
+        "item_id": "10771",
+        "paginas": 56,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-01",
+        "item_id": "10772",
+        "paginas": 44,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-02",
+        "item_id": "10773",
+        "paginas": 76,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-05",
+        "item_id": "10774",
+        "paginas": 76,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-10-06",
+        "item_id": "10775",
+        "paginas": 52,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-10-07",
+        "item_id": "10776",
+        "paginas": 80,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-10-08",
+        "item_id": "10777",
+        "paginas": 76,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-10-09",
+        "item_id": "10778",
+        "paginas": 76,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-10-13",
+        "item_id": "10779",
+        "paginas": 56,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-14",
+        "item_id": "10780",
+        "paginas": 60,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-15",
+        "item_id": "10781",
+        "paginas": 64,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-16",
+        "item_id": "10782",
+        "paginas": 60,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-19",
+        "item_id": "10783",
+        "paginas": 52,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-20",
+        "item_id": "10784",
+        "paginas": 60,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-21",
+        "item_id": "10785",
+        "paginas": 32,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-22",
+        "item_id": "10786",
+        "paginas": 48,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-23",
+        "item_id": "10787",
+        "paginas": 64,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-26",
+        "item_id": "10788",
+        "paginas": 32,
+        "minas": true,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-27",
+        "item_id": "10789",
+        "paginas": 24,
+        "minas": true,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-28",
+        "item_id": "10790",
+        "paginas": 20,
+        "minas": true,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-10-29",
+        "item_id": "10791",
+        "paginas": 52,
+        "minas": true,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-02",
+        "item_id": "10793",
+        "paginas": 32,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-03",
+        "item_id": "10794",
+        "paginas": 100,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-04",
+        "item_id": "10795",
+        "paginas": 124,
+        "minas": true,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-05",
+        "item_id": "10796",
+        "paginas": 108,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-06",
+        "item_id": "10797",
+        "paginas": 68,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-11-10",
+        "item_id": "10798",
+        "paginas": 36,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-11-11",
+        "item_id": "10799",
+        "paginas": 68,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-11-12",
+        "item_id": "10800",
+        "paginas": 80,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-11-13",
+        "item_id": "10801",
+        "paginas": 92,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-11-16",
+        "item_id": "10802",
+        "paginas": 64,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-17",
+        "item_id": "10803",
+        "paginas": 40,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-18",
+        "item_id": "10804",
+        "paginas": 68,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-19",
+        "item_id": "10805",
+        "paginas": 52,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-20",
+        "item_id": "10806",
+        "paginas": 60,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-24",
+        "item_id": "10807",
+        "paginas": 80,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-25",
+        "item_id": "10808",
+        "paginas": 68,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-11-26",
+        "item_id": "10809",
+        "paginas": 60,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-11-27",
+        "item_id": "10810",
+        "paginas": 68,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-11-30",
+        "item_id": "10811",
+        "paginas": 84,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-12-01",
+        "item_id": "10812",
+        "paginas": 84,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-12-02",
+        "item_id": "10813",
+        "paginas": 96,
+        "minas": true,
+        "eventos": 2
+      },
+      {
+        "fecha": "2026-12-03",
+        "item_id": "10814",
+        "paginas": 80,
+        "minas": true,
+        "eventos": 1
       }
     ],
     "tipos": {
@@ -11375,13 +11767,13 @@
       "caducidad": "Caducidad",
       "otro": "Otro / sin clasificar"
     },
-    "catastro_features": 7039,
+    "catastro_features": 7099,
     "cruce": {
-      "total": 836,
-      "expediente": 651,
+      "total": 853,
+      "expediente": 664,
       "nombre_mina": 31,
-      "espacial": 127,
-      "sin_match": 27
+      "espacial": 129,
+      "sin_match": 29
     }
   },
   "expedientes": [
@@ -27691,7 +28083,7 @@
         "titular": null,
         "minerales": null,
         "tipo_yacimiento": null,
-        "sup_reg_ha": 2364.7476,
+        "sup_reg_ha": 2364.7465,
         "cantidad_pertenencias": null,
         "departamento": null,
         "fechaInscripcion": null,
@@ -32176,7 +32568,7 @@
         "titular": null,
         "minerales": null,
         "tipo_yacimiento": null,
-        "sup_reg_ha": 3395.332,
+        "sup_reg_ha": 2695.3336,
         "cantidad_pertenencias": null,
         "departamento": null,
         "fechaInscripcion": null,
@@ -32197,12 +32589,12 @@
             -30.0463
           ],
           [
-            -68.6356,
+            -68.6185,
             -30.0465
           ],
           [
-            -68.6357,
-            -30.0082
+            -68.6186,
+            -30.0081
           ],
           [
             -68.584,
@@ -32214,8 +32606,8 @@
           ]
         ],
         "centroide": [
-          -30.004342857142856,
-          -68.59408571428573
+          -30.004328571428573,
+          -68.5892
         ],
         "linea_wgs84": null
       }
@@ -53027,13 +53419,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000405-2017-EXP",
         "denominacion": "PIA",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "Claudio Fabian Puente",
+        "minerales": "Bentonita",
+        "tipo_yacimiento": "Vetiforme",
         "sup_reg_ha": 360.1425,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2026-05-18T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -57621,7 +58013,7 @@
         "titular": null,
         "minerales": null,
         "tipo_yacimiento": null,
-        "sup_reg_ha": 10000.0096,
+        "sup_reg_ha": 5997.982,
         "cantidad_pertenencias": null,
         "departamento": null,
         "fechaInscripcion": null,
@@ -57639,11 +58031,11 @@
           ],
           [
             -68.8262,
-            -31.3056
+            -31.2695
           ],
           [
             -68.9312,
-            -31.3057
+            -31.2696
           ],
           [
             -68.9313,
@@ -57651,7 +58043,7 @@
           ]
         ],
         "centroide": [
-          -31.25154,
+          -31.237099999999998,
           -68.88926000000001
         ],
         "linea_wgs84": null
@@ -81799,7 +82191,7 @@
         "titular": "VIRGEN DEL CARMEN S.R.L",
         "minerales": "Carbón",
         "tipo_yacimiento": "Vetiforme",
-        "sup_reg_ha": 75.9213,
+        "sup_reg_ha": 1673.9999,
         "cantidad_pertenencias": 2,
         "departamento": "Ullum",
         "fechaInscripcion": "2017-03-21T00:00:00Z",
@@ -81808,29 +82200,53 @@
         "numeroInscripcionMensura": null,
         "poligono_wgs84": [
           [
+            -68.912,
+            -31.3186
+          ],
+          [
+            -68.8868,
+            -31.3186
+          ],
+          [
+            -68.8868,
+            -31.3348
+          ],
+          [
+            -68.8962,
+            -31.3348
+          ],
+          [
+            -68.8962,
+            -31.3456
+          ],
+          [
             -68.9057,
-            -31.324
+            -31.3456
           ],
           [
-            -68.8946,
-            -31.324
+            -68.9056,
+            -31.3727
           ],
           [
-            -68.8946,
-            -31.3305
+            -68.934,
+            -31.3727
           ],
           [
-            -68.9057,
-            -31.3305
+            -68.934,
+            -31.3348
           ],
           [
-            -68.9057,
-            -31.324
+            -68.912,
+            -31.3348
+          ],
+          [
+            -68.912,
+            -31.3186
           ]
         ],
         "centroide": [
-          -31.326600000000003,
-          -68.90126000000001
+          -31.339236363636363,
+          -68.9073909090909
         ],
         "linea_wgs84": null
       }
@@ -83118,7 +83534,7 @@
         "titular": "I.P.E.E.M.",
         "minerales": "Hierro",
         "tipo_yacimiento": "Diseminado",
-        "sup_reg_ha": 3096.2213,
+        "sup_reg_ha": 3096.2139,
         "cantidad_pertenencias": 31,
         "departamento": "Ullum",
         "fechaInscripcion": "2023-07-14T00:00:00Z",
@@ -86065,9 +86481,9 @@
         "cantidad_pertenencias": 20,
         "departamento": "Calingasta",
         "fechaInscripcion": "2013-08-06T00:00:00Z",
-        "fechaResolucionMensura": null,
-        "fechaInscripcionMensura": null,
-        "numeroInscripcionMensura": null,
+        "fechaResolucionMensura": "2026-04-06T00:00:00Z",
+        "fechaInscripcionMensura": "2026-10-05T00:00:00Z",
+        "numeroInscripcionMensura": "P 24 Nº 12 Fº 288",
         "poligono_wgs84": [
           [
             -70.3728,
@@ -94174,7 +94590,7 @@
         "titular": "GOLDEN MINING S.A.",
         "minerales": "Cobre - Oro",
         "tipo_yacimiento": "Diseminado",
-        "sup_reg_ha": 2799.2406,
+        "sup_reg_ha": 2799.235,
         "cantidad_pertenencias": 28,
         "departamento": "Ullum",
         "fechaInscripcion": "2023-11-28T00:00:00Z",
@@ -115927,7 +116343,7 @@
         "titular": null,
         "minerales": null,
         "tipo_yacimiento": null,
-        "sup_reg_ha": 4424.2693,
+        "sup_reg_ha": 3212.1235,
         "cantidad_pertenencias": null,
         "departamento": null,
         "fechaInscripcion": null,
@@ -115936,20 +116352,12 @@
         "numeroInscripcionMensura": null,
         "poligono_wgs84": [
           [
-            -68.9457,
-            -30.4095
-          ],
-          [
-            -68.9271,
-            -30.4094
-          ],
-          [
-            -68.9271,
-            -30.405
+            -68.9456,
+            -30.4394
           ],
           [
             -68.9102,
-            -30.4049
+            -30.4394
           ],
           [
             -68.9101,
@@ -115960,13 +116368,13 @@
             -30.5244
           ],
           [
-            -68.9457,
-            -30.4095
+            -68.9456,
+            -30.4394
           ]
         ],
         "centroide": [
-          -30.44101428571429,
-          -68.93021428571429
+          -30.473399999999998,
+          -68.93142
         ],
         "linea_wgs84": null
       }
@@ -127951,7 +128359,7 @@
       ],
       "catastro": {
         "match_metodo": "espacial",
-        "match_confianza": "baja",
+        "match_confianza": "media",
         "capa": "permisos",
         "expediente": "1124-000432-2023-EXP-CATEO",
         "denominacion": null,
@@ -129085,7 +129493,7 @@
         "titular": "JAMAL S.A.S.",
         "minerales": "Cobre - Oro - Plata",
         "tipo_yacimiento": "Diseminado",
-        "sup_reg_ha": 1644.6681,
+        "sup_reg_ha": 1644.6506,
         "cantidad_pertenencias": 1,
         "departamento": "Iglesia",
         "fechaInscripcion": "2025-05-09T00:00:00Z",
@@ -137705,7 +138113,7 @@
         "titular": "BAMASA MINING SERVICES S.R.L",
         "minerales": "Cobre - Oro",
         "tipo_yacimiento": "Diseminado",
-        "sup_reg_ha": 4677.363,
+        "sup_reg_ha": 4677.353,
         "cantidad_pertenencias": 1,
         "departamento": "Ullum",
         "fechaInscripcion": "2025-11-12T00:00:00Z",
@@ -139308,13 +139716,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000212-2024-EXP-MANIF",
         "denominacion": "ALITA",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "GRUPO IDAHO S.A.S.",
+        "minerales": "Bentonita",
+        "tipo_yacimiento": "Vetiforme",
         "sup_reg_ha": 529.758,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2026-06-25T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -143813,7 +144221,7 @@
         "titular": "ENTROPY RESOURCES S.A.",
         "minerales": "Cobre - Oro - Plata",
         "tipo_yacimiento": "Diseminado",
-        "sup_reg_ha": 515.146,
+        "sup_reg_ha": 515.1445,
         "cantidad_pertenencias": 6,
         "departamento": "Iglesia",
         "fechaInscripcion": "2021-02-18T00:00:00Z",
@@ -144876,13 +145284,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000258-2013-EXP",
         "denominacion": "MONDACA 12",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "GLENCORE PACHON S.A.",
+        "minerales": "Cobre - Molibdeno - Plata",
+        "tipo_yacimiento": "Diseminado",
         "sup_reg_ha": 900.5058,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2026-04-16T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -161972,13 +162380,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000405-2017-EXP",
         "denominacion": "PIA",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "Claudio Fabian Puente",
+        "minerales": "Bentonita",
+        "tipo_yacimiento": "Vetiforme",
         "sup_reg_ha": 360.1425,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2026-05-18T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -162226,13 +162634,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000661-2022-EXP-MANIF",
         "denominacion": "YUNQUE C",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "Hugo Arturo Bosque",
+        "minerales": "Hierro - Oro - Plata",
+        "tipo_yacimiento": "Manto",
         "sup_reg_ha": 718.8809,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2026-05-18T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -164767,13 +165175,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000212-2024-EXP-MANIF",
         "denominacion": "ALITA",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "GRUPO IDAHO S.A.S.",
+        "minerales": "Bentonita",
+        "tipo_yacimiento": "Vetiforme",
         "sup_reg_ha": 529.758,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2026-06-25T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -165703,13 +166111,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000231-2023-EXP-MANIF",
         "denominacion": "TEOTUPAC",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "BENEGAS AGUERO DIEGO ARMANDO",
+        "minerales": "Cuarzo - Feldespato - Mica",
+        "tipo_yacimiento": "Vetiforme",
         "sup_reg_ha": 107.7639,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Valle Fértil",
+        "fechaInscripcion": "2026-07-30T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -166117,13 +166525,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000610-2024-EXP-MANIF",
         "denominacion": "TOMAS",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "GOLDEN MINING S.A.",
+        "minerales": "Oro",
+        "tipo_yacimiento": "Diseminado",
         "sup_reg_ha": 3501.2453,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Ullum",
+        "fechaInscripcion": "2026-07-30T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -166233,13 +166641,13 @@
         "capa": "manifestaciones",
         "expediente": "1124-000612-2024-EXP-MANIF",
         "denominacion": "JOSEFINA",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
+        "titular": "GOLDEN MINING S.A.",
+        "minerales": "Cobre - Oro - Plata - Plomo - Zinc",
+        "tipo_yacimiento": "Diseminado",
         "sup_reg_ha": 2621.5114,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
+        "cantidad_pertenencias": 1,
+        "departamento": "Ullum",
+        "fechaInscripcion": "2026-08-14T00:00:00Z",
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -167355,50 +167763,7 @@
       "meses": [
         "2026-08"
       ],
-      "catastro": {
-        "match_metodo": "espacial",
-        "match_confianza": "media",
-        "capa": "manifestaciones",
-        "expediente": "1124-000231-2023-EXP-MANIF",
-        "denominacion": "TEOTUPAC",
-        "titular": null,
-        "minerales": null,
-        "tipo_yacimiento": null,
-        "sup_reg_ha": 107.7639,
-        "cantidad_pertenencias": null,
-        "departamento": null,
-        "fechaInscripcion": null,
-        "fechaResolucionMensura": null,
-        "fechaInscripcionMensura": null,
-        "numeroInscripcionMensura": null,
-        "poligono_wgs84": [
-          [
-            -67.6133,
-            -30.6149
-          ],
-          [
-            -67.6057,
-            -30.6149
-          ],
-          [
-            -67.6055,
-            -30.6237
-          ],
-          [
-            -67.6208,
-            -30.6238
-          ],
-          [
-            -67.6133,
-            -30.6149
-          ]
-        ],
-        "centroide": [
-          -30.61844,
-          -67.61172
-        ],
-        "linea_wgs84": null
-      }
+      "catastro": null
     },
     {
       "clave": "338.682-1-92",
@@ -167551,6 +167916,382 @@
       }
     },
     {
+      "clave": "1124-085-A-19",
+      "expediente": "1124-085-A-19",
+      "departamento": "Calingasta",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "Argentina Minera S.A",
+          "desde": "2026-09-24",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "Argentina Minera S.A",
+      "minerales": [],
+      "minas": [
+        "FLORENCIA 4"
+      ],
+      "mina": "FLORENCIA 4",
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 5,
+      "n_vertices_ocr": 7,
+      "vertices_gk": [
+        [
+          6528113.43,
+          2370910.97
+        ],
+        [
+          6528113.43,
+          2371910.97
+        ],
+        [
+          6529793.4,
+          2376128.97
+        ],
+        [
+          6532346.21,
+          2376128.97
+        ],
+        [
+          6532346.21,
+          2370910.97
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -70.35700589562488,
+          -31.379556676553275
+        ],
+        [
+          -70.34649621937258,
+          -31.379667463621157
+        ],
+        [
+          -70.30195686607836,
+          -31.364977409073393
+        ],
+        [
+          -70.30163971924976,
+          -31.341959271535984
+        ],
+        [
+          -70.35645770190929,
+          -31.341391505475137
+        ]
+      ],
+      "centroide": [
+        -31.36151046525179,
+        -70.33271128044697
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-09-24",
+            "2026-09-25",
+            "2026-09-28"
+          ],
+          "apariciones": 3,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-09"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-09"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "manifestaciones",
+        "expediente": "1124-000085-2019-EXP",
+        "denominacion": "FLORENCIA 4",
+        "titular": "ARGENTINA MINERA S.A.",
+        "minerales": "Cobre - Oro - Plata",
+        "tipo_yacimiento": "Diseminado",
+        "sup_reg_ha": 1500.0407,
+        "cantidad_pertenencias": 15,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2019-07-03T00:00:00Z",
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -70.3565,
+            -31.3414
+          ],
+          [
+            -70.3016,
+            -31.3419
+          ],
+          [
+            -70.302,
+            -31.365
+          ],
+          [
+            -70.3463,
+            -31.3645
+          ],
+          [
+            -70.3465,
+            -31.3797
+          ],
+          [
+            -70.357,
+            -31.3795
+          ],
+          [
+            -70.3565,
+            -31.3414
+          ]
+        ],
+        "centroide": [
+          -31.359057142857143,
+          -70.33805714285714
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-139-P-08",
+      "expediente": "1124-139-P-08",
+      "departamento": "Calingasta",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "Glencore Pachon S.A",
+          "desde": "2026-09-18",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "Glencore Pachon S.A",
+      "minerales": [],
+      "minas": [
+        "MONDACA 9"
+      ],
+      "mina": "MONDACA 9",
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 7,
+      "n_vertices_ocr": 19,
+      "vertices_gk": [
+        [
+          6484643.5,
+          2361311.12
+        ],
+        [
+          6484483.22,
+          2361744.17
+        ],
+        [
+          6484193.5,
+          2364511.1
+        ],
+        [
+          6484193.5,
+          2366811.1
+        ],
+        [
+          6484820.02,
+          2366811.1
+        ],
+        [
+          6485116.2,
+          2366659.3
+        ],
+        [
+          6484900.4,
+          2361738.65
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -70.4640074229646,
+          -31.770368443903116
+        ],
+        [
+          -70.459460089397,
+          -31.77186591779057
+        ],
+        [
+          -70.43029984002136,
+          -31.774809250164573
+        ],
+        [
+          -70.40602603418239,
+          -31.775079577931812
+        ],
+        [
+          -70.40594058358687,
+          -31.76943099616792
+        ],
+        [
+          -70.40750213410844,
+          -31.76674300000699
+        ],
+        [
+          -70.45945928503087,
+          -31.768104123701164
+        ]
+      ],
+      "centroide": [
+        -31.770914472809448,
+        -70.43324219847021
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-09-18",
+            "2026-09-21",
+            "2026-09-22"
+          ],
+          "apariciones": 3,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-09"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-09"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "manifestaciones",
+        "expediente": "1124-000139-2008-EXP",
+        "denominacion": "MONDACA 9",
+        "titular": "GLENCORE PACHON S.A.",
+        "minerales": "Cobre - Molibdeno - Plata",
+        "tipo_yacimiento": "Diseminado",
+        "sup_reg_ha": 259.2967,
+        "cantidad_pertenencias": 3,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2017-11-01T00:00:00Z",
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -70.469,
+            -31.7681
+          ],
+          [
+            -70.4595,
+            -31.7681
+          ],
+          [
+            -70.4595,
+            -31.7719
+          ],
+          [
+            -70.4468,
+            -31.7719
+          ],
+          [
+            -70.4468,
+            -31.7712
+          ],
+          [
+            -70.431,
+            -31.7711
+          ],
+          [
+            -70.4299,
+            -31.7703
+          ],
+          [
+            -70.4268,
+            -31.7703
+          ],
+          [
+            -70.4267,
+            -31.773
+          ],
+          [
+            -70.4236,
+            -31.773
+          ],
+          [
+            -70.4236,
+            -31.7689
+          ],
+          [
+            -70.4075,
+            -31.7667
+          ],
+          [
+            -70.4075,
+            -31.7694
+          ],
+          [
+            -70.4059,
+            -31.7694
+          ],
+          [
+            -70.406,
+            -31.7751
+          ],
+          [
+            -70.4132,
+            -31.775
+          ],
+          [
+            -70.4139,
+            -31.7709
+          ],
+          [
+            -70.4303,
+            -31.7748
+          ],
+          [
+            -70.4656,
+            -31.7744
+          ],
+          [
+            -70.464,
+            -31.7704
+          ],
+          [
+            -70.4688,
+            -31.7703
+          ],
+          [
+            -70.469,
+            -31.7681
+          ]
+        ],
+        "centroide": [
+          -31.771013636363637,
+          -70.43613181818182
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
       "clave": "1124-242-H-13",
       "expediente": "1124-242-H-13",
       "departamento": "Calingasta",
@@ -167571,7 +168312,7 @@
       "agrimensores": [],
       "superficie_ha": null,
       "n_vertices": 5,
-      "n_vertices_ocr": 36,
+      "n_vertices_ocr": 37,
       "vertices_gk": [
         [
           6557994.19,
@@ -167628,9 +168369,11 @@
           "tipo_label": "Edicto de mensura",
           "etapa": "constitucion",
           "fechas": [
-            "2026-09-09"
+            "2026-09-09",
+            "2026-09-16",
+            "2026-09-23"
           ],
-          "apariciones": 1,
+          "apariciones": 3,
           "anios": [
             "2026"
           ],
@@ -167702,6 +168445,396 @@
         "centroide": [
           -31.09134444444444,
           -69.73127777777778
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-383-K-24",
+      "expediente": "1124-383-K-24",
+      "departamento": "Iglesia",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "KOPANO COBRE S.A",
+          "desde": "2026-09-23",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "KOPANO COBRE S.A",
+      "minerales": [
+        "cobre"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 4,
+      "n_vertices_ocr": 4,
+      "vertices_gk": [
+        [
+          6824792.03,
+          2434376.86
+        ],
+        [
+          6824792.03,
+          2434672.86
+        ],
+        [
+          6825792.03,
+          2434672.86
+        ],
+        [
+          6825792.03,
+          2434376.86
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -69.67159978476698,
+          -28.70875382136898
+        ],
+        [
+          -69.66857064427668,
+          -28.708768824876962
+        ],
+        [
+          -69.66851329373654,
+          -28.699746686662206
+        ],
+        [
+          -69.67154217443219,
+          -28.69973168873469
+        ]
+      ],
+      "centroide": [
+        -28.70425025541071,
+        -69.6700564743031
+      ],
+      "estado": "cateo_exploracion",
+      "estado_label": "Permiso de cateo / exploración",
+      "eventos": [
+        {
+          "tipo": "cateo_exploracion",
+          "tipo_label": "Permiso de cateo / exploración",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-09-23",
+            "2026-09-24"
+          ],
+          "apariciones": 2,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-09"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-09"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "permisos",
+        "expediente": "1124-000383-2024-EXP-CATEO",
+        "denominacion": null,
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": 29.6,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -69.6715,
+            -28.6997
+          ],
+          [
+            -69.6685,
+            -28.6997
+          ],
+          [
+            -69.6686,
+            -28.7088
+          ],
+          [
+            -69.6716,
+            -28.7087
+          ],
+          [
+            -69.6715,
+            -28.6997
+          ]
+        ],
+        "centroide": [
+          -28.70332,
+          -69.67034
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-583-M-22",
+      "expediente": "1124-583-M-22",
+      "departamento": "Caucete",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "ANTI MINING S.A",
+          "desde": "2026-09-16",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "ANTI MINING S.A",
+      "minerales": [],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 2,
+      "n_vertices_ocr": 2,
+      "vertices_gk": [
+        [
+          6508000.97,
+          2681105.8
+        ],
+        [
+          6499008.87,
+          2681105.8
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -67.09273741881366,
+          -31.55390033283358
+        ],
+        [
+          -67.09108465150378,
+          -31.63495298583943
+        ]
+      ],
+      "centroide": [
+        -31.594426659336506,
+        -67.09191103515872
+      ],
+      "estado": "cateo_exploracion",
+      "estado_label": "Permiso de cateo / exploración",
+      "eventos": [
+        {
+          "tipo": "cateo_exploracion",
+          "tipo_label": "Permiso de cateo / exploración",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-09-16"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-09"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-09"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "permisos",
+        "expediente": "1124-000583-2022-EXP-CATEO",
+        "denominacion": null,
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": 9984.5957,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -66.9991,
+            -31.5525
+          ],
+          [
+            -66.9509,
+            -31.6328
+          ],
+          [
+            -67.0911,
+            -31.6349
+          ],
+          [
+            -67.0927,
+            -31.5539
+          ],
+          [
+            -66.9991,
+            -31.5525
+          ]
+        ],
+        "centroide": [
+          -31.585320000000003,
+          -67.02658
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-681-P-24",
+      "expediente": "1124-681-P-24",
+      "departamento": "Iglesia",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "Pampa Exploración S.A",
+          "desde": "2026-09-24",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "Pampa Exploración S.A",
+      "minerales": [],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 5,
+      "n_vertices_ocr": 5,
+      "vertices_gk": [
+        [
+          6853195.88,
+          2460065.28
+        ],
+        [
+          6853068.96,
+          2461415.38
+        ],
+        [
+          6853232.35,
+          2461429.39
+        ],
+        [
+          6853376.6,
+          2460401.42
+        ],
+        [
+          6853341.15,
+          2460094.24
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -69.40771809237238,
+          -28.453524369971444
+        ],
+        [
+          -69.39393868410585,
+          -28.454710156714693
+        ],
+        [
+          -69.39379018674124,
+          -28.453236323385926
+        ],
+        [
+          -69.40428011913004,
+          -28.451903997769477
+        ],
+        [
+          -69.40741740507828,
+          -28.45221450466162
+        ]
+      ],
+      "centroide": [
+        -28.45311787050063,
+        -69.40142889748556
+      ],
+      "estado": "servidumbre",
+      "estado_label": "Servidumbre minera",
+      "eventos": [
+        {
+          "tipo": "servidumbre",
+          "tipo_label": "Servidumbre minera",
+          "etapa": "vida",
+          "fechas": [
+            "2026-09-24",
+            "2026-09-28"
+          ],
+          "apariciones": 2,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-09"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-09"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "servidumbres",
+        "expediente": "1124-000681-2024-EXP",
+        "denominacion": null,
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": null,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -69.4074,
+            -28.4522
+          ],
+          [
+            -69.4043,
+            -28.4519
+          ],
+          [
+            -69.3938,
+            -28.4532
+          ],
+          [
+            -69.3939,
+            -28.4547
+          ],
+          [
+            -69.4077,
+            -28.4535
+          ],
+          [
+            -69.4074,
+            -28.4522
+          ]
+        ],
+        "centroide": [
+          -28.45295,
+          -69.40241666666667
         ],
         "linea_wgs84": null
       }
@@ -167857,6 +168990,1494 @@
         "centroide": [
           -29.758814285714287,
           -69.68094285714287
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-106-M-2026",
+      "expediente": "1124-106-M-2026",
+      "departamento": "Valle Fértil",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "FRENTE MINERO SAS",
+          "desde": "2026-10-07",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "FRENTE MINERO SAS",
+      "minerales": [
+        "cuarzo"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 2,
+      "n_vertices_ocr": 2,
+      "vertices_gk": [
+        [
+          6623885.0,
+          2625023.0
+        ],
+        [
+          6622272.0,
+          2628630.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -67.69750093086428,
+          -30.51639815973662
+        ],
+        [
+          -67.65973175434627,
+          -30.530562916783175
+        ]
+      ],
+      "centroide": [
+        -30.523480538259896,
+        -67.67861634260527
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09"
+          ],
+          "apariciones": 3,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-10"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-10"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "manifestaciones",
+        "expediente": "1124-000106-2026-EXP-MANIF",
+        "denominacion": "EL ALTILLO",
+        "titular": "FRENTE MINERO SAS",
+        "minerales": "Cuarzo - Feldespato",
+        "tipo_yacimiento": "Vetiforme",
+        "sup_reg_ha": 120,
+        "cantidad_pertenencias": 1,
+        "departamento": "Valle Fértil",
+        "fechaInscripcion": "2026-10-05T00:00:00Z",
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -67.7032,
+            -30.5074
+          ],
+          [
+            -67.6948,
+            -30.5073
+          ],
+          [
+            -67.6947,
+            -30.5208
+          ],
+          [
+            -67.703,
+            -30.5209
+          ],
+          [
+            -67.7032,
+            -30.5074
+          ]
+        ],
+        "centroide": [
+          -30.512760000000004,
+          -67.69978
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-249-5-2025",
+      "expediente": "1124-249-5-2025",
+      "departamento": "Valle Fértil",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "SANCHEZ IVAN RENE",
+          "desde": "2026-10-05",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "SANCHEZ IVAN RENE",
+      "minerales": [
+        "cuarzo"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 1,
+      "n_vertices_ocr": 1,
+      "vertices_gk": [
+        [
+          6622272.0,
+          2628630.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -67.65973175434627,
+          -30.530562916783175
+        ]
+      ],
+      "centroide": [
+        -30.530562916783175,
+        -67.65973175434627
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-10-05"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-10"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-10"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "lem",
+        "expediente": "1124-000249-2025-EXP",
+        "denominacion": null,
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": null,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": null,
+        "centroide": null,
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-249-8-2025",
+      "expediente": "1124-249-8-2025",
+      "departamento": "Valle Fértil",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "SANCHEZ IVAN RENE",
+          "desde": "2026-10-06",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "SANCHEZ IVAN RENE",
+      "minerales": [
+        "cuarzo"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 1,
+      "n_vertices_ocr": 1,
+      "vertices_gk": [
+        [
+          6622272.0,
+          2628630.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -67.65973175434627,
+          -30.530562916783175
+        ]
+      ],
+      "centroide": [
+        -30.530562916783175,
+        -67.65973175434627
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-10-06"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-10"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-10"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "lem",
+        "expediente": "1124-000249-2025-EXP",
+        "denominacion": null,
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": null,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": null,
+        "centroide": null,
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-012-1-07",
+      "expediente": "1124-012-1-07",
+      "departamento": "Ullum",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "HUGO ARTURO BOSQUE",
+          "desde": "2026-11-13",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "HUGO ARTURO BOSQUE",
+      "minerales": [],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 5,
+      "n_vertices_ocr": 6,
+      "vertices_gk": [
+        [
+          6585407.08,
+          2514910.51
+        ],
+        [
+          6585407.08,
+          2521996.48
+        ],
+        [
+          6588593.06,
+          2521987.48
+        ],
+        [
+          6594828.04,
+          2520910.48
+        ],
+        [
+          6594828.04,
+          2514910.51
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -68.84408962872605,
+          -30.869886335643805
+        ],
+        [
+          -68.76999517772273,
+          -30.869775895346354
+        ],
+        [
+          -68.77015782650562,
+          -30.84103933361426
+        ],
+        [
+          -68.78154338680234,
+          -30.78482047625386
+        ],
+        [
+          -68.84422687736311,
+          -30.784910934944207
+        ]
+      ],
+      "centroide": [
+        -30.8300865951605,
+        -68.80200257942397
+      ],
+      "estado": "cateo_exploracion",
+      "estado_label": "Permiso de cateo / exploración",
+      "eventos": [
+        {
+          "tipo": "cateo_exploracion",
+          "tipo_label": "Permiso de cateo / exploración",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-11-13"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-11"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-11"
+      ],
+      "catastro": {
+        "match_metodo": "espacial",
+        "match_confianza": "media",
+        "capa": "permisos",
+        "expediente": "1100-007361-2020-HIST",
+        "denominacion": null,
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": 5997.116,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -68.8442,
+            -30.7849
+          ],
+          [
+            -68.7815,
+            -30.7848
+          ],
+          [
+            -68.7814,
+            -30.841
+          ],
+          [
+            -68.7702,
+            -30.841
+          ],
+          [
+            -68.77,
+            -30.8698
+          ],
+          [
+            -68.8441,
+            -30.8699
+          ],
+          [
+            -68.8442,
+            -30.7849
+          ]
+        ],
+        "centroide": [
+          -30.825185714285713,
+          -68.80508571428571
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-378-F-2022",
+      "expediente": "1124-378-F-2022",
+      "departamento": "Iglesia",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "FUENTES VICTOR GUILLERMO",
+          "desde": "2026-11-26",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "FUENTES VICTOR GUILLERMO",
+      "minerales": [
+        "oro",
+        "plata"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 2,
+      "n_vertices_ocr": 2,
+      "vertices_gk": [
+        [
+          6742615.0,
+          2460597.0
+        ],
+        [
+          6537345.0,
+          2372595.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -69.40616374095009,
+          -29.451222926199282
+        ],
+        [
+          -70.3381285629943,
+          -31.29650471398499
+        ]
+      ],
+      "centroide": [
+        -30.373863820092136,
+        -69.8721461519722
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-11-26",
+            "2026-11-27"
+          ],
+          "apariciones": 2,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-11"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-11"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "manifestaciones",
+        "expediente": "1124-000378-2022-EXP-MANIF",
+        "denominacion": "FIERRO 4",
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": 1484.1711,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -69.4346,
+            -29.399
+          ],
+          [
+            -69.4007,
+            -29.3991
+          ],
+          [
+            -69.4009,
+            -29.4623
+          ],
+          [
+            -69.4066,
+            -29.4622
+          ],
+          [
+            -69.4065,
+            -29.4352
+          ],
+          [
+            -69.4348,
+            -29.4351
+          ],
+          [
+            -69.4346,
+            -29.399
+          ]
+        ],
+        "centroide": [
+          -29.427414285714285,
+          -69.41695714285714
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-430-G-2024",
+      "expediente": "1124-430-G-2024",
+      "departamento": "Ullum",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "GOLDEN MINING $.A",
+          "desde": "2026-11-12",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "GOLDEN MINING $.A",
+      "minerales": [
+        "oro"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 1,
+      "n_vertices_ocr": 1,
+      "vertices_gk": [
+        [
+          6575683.0,
+          2513517.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -68.85853193094492,
+          -30.95761144052435
+        ]
+      ],
+      "centroide": [
+        -30.95761144052435,
+        -68.85853193094492
+      ],
+      "estado": "otro",
+      "estado_label": "Otro / sin clasificar",
+      "eventos": [
+        {
+          "tipo": "otro",
+          "tipo_label": "Otro / sin clasificar",
+          "etapa": "otro",
+          "fechas": [
+            "2026-11-12"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-11"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-11"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "manifestaciones",
+        "expediente": "1124-000430-2024-EXP-MANIF",
+        "denominacion": "ENRIQUETA",
+        "titular": "GOLDEN MINING S.A.",
+        "minerales": "Cobre - Oro",
+        "tipo_yacimiento": "Diseminado",
+        "sup_reg_ha": 359.9988,
+        "cantidad_pertenencias": 1,
+        "departamento": "Ullum",
+        "fechaInscripcion": "2026-11-05T00:00:00Z",
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -68.8685,
+            -30.9498
+          ],
+          [
+            -68.8371,
+            -30.9498
+          ],
+          [
+            -68.8371,
+            -30.9606
+          ],
+          [
+            -68.8685,
+            -30.9606
+          ],
+          [
+            -68.8685,
+            -30.9498
+          ]
+        ],
+        "centroide": [
+          -30.95412,
+          -68.85594
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-472-L-2020",
+      "expediente": "1124-472-L-2020",
+      "departamento": "Ullum",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "JUAN JOSE LOVERA",
+          "desde": "2026-11-06",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "JUAN JOSE LOVERA",
+      "minerales": [
+        "oro"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 2,
+      "n_vertices_ocr": 2,
+      "vertices_gk": [
+        [
+          6722048.0,
+          2519662.0
+        ],
+        [
+          6575683.0,
+          2513517.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -68.7969566106623,
+          -29.637234754852955
+        ],
+        [
+          -68.85853193094492,
+          -30.95761144052435
+        ]
+      ],
+      "centroide": [
+        -30.29742309768865,
+        -68.8277442708036
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "manifestacion_descubrimiento",
+          "tipo_label": "Manifestación de descubrimiento",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-11-06"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-11"
+          ]
+        },
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-11-10",
+            "2026-11-11"
+          ],
+          "apariciones": 2,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-11"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-11"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "manifestaciones",
+        "expediente": "1124-000472-2020-EXP-MANIF",
+        "denominacion": "SAN EXPEDITO II",
+        "titular": "Juan Jose Lovera",
+        "minerales": "Cobre - Oro - Plata",
+        "tipo_yacimiento": "Diseminado",
+        "sup_reg_ha": 2963.645,
+        "cantidad_pertenencias": 1,
+        "departamento": "Jáchal",
+        "fechaInscripcion": "2026-03-06T00:00:00Z",
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -68.8097,
+            -29.6305
+          ],
+          [
+            -68.8017,
+            -29.6289
+          ],
+          [
+            -68.7546,
+            -29.635
+          ],
+          [
+            -68.7531,
+            -29.6378
+          ],
+          [
+            -68.753,
+            -29.7016
+          ],
+          [
+            -68.7743,
+            -29.7017
+          ],
+          [
+            -68.7744,
+            -29.6678
+          ],
+          [
+            -68.808,
+            -29.6679
+          ],
+          [
+            -68.808,
+            -29.6661
+          ],
+          [
+            -68.8097,
+            -29.6661
+          ],
+          [
+            -68.8097,
+            -29.6305
+          ]
+        ],
+        "centroide": [
+          -29.65762727272727,
+          -68.78692727272727
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "?calingasta|fuentes victor guillermo|",
+      "expediente": null,
+      "departamento": "Calingasta",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "FUENTES VICTOR GUILLERMO",
+          "desde": "2026-11-30",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "FUENTES VICTOR GUILLERMO",
+      "minerales": [
+        "oro"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 2,
+      "n_vertices_ocr": 2,
+      "vertices_gk": [
+        [
+          6742615.0,
+          2460597.0
+        ],
+        [
+          6537345.0,
+          2372595.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -69.40616374095009,
+          -29.451222926199282
+        ],
+        [
+          -70.3381285629943,
+          -31.29650471398499
+        ]
+      ],
+      "centroide": [
+        -30.373863820092136,
+        -69.8721461519722
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-11-30"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-11"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-11"
+      ],
+      "catastro": {
+        "match_metodo": "espacial",
+        "match_confianza": "baja",
+        "capa": "manifestaciones",
+        "expediente": "1124-545924-1994-EXP",
+        "denominacion": "FORTUNA I",
+        "titular": "PETRA GOLD SERVICIOS MINEROS S.R.L.",
+        "minerales": "Cobre - Oro - Plata",
+        "tipo_yacimiento": "Diseminado",
+        "sup_reg_ha": 2802.561,
+        "cantidad_pertenencias": 1,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2010-12-15T00:00:00Z",
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -69.905,
+            -30.3337
+          ],
+          [
+            -69.8698,
+            -30.3339
+          ],
+          [
+            -69.8703,
+            -30.388
+          ],
+          [
+            -69.929,
+            -30.3876
+          ],
+          [
+            -69.9287,
+            -30.356
+          ],
+          [
+            -69.9266,
+            -30.3542
+          ],
+          [
+            -69.9243,
+            -30.3527
+          ],
+          [
+            -69.9201,
+            -30.3508
+          ],
+          [
+            -69.9162,
+            -30.35
+          ],
+          [
+            -69.9135,
+            -30.3501
+          ],
+          [
+            -69.9116,
+            -30.3508
+          ],
+          [
+            -69.9069,
+            -30.3537
+          ],
+          [
+            -69.9049,
+            -30.3543
+          ],
+          [
+            -69.9018,
+            -30.3545
+          ],
+          [
+            -69.8995,
+            -30.3553
+          ],
+          [
+            -69.8967,
+            -30.3558
+          ],
+          [
+            -69.8952,
+            -30.3548
+          ],
+          [
+            -69.8938,
+            -30.3524
+          ],
+          [
+            -69.892,
+            -30.3505
+          ],
+          [
+            -69.8927,
+            -30.3483
+          ],
+          [
+            -69.8946,
+            -30.3474
+          ],
+          [
+            -69.8992,
+            -30.3458
+          ],
+          [
+            -69.9024,
+            -30.3437
+          ],
+          [
+            -69.9042,
+            -30.3411
+          ],
+          [
+            -69.9049,
+            -30.3381
+          ],
+          [
+            -69.905,
+            -30.336
+          ],
+          [
+            -69.905,
+            -30.3337
+          ]
+        ],
+        "centroide": [
+          -30.35085925925926,
+          -69.90421851851852
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-137-B-22",
+      "expediente": "1124-137-B-22",
+      "departamento": "Iglesia",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "BOSQUE HUGO ARTURO Y MANINI GARCIA MARTHA CAROLINA",
+          "desde": "2026-12-02",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "BOSQUE HUGO ARTURO Y MANINI GARCIA MARTHA CAROLINA",
+      "minerales": [],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 0,
+      "n_vertices_ocr": 0,
+      "vertices_gk": [],
+      "poligono_wgs84": null,
+      "centroide": null,
+      "estado": "cateo_exploracion",
+      "estado_label": "Permiso de cateo / exploración",
+      "eventos": [
+        {
+          "tipo": "cateo_exploracion",
+          "tipo_label": "Permiso de cateo / exploración",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-12-02"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-12"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-12"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "permisos",
+        "expediente": "1124-000137-2022-EXP-CATEO",
+        "denominacion": null,
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": 1630.8207,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -69.8944,
+            -29.5781
+          ],
+          [
+            -69.8942,
+            -29.5781
+          ],
+          [
+            -69.8942,
+            -29.5818
+          ],
+          [
+            -69.8875,
+            -29.5819
+          ],
+          [
+            -69.8875,
+            -29.5819
+          ],
+          [
+            -69.8359,
+            -29.5822
+          ],
+          [
+            -69.8359,
+            -29.5874
+          ],
+          [
+            -69.8359,
+            -29.5892
+          ],
+          [
+            -69.8359,
+            -29.5897
+          ],
+          [
+            -69.836,
+            -29.601
+          ],
+          [
+            -69.8361,
+            -29.6082
+          ],
+          [
+            -69.8944,
+            -29.6078
+          ],
+          [
+            -69.8943,
+            -29.5898
+          ],
+          [
+            -69.8999,
+            -29.5897
+          ],
+          [
+            -69.8999,
+            -29.5895
+          ],
+          [
+            -69.8945,
+            -29.5896
+          ],
+          [
+            -69.8944,
+            -29.5781
+          ]
+        ],
+        "centroide": [
+          -29.588470588235296,
+          -69.87358235294117
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "1124-247-S-25",
+      "expediente": "1124-247-S-25",
+      "departamento": "Valle Fértil",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "Sánchez Ivan Rene",
+          "desde": "2026-12-03",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "Sánchez Ivan Rene",
+      "minerales": [],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 6,
+      "n_vertices_ocr": 8,
+      "vertices_gk": [
+        [
+          6622511.9,
+          2629198.9
+        ],
+        [
+          6623773.3,
+          2637574.9
+        ],
+        [
+          6623952.3,
+          2636814.4
+        ],
+        [
+          6623988.7,
+          2636654.4
+        ],
+        [
+          6623689.2,
+          2631703.8
+        ],
+        [
+          6623200.7,
+          2629553.8
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -67.65383526085643,
+          -30.528338444013908
+        ],
+        [
+          -67.56675211901575,
+          -30.5160330082052
+        ],
+        [
+          -67.57469646594335,
+          -30.514505763108378
+        ],
+        [
+          -67.57636766574598,
+          -30.514195743431916
+        ],
+        [
+          -67.62789128513377,
+          -30.517449675432395
+        ],
+        [
+          -67.65022417049443,
+          -30.522088752222935
+        ]
+      ],
+      "centroide": [
+        -30.518768564402453,
+        -67.60829449453162
+      ],
+      "estado": "servidumbre",
+      "estado_label": "Servidumbre minera",
+      "eventos": [
+        {
+          "tipo": "servidumbre",
+          "tipo_label": "Servidumbre minera",
+          "etapa": "vida",
+          "fechas": [
+            "2026-12-03"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-12"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-12"
+      ],
+      "catastro": null
+    },
+    {
+      "clave": "1124-457-B-2012",
+      "expediente": "1124-457-B-2012",
+      "departamento": null,
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "HUGO ARTURO BOSQUE Y MARTHA CAROLINA MANINI GARCIA",
+          "desde": "2026-12-02",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "HUGO ARTURO BOSQUE Y MARTHA CAROLINA MANINI GARCIA",
+      "minerales": [
+        "oro"
+      ],
+      "minas": [],
+      "mina": null,
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 1,
+      "n_vertices_ocr": 1,
+      "vertices_gk": [
+        [
+          6692380.0,
+          2514700.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -68.84779391806485,
+          -29.904946718832406
+        ]
+      ],
+      "centroide": [
+        -29.904946718832406,
+        -68.84779391806485
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-12-02"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-12"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-12"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "manifestaciones",
+        "expediente": "1124-000457-2012-EXP",
+        "denominacion": "BARBARA",
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": 5.9254,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -68.8477,
+            -29.9033
+          ],
+          [
+            -68.8459,
+            -29.9042
+          ],
+          [
+            -68.8474,
+            -29.9066
+          ],
+          [
+            -68.8492,
+            -29.9057
+          ],
+          [
+            -68.8477,
+            -29.9033
+          ]
+        ],
+        "centroide": [
+          -29.90462,
+          -68.84758
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
+      "clave": "243.114-P-87",
+      "expediente": "243.114-P-87",
+      "departamento": "Calingasta",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "Minera Sud Argentina S.A",
+          "desde": "2026-12-01",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "Minera Sud Argentina S.A",
+      "minerales": [
+        "oro"
+      ],
+      "minas": [
+        "tramitada en autos"
+      ],
+      "mina": "tramitada en autos",
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 1,
+      "n_vertices_ocr": 1,
+      "vertices_gk": [
+        [
+          6537345.0,
+          2372595.0
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -70.3381285629943,
+          -31.29650471398499
+        ]
+      ],
+      "centroide": [
+        -31.29650471398499,
+        -70.3381285629943
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-12-01"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-12"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-12"
+      ],
+      "catastro": {
+        "match_metodo": "espacial",
+        "match_confianza": "media",
+        "capa": "manifestaciones",
+        "expediente": "1124-000328-2019-EXP",
+        "denominacion": "FLORENCIA 13",
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": 610.738,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -70.3447,
+            -31.2563
+          ],
+          [
+            -70.3341,
+            -31.2564
+          ],
+          [
+            -70.3348,
+            -31.3105
+          ],
+          [
+            -70.3455,
+            -31.3104
+          ],
+          [
+            -70.3447,
+            -31.2563
+          ]
+        ],
+        "centroide": [
+          -31.277980000000003,
+          -70.34076
         ],
         "linea_wgs84": null
       }

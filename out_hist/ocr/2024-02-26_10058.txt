@@ -1,0 +1,322 @@
+PT
+Lo)
+O,
+
+Teee
+
+Boletín Oficial
+
+EDICTOS DE MINAS
+
+E DI
+
+CTO
+
+DE
+
+MINA
+
+EXPTE. N” 1124-296793-C-90. -
+La Manifestación Registrada Catastralmente: Departamento de Iglesia, tomando como
+punto de referencia las coordenadas Y= 2.415.559,02 X= 6.709.166,34 determinando, así el
+lugar de extracción de muestras (LEM).
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICES PLANAS X PLANAS Y
+LEM 6.709.166,34 2.415.559,02
+Vi 6.713.942,57 AL LÍMITE INTERNACIONAL
+v2 6.713.942,53 2.415.110,94
+v3 _ 6.711.942,55 2.415.110,94
+v4 6.711.942,54 2.416.910,93
+vs 6.707.942,56 2.416.910,93
+| — v6 6.707.942,56 AL LIMITE INTERNACIONAL
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+VERTICES
+
+PLANAS X
+
+PLANAS Y
+
+LL
+
+6.708.155.10
+
+2.413.892,40
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE Xx Y VERTICE | DS Y
+1 6.711.942,54 | 2.416.910,93 1 | 6.711.142.54 | 2.416.910.93
+2 6.711.142,54 | 2.416.910,93 2 | 6.710.342.55 | 2.416.910.93
+3 6.711.142,54 | 2.415.660,92 | 3 | 6.710.342,55 | 2.415.660.92
+4 6.711.942,54 | 2.415.660,92 4 [6.711.142,54 | 2.415.666.92
+SUPERFICIE 100 ha SUPERFICIE 100 ha
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+PERTENENCIA 3 PERTENENCIA 4
+VERTICE DS Y VERTICE Xx Y
+1 6.710.342.55 | 2.416.910,93 1 | 6.709.542,55 | 2.416.910.93
+2 | 6.709.542.55 | 2.416.910.93 2 | 6.708.742,56 | 2.416.910,93
+3 | 6.709.542.55 | 2.415.660,92 3 6.708.742,54 | 2.415.660,92
+4 | 6.710.342.55 | 2.415.660.92 4 6.709.542,55 | 2.415.660,92
+
+SUPERFICIE 100 ha
+
+SUPERFICIE 100 ha
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+PERTENENCIA 5
+
+PERTENENCIA 6
+
+VERTICE €
+
+Y
+
+VERTICE | Da Y
+
+Pág. 262.906
+
+San Juan, Lunes 26 de Febrero de 2024
+
+Boletín Oficial
+
+N
+
+6.708.742.56 | 2.416.910,93 1  |6.708.742,56 | 2.415.660,92
+6.707.942.56 | 2.416.910.93 2 6.707.942,56 | 2.415.660.92
+6.707.942.56 | 2.415.660.92 3 6.707.942,56 | 2.414.410,92
+6.708.742.56 | 2.415.660,92 4 — |6.708.742.56 |2.414.410.,92
+SUPERFICIE 100 ha SUPERFICIE 100 ha
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA "94
+PERTENENCIA 7 PERTENENCIA 8
+VERTICE | Xx Y | VERTICE |  X Y
+1 - 6.709.542,55 | 2.415.660,92 1 | 6.710.342,55 | 2.415.660.92
+2 6.708.742,56 | 2.415.660,92 2 6.709.542,55 | 2.415.660,92
+3 | 6.708.742,56 | 2.414.410,92 3 6.709.542,55 | 2.414.410,92
+4 | 6.709.542,55 | 2.414.410,92 4 6.710.342,55 | 2.414.410,92
+SUPERFICIE 100 ha SUPERFICIE 100 ha
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA "94
+PERTENENCIA 9 - PERTENENCIA 10
+VERTICE Xx Y VERTICE | X L Y
+1 AL LÍMITE | 2.413.778,75|:.* 1 AL LÍMITE | 2.414.636.93
+2 6.708.742,56 | 2.413.778,75 |  : 2... —|6.710.342,55 | 2.414.636.93
+3 6.708.742.56 | 2.414.410,92 |: 3. 6.710.342,55 | 2.414.410.92
+4 6.707.942,56 | 2.414.410,92 |: - 4 6.708.742,56 | 2.414.410,92
+5 AL LÍMITE | 2.413.555,85 5 6.708.742,56 | 2.413.778.75
+- - - 6 AL LÍMITE | 2.413.778.75
+SUPERFICIE: 99.60 ha - SUPERFICIE: 99,36 ha
+_ PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 11 PERTENENCIA 12
+VERTICE DA Y VERTICE | De Y
+1 6.711.464.35 | AL LÍMITE 1 | 6.712.948,82 | AL LÍMITE
+2 6.711.464.35 | 2.415.660,92 2 | 6.712.948,82 | 2.415.110.94
+3 6.710.342,55 | 2.415.660,92 3 | 6.711.942,55 | 2.415.110,94
+4 6.710.342,55 | 2.414.636,93 4 | 6.711.942,55 | 2.415.660,92
+5 AL LÍMITE | 2.414.636,93 5 6.711.464,35 | 2.415.660,92
+- - - 6 [6.711.464,35 | AL LÍMITE
+SUPERFICIE: 99,81 ha SUPERFICIE: 99,35 ha
+| PLANILLA DE COORDENADAS GAUSS KRUGER PGA "94
+PERTENENCIA 13
+| VERTICE | X Y
+
+San Juan, Lunes 26 de Febrero de 2024 Pág. 262.907
+
+1 o Boletín Oficial
+
+N
+
+1 6.718.942,57 | AL LÍMITE
+2  |6.713.942,54 | 2.415.110,94
+6.712.948.82 | 2.415.110,94
+
+4
+
+6.712.948,82 | AL LÍMITE
+SUPERFICIE: 60,25 ha |
+
+Observaciones: Se registran las coordenadas de los vértices que conforman el perímetro de
+la mina de autos. Se tienen presentes, las coordenadas de cada una de las 13 pertenencias
+consignadas en fs. 82/98 y Labor Legal denunciada a fs.76/80 respectivamente, las que,
+verificadas al momento de las operaciones de mensura, se procederá a la registración
+definitiva, conforme al Código de Minería y Código de Procedimientos Mineros.
+
+Colindantes: Cateo Expediente N” 243186M1987, Manifestación de Descubrimiento
+Expediente N* 296798L1990 “MANGRULLO III”, Manifestación de Descubrimiento
+Expediente N” 242978M1987 “PATRICIA III”, Manifestación de Descubrimiento
+Expediente N* 296792C1990 “TAMPA III”, Manifestación de Descubrimiento Expediente
+N* 296778G1990 “CARINA XVIII”, Manifestación de Descubrimiento Expediente N*
+296700M1989 “LORENA T”.
+
+El pedido tramitado en autos se encuentra dentro del Área Natural Protegida (A.N.P_):
+Reserva de Biósfera “San Guillermo” - Zona de Usos Múltiples.
+
+Nota: Al día de la fecha, para el registro de pedidos de mensura esta sección utiliza como
+referencia la traza del límite internacional vigente aportado por el Instituto Geográfico
+Nacional (1.G.N). Por tal motiyo el pedido se ajusta al límite definido por el I.G.N.
+
+N 87.961 Febrero 26/28 $ 3.700.-
+
+Pág. 262.908 San Juan, Lunes 26 de Febrero de 2024
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 296792-C-1990.-
+
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+
+presentado Minera del Carmen S.A., Solicitando la Mensura de la Mina TAMPA III,
+
+en el Dpto. De Iglesia, se encuentra en las siguientes coordenadas:
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+VERTICE Xx Y
+L.L. 6.707.388,63 2.418.438,94
+
+COORDENADAS PERIMETRO MINA- GAUSS KRUGER PGA “94
+VERTICES PLANAS X PLANAS Y
+
+VA 6.711.942,54 2.416.910,93
+
+VB 6.711.942,54 2.418.910,91
+
+vc 6.707.942,56 2.418.910,93
+
+vD 6.707.942,56 - 2.420.710,91
+
+VE 6.706.942,56 2.420.710,91
+
+VF 6.706.942,56 2.416.710.93
+
+vG 6.707.942.56 2.416.710.93
+
+VH | 6.707.942,56 2.416.910.93
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA “94
+
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE De Y VERTICE De Y
+1 6.711.942,54 2.416.910,93 1 6.711.445,36 2.416.910.93
+2 6.711.942,54 2.418.910,91 2 6.711.445,36 2.418.910,91
+3 6.711.445,36 2.418.910,91 3 6.710.944,96 2.418.910,92
+4 6.711.445,36 2.416.910,93 4 6.710.944,96 2.416.910.93
+SUPERFICIE 100 has SUPERFICIE 100 has
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 3
+
+PERTENENCIA 4
+
+San Juan, Lunes 26 de Febrero de 2024 Pág. 262.909
+
+Pág. 262.910
+
+6.710.944.96 2.416.910.93 NY 6.710.444,56 2.416.910.93
+6.710.944,96 2.418.910.93 | 2 | 6.710.444,56 2.418.910,91
+
+VERTICE
+
+3 6.710.444.56 2.418.910,91 6.709.944,16 2.418.910,91
+6.710.444,56 2.416.910.93 6.709.944.16 2.416.910.93
+SUPERFICIE 100 has SUPERFICIE 100 has
+
+HL
+LE
+
+E... 2 LAS e
+ELE eee aa
+| 3 | 670944376 | 24189091 | 3 | 6.708.943,36 2.418.910,92
+
+4 6.709.443.76 2.416.910.93 | 4 6.708.943.36 2.416.910.93
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 7 , = PERTENENCIAS
+VERTICE x Y VERTICE
+
+x Y
+6.708.943.36 2.416.910.93 6.708.442.96 2.416.910,93
+6.708.943.36 2.418.910.92 6.708.442,96 2.418.910,91
+
+— 6.708.442.96 2.418.910,91 | 3 Y 6.707.942,56 2.418.910,92
+4
+
+6.708.442.96
+SUPERFICIE 100 has
+
+2.416.910.93 6.707.942.56
+
+| SUPERFICIE 100 has
+
+2.416.910,93
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 9 PERTENENCIA 10
+
+6.707.942.56 2.416.710,93 6.707.942,56
+6.707.942.56 2.417.708.57 6.707.942,56
+
+VERTICE
+
+2.417.708.57
+2.418.709,37
+2.418.709,37
+2.417.708,57
+
+2.417.708.57 6.706.942.56
+| MJ 6.706.942.56 2.416.710,93 6.706.942,56
+SUPERFICIE 100 has SUPERFICIE 100 has
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 11 PERTENENCIA 12
+
+Boletín Oficial
+
+San Juan, Lunes 26 de Febrero de 2024
+
+Boletín Oficial
+
+| VERTICE | Xx Y VERTICE Xx Y
+1 6.707.942,56 | 2.418.709,37 1 6.707.942,56 | 2.419.710,17
+2 6.707.942.56 | 2.419.710,17 2 6.707.942,56 | 2.420.710,91
+3 6.706.942,56 | 2.419.710,17 3 6.706942,56 | 2.420.710,91
+4 | 670694256 | 2.418.709,37 4 6.706.942,56 | 2.419.710,17
+
+SUPERFICIE 100 has
+
+SUPERFICIE 100 has
+
+Observaciones: Se registran las coordenadas de los vértices que conforman el
+
+PT
+Lo)
+O,
+
+Teee
+
+perímetro de la mina de autos. Se tienen presentes, las coordenadas de cada una de las
+
+12 pertenencias consignadas a fs. 115/117 y Labor Legal denunciada a fs. 89/90
+
+respectivamente, las que verificadas al momento de las operaciones de mensura se
+procederá a la registración definitiva, conforme al Código de Minería y Código de
+
+Procedimientos Mineros.
+
+Colindantes: Manifestación de Descubrimiento Expediente N* 296793C1990
+“TAMPA II”, Manifestación de Descubrimiento Expediente N% 242978M1987
+“PATRICIA II”, Manifestación de Descubrimiento Expediente N* 296778G1990
+“CARINA XVIII”, Cateo Expediente N* 243186M 1987.
+
+No 87.962 Febrero 26/28 $ 2.850.-
+
+San Juan, Lunes 26 de Febrero de 2024
+
+Pág. 262.911

@@ -1,0 +1,230 @@
+Boletín Oficial
+
+EDICTOS DE MINAS
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-138-P-08.-
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+presentado Pachon S.A., Solicitando la Mensura de la Mina MONDACA $3, en el
+
+Dpto. De Calingasta, se encuentra en las siguientes coordenadas:
+
+COORDENADAS PERIMETRO MINA- GAUSS KRUGER PGA “94
+
+VERTICES PLANAS X PLANAS Y
+Vi 6.491.793.47 2.366.811.10
+
+6.491.793.47 2.369.911.09
+v3 6.487.793.49 2.369.911.09
+
+Z
+6.488.167.74
+6.487.793.49
+
+VERTICES PLANAS X PLANAS Y
+| L.L. 6.490.876.00 2.367.265.00
+
+SUPERFICIE. 100 HAS. 000M2
+
+San Juan, Jueves 16 de Noviembre de 2023
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 1 PERTENENCIA 2
+
+— 1 |6491.793.47|2.366811.10| 1 — |6.491.793.47|2.367.811.10|
+P 2  |649179347|2367811.10| 2 — |6.491.793.47|2.368.811.10 |
+3  (6.490.793.47|2367811.10| 3 — |6.490.793.47|2.368.811.10 |
+4 — |6.49079347|2366811.10| 4 — |6.490.793.47|2.367.811.10 |
+SUPERFICIE. 100HAS. 000M2 SUPERFICIE. 100 HAS. 000M2
+PERTENENCIA 4
+
+PF 1 |6491.79347|2368.811.10| 1 — |6.490.793.47|2.366.811.10
+P 2  |649179347|2369811.10| 2 — |6.490.793.47|2.367.811.10
+3  |6490793.47|2.369811.10| 3 — |6.489.793.47|2.367.811.10
+— 4  |6.490.793.47|2.368.811.10| 4 — |6.489.793.47|2.366.811.10|
+
+SUPERFICIE. 100 HAS. 000M2
+
+Pág. 258.895
+
+Boletín Oficial
+
+1777708
+
+IVERTICE] Xx | Y |vercE) Xx | Y |
+— 1  |6490.793.47|2367811.10| 1 — |6.490.793.47|2368.811.10
+2 |6490.79347|2368811.10] 2 |6490.793.47|2.369.811.10
+F 3 |6489.79347|2368811.10] 3  |6489.79347|2.369811.10 |
+— 4  |6489.793.47|2367811.10| 4 —|648979347|2368811.10|
+
+SUPERFICIE. 100 HAS. 000M2
+PERTENENCIA 7 PERTENENCIA 8
+RTICE VERTICE Xx
+
+[9]
+Si le
+la”
+e
+re
+=
+Q
+=
+>
+>
+=
+>
+[o
+>
+—
+==
+=
+L
+
+6.489.793.47 | 2.366.811.10| 1  |6.489.793.47|2.367.811.10
+6.489.793.47 |2.367.811.10| 2 — |6.489.793.47|2.368.811.10
+6.488.793.47 |2.367.811.10| 3 — |6.488.793.47|2.368.811.10
+6.488.793.47 |2.366.811.10| 4  |6.488.793.47|2.367.811.10
+UPERFICIE. 100 HAS. 000M2 SUPERFICIE. 100 HAS. 000M2
+PERTENENCIA 9 PERTENENCIA 10
+
+IVERTICE] XX | Y  |VERTIE) X | Y
+— 1  |6489.793.47|2.368.811.10| 1 — |6.488.793.47|2.366.811.10 |
+2  |6489.79347|2.369811.10| 2 — |6.488.793.47|2.367.924.59 |
+— 3  |6488.79347|2.369811.10| 3  |6487.793.47|2.367.924.59 |
+— 4  |6488.79347|2368811.10| 4  |6.487.793.49|2.367.198.99|
+Po | - | == | 8 |6488.171.71|2.367.193.99|
+e | - | — | 6 |6488.167.74|2.366.894.12|
+Doe | — | —— [4:77 |6487.793.49|2.366.899.07 |
+e | - | — |s  |6487.793.49|2366811.10]
+SUPERFICIE. 100 HAS. 000M2
+
+VERTICE) X | Y verRCEN Xx | Y
+- 1  |6488.79347|2.367.94.59] 1 — |6.488.793.47|2.368.924-59
+F 2  |6488.793.47|2.36892459| 2 |6.488.793.47|2.369811.10
+— 3  |6487.793.47|2.368.92459| 3  |6.488.938.58|2.369811.10|
+— 4  |6487.793.47|236792459| 4  |648893858|2369911.09
+e PP - | m | s |648779349|2369911.09]
+>  -— 1 =m— | 6  1648779347|236692459|
+1  |6491.793.47|2369811.10
+
+2 |6491.793.47|2369911.09
+
+4 — |6.488.938.58|2.369.811.10|
+
+SUPERFICIE. 28 HAS. 546M2
+
+Pág. 258.896 San Juan, Jueves 16 de Noviembre de 2023
+
+Boletín Oficial E
+
+AREA COMPRENDIDA. 1228.70 has.
+OBSERVACIONES. Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de cada una de las
+13 pertenencias consignadas a fs. 45/57, las que verificadas al momento de las
+operaciones de mensura, se procederse a la registración definitiva, conforme lo
+establecido en el Código de Minería.
+Minas Colindante. Manifestación de Descubrimiento expediente N* 1124373-B-10,
+MARIA, Mina Expte. N* 425160-D-02, JULIO 9, Mina Expte. N* 1124137-P-08,
+MONDACA 7, Expte. N* 1124135-P-08, MONDACA 5, Expte. N* 1124096-P-08,
+MONDACA 1, Expte. N* 414170-P-04 MONDAQUITA, Expte. N* 1124256-X-13,
+PACHON 27, Expte. N* 156254-C-73, PACHON 20, Expte. 1124140-P-08,
+MONDACA 10- CATEO Expte. N* 1790-P-95. SERVIDUMBRE de Camino Expte.
+N* 1124044-X-10.
+Por Res. N* 174-DDM-23, Art. 1*, Publíquese por tres veces en el termino de 15
+días, Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante
+en el término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+derechos.
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería
+San Juan, 26 de Octubre del 2023
+
+bana nas
+MINISTERIO DE MINERÍA
+
+NS 87.278 Noviembre 15/17 $ 3.600.-
+
+San Juan, Jueves 16 de Noviembre de 2023 Pág. 258.897
+
+a Boletín Oficial
+
+EDICTO D E CATEO
+
+BOLETIN OFICIAL DE LA PROVINCIA DE SAN JUAN
+
+EXPTE. N * 1124-569-A-22. —
+
+Solicitud de Cateo Registrado Catastralmente: Departamento de Iglesia.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA “94-
+VERTICE PLANA X
+Vi 6.747.038.00
+v2 6.747.038.00
+V3 6.741.391.00
+NZ 6.741.358.00
+vs 6.739.450.00
+
+SUPERFICIE REGISTRADA: 9014.04.-Has.
+
+Resolución N * 172-DDM-2023, Publicar Edicto 2 veces en el termino de 10 días, en el boletín
+oficial, cartel viso en la puerta de la oficina, CITESE a Parcela N.C.N* 17-90-510332,
+Condominio 1) Fernández Vélez Juan C. Extranjero N* 29.320.735. 2) Banda Delgado Angélica C.
+Extranjero N* 75.493.595, Ubicación Ruta Nac. 150 s/n - Dpto. Iglesia, Dominio N* 51 F* 51 T*
+20, Iglesia año 2006. Para que en el término de 20 días de de notificados formulen las
+presentaciones que crean conveniente a sus derechos. Acredite la peticionante en el Término de 30
+días, haber efectuado la publicación ordenada.
+
+San Juan, 08 de Noviembre de 2023.
+
+”
+
+“e : er. M. Femanda Llarena
+“Ny ni f * ” = :seribana de Minas
+et MINISTERIO DE MINERÍA
+
+N” 86.234 Noviembre 15-16 $ 700.-
+
+Pág. 258.898 San Juan, Jueves 16 de Noviembre de 2023
+
+Boletín Oficial E
+
+EDICTO D E CATEO
+
+BOLETIN OFICIAL DE LA PROVINCIA DE SAN JUAN
+
+EXPTE. N* 1124-568-A-22. —
+
+Solicitud de Cateo Registrado Catastralmente: Departamento de Iglesia.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA “94-
+
+————————]_—
+
+VERTICE PLANA X PLANA Y
+Vi 6.747.038.00 2.486.900.00
+| Ne 6.739.450.00 2.486.900.00
+V3 6.739.450.44 2.482.776.68
+Vv4 6.744.247.99 | 2.484.232.42
+vs 6.746.151.26 2.486.749.92
+
+SUPERFICIE REGISTRADA: 1903.86.-Has.
+
+Resolución N * 173-DDM-2023, Publicar Edicto 2 veces en el termino de 10 días, en el boletín
+oficial, cartel viso en la puerta de la oficina, CITESE a Parcela N.C.N* 17-90-510332,
+Condominio 1) Fernández Vélez Juan C. Extranjero N* 29.320.735. 2) Banda Delgado Angélica C.
+Extranjero N* 75.493.595, Parcela N.C.N* 17-90-485315, Propietario Enemese S.A. CUIT N*
+30-69683565-5, Ubicación Ruta Nac. 150 s/n - Dpto. Iglesia, Dominio N* 80 F* 80 T* 14, Iglesia
+año 2000. Para que en el término de 20 días de de notificados formulen las presentaciones que
+crean conveniente a sus derechos. Acredite la peticionante en el Término de 30 días, haber
+efectuado la publicación ordenada.
+
+San Juan, 08 de Noviembre de 2023.
+
+Es
+
+scribana L iy
+MINISTERIO DE MINERÍA
+
+N” 86.235 Noviembre 15-16 $ 700.-
+
+San Juan, Jueves 16 de Noviembre de 2023 Pág. 258.899

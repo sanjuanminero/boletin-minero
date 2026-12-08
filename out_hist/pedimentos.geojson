@@ -35848,6 +35848,114 @@
     {
       "type": "Feature",
       "properties": {
+        "clave": "1124-085-A-19",
+        "expediente": "1124-085-A-19",
+        "titular": "Argentina Minera S.A",
+        "mina": "FLORENCIA 4",
+        "minerales": "",
+        "departamento": "Calingasta",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-09",
+        "datum": "posgar2007",
+        "centroide_lat": -31.36151,
+        "centroide_lon": -70.332711
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.35700589562488,
+              -31.379556676553275
+            ],
+            [
+              -70.34649621937258,
+              -31.379667463621157
+            ],
+            [
+              -70.30195686607836,
+              -31.364977409073393
+            ],
+            [
+              -70.30163971924976,
+              -31.341959271535984
+            ],
+            [
+              -70.35645770190929,
+              -31.341391505475137
+            ],
+            [
+              -70.35700589562488,
+              -31.379556676553275
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-139-P-08",
+        "expediente": "1124-139-P-08",
+        "titular": "Glencore Pachon S.A",
+        "mina": "MONDACA 9",
+        "minerales": "",
+        "departamento": "Calingasta",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-09",
+        "datum": "posgar2007",
+        "centroide_lat": -31.770914,
+        "centroide_lon": -70.433242
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.4640074229646,
+              -31.770368443903116
+            ],
+            [
+              -70.459460089397,
+              -31.77186591779057
+            ],
+            [
+              -70.43029984002136,
+              -31.774809250164573
+            ],
+            [
+              -70.40602603418239,
+              -31.775079577931812
+            ],
+            [
+              -70.40594058358687,
+              -31.76943099616792
+            ],
+            [
+              -70.40750213410844,
+              -31.76674300000699
+            ],
+            [
+              -70.45945928503087,
+              -31.768104123701164
+            ],
+            [
+              -70.4640074229646,
+              -31.770368443903116
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "clave": "1124-242-H-13",
         "expediente": "1124-242-H-13",
         "titular": "Moncho Juan Jose y Alonso manuel Domingo",
@@ -35890,6 +35998,128 @@
             [
               -69.76522400319996,
               -31.114962191475538
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-383-K-24",
+        "expediente": "1124-383-K-24",
+        "titular": "KOPANO COBRE S.A",
+        "mina": null,
+        "minerales": "cobre",
+        "departamento": "Iglesia",
+        "estado": "cateo_exploracion",
+        "estado_label": "Permiso de cateo / exploración",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-09",
+        "datum": "posgar2007",
+        "centroide_lat": -28.70425,
+        "centroide_lon": -69.670056
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -69.67159978476698,
+              -28.70875382136898
+            ],
+            [
+              -69.66857064427668,
+              -28.708768824876962
+            ],
+            [
+              -69.66851329373654,
+              -28.699746686662206
+            ],
+            [
+              -69.67154217443219,
+              -28.69973168873469
+            ],
+            [
+              -69.67159978476698,
+              -28.70875382136898
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-583-M-22",
+        "expediente": "1124-583-M-22",
+        "titular": "ANTI MINING S.A",
+        "mina": null,
+        "minerales": "",
+        "departamento": "Caucete",
+        "estado": "cateo_exploracion",
+        "estado_label": "Permiso de cateo / exploración",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-09",
+        "datum": "posgar2007",
+        "centroide_lat": -31.594427,
+        "centroide_lon": -67.091911
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.09273741881366,
+          -31.55390033283358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-681-P-24",
+        "expediente": "1124-681-P-24",
+        "titular": "Pampa Exploración S.A",
+        "mina": null,
+        "minerales": "",
+        "departamento": "Iglesia",
+        "estado": "servidumbre",
+        "estado_label": "Servidumbre minera",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-09",
+        "datum": "posgar2007",
+        "centroide_lat": -28.453118,
+        "centroide_lon": -69.401429
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -69.40771809237238,
+              -28.453524369971444
+            ],
+            [
+              -69.39393868410585,
+              -28.454710156714693
+            ],
+            [
+              -69.39379018674124,
+              -28.453236323385926
+            ],
+            [
+              -69.40428011913004,
+              -28.451903997769477
+            ],
+            [
+              -69.40741740507828,
+              -28.45221450466162
+            ],
+            [
+              -69.40771809237238,
+              -28.453524369971444
             ]
           ]
         ]
@@ -35942,6 +36172,344 @@
               -29.767673647161228
             ]
           ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-106-M-2026",
+        "expediente": "1124-106-M-2026",
+        "titular": "FRENTE MINERO SAS",
+        "mina": null,
+        "minerales": "cuarzo",
+        "departamento": "Valle Fértil",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-10",
+        "datum": "posgar2007",
+        "centroide_lat": -30.523481,
+        "centroide_lon": -67.678616
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.69750093086428,
+          -30.51639815973662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-249-5-2025",
+        "expediente": "1124-249-5-2025",
+        "titular": "SANCHEZ IVAN RENE",
+        "mina": null,
+        "minerales": "cuarzo",
+        "departamento": "Valle Fértil",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-10",
+        "datum": "posgar2007",
+        "centroide_lat": -30.530563,
+        "centroide_lon": -67.659732
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.65973175434627,
+          -30.530562916783175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-249-8-2025",
+        "expediente": "1124-249-8-2025",
+        "titular": "SANCHEZ IVAN RENE",
+        "mina": null,
+        "minerales": "cuarzo",
+        "departamento": "Valle Fértil",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-10",
+        "datum": "posgar2007",
+        "centroide_lat": -30.530563,
+        "centroide_lon": -67.659732
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.65973175434627,
+          -30.530562916783175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-012-1-07",
+        "expediente": "1124-012-1-07",
+        "titular": "HUGO ARTURO BOSQUE",
+        "mina": null,
+        "minerales": "",
+        "departamento": "Ullum",
+        "estado": "cateo_exploracion",
+        "estado_label": "Permiso de cateo / exploración",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-11",
+        "datum": "posgar2007",
+        "centroide_lat": -30.830087,
+        "centroide_lon": -68.802003
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -68.84408962872605,
+              -30.869886335643805
+            ],
+            [
+              -68.76999517772273,
+              -30.869775895346354
+            ],
+            [
+              -68.77015782650562,
+              -30.84103933361426
+            ],
+            [
+              -68.78154338680234,
+              -30.78482047625386
+            ],
+            [
+              -68.84422687736311,
+              -30.784910934944207
+            ],
+            [
+              -68.84408962872605,
+              -30.869886335643805
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-378-F-2022",
+        "expediente": "1124-378-F-2022",
+        "titular": "FUENTES VICTOR GUILLERMO",
+        "mina": null,
+        "minerales": "oro, plata",
+        "departamento": "Iglesia",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-11",
+        "datum": "posgar2007",
+        "centroide_lat": -30.373864,
+        "centroide_lon": -69.872146
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.40616374095009,
+          -29.451222926199282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-430-G-2024",
+        "expediente": "1124-430-G-2024",
+        "titular": "GOLDEN MINING $.A",
+        "mina": null,
+        "minerales": "oro",
+        "departamento": "Ullum",
+        "estado": "otro",
+        "estado_label": "Otro / sin clasificar",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-11",
+        "datum": "posgar2007",
+        "centroide_lat": -30.957611,
+        "centroide_lon": -68.858532
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.85853193094492,
+          -30.95761144052435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-472-L-2020",
+        "expediente": "1124-472-L-2020",
+        "titular": "JUAN JOSE LOVERA",
+        "mina": null,
+        "minerales": "oro",
+        "departamento": "Ullum",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 2,
+        "meses": "2026-11",
+        "datum": "posgar2007",
+        "centroide_lat": -30.297423,
+        "centroide_lon": -68.827744
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.7969566106623,
+          -29.637234754852955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "?calingasta|fuentes victor guillermo|",
+        "expediente": null,
+        "titular": "FUENTES VICTOR GUILLERMO",
+        "mina": null,
+        "minerales": "oro",
+        "departamento": "Calingasta",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-11",
+        "datum": "posgar2007",
+        "centroide_lat": -30.373864,
+        "centroide_lon": -69.872146
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.40616374095009,
+          -29.451222926199282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-247-S-25",
+        "expediente": "1124-247-S-25",
+        "titular": "Sánchez Ivan Rene",
+        "mina": null,
+        "minerales": "",
+        "departamento": "Valle Fértil",
+        "estado": "servidumbre",
+        "estado_label": "Servidumbre minera",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-12",
+        "datum": "posgar2007",
+        "centroide_lat": -30.518769,
+        "centroide_lon": -67.608294
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -67.65383526085643,
+              -30.528338444013908
+            ],
+            [
+              -67.56675211901575,
+              -30.5160330082052
+            ],
+            [
+              -67.57469646594335,
+              -30.514505763108378
+            ],
+            [
+              -67.57636766574598,
+              -30.514195743431916
+            ],
+            [
+              -67.62789128513377,
+              -30.517449675432395
+            ],
+            [
+              -67.65022417049443,
+              -30.522088752222935
+            ],
+            [
+              -67.65383526085643,
+              -30.528338444013908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "1124-457-B-2012",
+        "expediente": "1124-457-B-2012",
+        "titular": "HUGO ARTURO BOSQUE Y MARTHA CAROLINA MANINI GARCIA",
+        "mina": null,
+        "minerales": "oro",
+        "departamento": null,
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-12",
+        "datum": "posgar2007",
+        "centroide_lat": -29.904947,
+        "centroide_lon": -68.847794
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.84779391806485,
+          -29.904946718832406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "clave": "243.114-P-87",
+        "expediente": "243.114-P-87",
+        "titular": "Minera Sud Argentina S.A",
+        "mina": "tramitada en autos",
+        "minerales": "oro",
+        "departamento": "Calingasta",
+        "estado": "edicto_mensura",
+        "estado_label": "Edicto de mensura",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-12",
+        "datum": "posgar2007",
+        "centroide_lat": -31.296505,
+        "centroide_lon": -70.338129
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.3381285629943,
+          -31.29650471398499
         ]
       }
     }

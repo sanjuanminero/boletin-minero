@@ -1,0 +1,666 @@
+Boletín Oficial E
+
+EDICTOS DE MINAS
+
+| EDICTO DE CATEO
+BOLETIN OFICIAL DE LA PROVINCIA DE SAN JUAN
+Expte. N” 1124-286-0-24, -
+
+El Sr. Director de Despacho Minero del Ministerio de Minería, comunica en autos,
+que se ha presentado OEPE S.R.L. - s/Exploración, en el Dpto. de Iglesia, quedando
+registrada de la siguiente manera.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PLANA Y
+v 6.635.543.87 2.481.464.95
+v2
+e
+4
+
+v
+vs 6.632.186.00
+6.632.186.00 2.481.464.95
+
+SUPERFICIE REGISTRADA. 703.40 Hac.
+
+Por Resolución N* 87-DDM-25, Inscríbase el presente pedido a nombre de MAREF S.A., Publicar
+edicto 2 veces en el termino de 10 días, en el Boletín oficial, cartel aviso en la puerta de la Oficina.
+Acredite el peticionante en el término de 30 días, haber efectuado la publicación ordenada. Cítese a
+la titular del inmueble donde se ubica el permiso de exploración Parcela N.C.N* 17-76-441441,
+Propietario Fideicomisos y Mandatos S.A. CUIT N* 30-70724534-0, ubicación Ruta Prov. 436
+Dpto. Iglesia- Inscripto al Folio Real Matricula N* 18- año 2019, Parcela N.C.N* 17-90-155290,
+Propietario Obredor y Girini S CC s/n Doc. Ubicación Ruta Prov. N* 430- Dpto. Iglesia- Inscripto
+al N* 60 F* 60 T* 4- Dpto. Iglesia año 1970. Para que en el termino de de 20 días de notificados
+formulen las presentaciones que crean conveniente a sus derechos. Acredite la peticionante en el
+término de 30 días, haber efectuado la publicación ordenada.
+
+Fdo. Dr. Leandro Bazan Fernández, Director Despacho Minero, Ministerio de Minería.
+
+San Juan, 21 de Octubre de 2025
+
+Escr. 1. Florencia Beltrán
+
+2 de Minas
+inisterio de Minería
+
+N” 14.353 Octubre 30-31 $ 4.130.-
+San Juan, Jueves 30 de Octubre de 2025 Pág. 286.017
+
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-499-B-09.-
+
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+presentado Bosque Hugo Arturo, Elizondo Dina Myriam, Barrera Eduardo Antonio y
+Cociuffo Teresa Elizabeth, Solicitando la Mensura de la Mina MIGUELINA, en el
+Dpto. De Calingasta, se encuentra en las siguientes coordenadas:
+
+COORDENADAS- GAUSS KRUGER- PGA 94
+
+VERTICE PLANA X | PLANA Y
+6.623.770.64 2.394.337.74
+COORDENADAS- PERIMETRO MINA- GAUSS KRUGER- PGA 94
+VERTICE PLANA X PLANA Y
+Vi 6.633.507.88 | 2.393.022.28
+v2 6.633.507.88 2.396.168.01
+
+v3 6.623.499.92 2.396.168.00
+va4 6.623.499.88 2.393.023.81
+
+PERTENENCIA 1
+
+Y
+VI 6.623.811.25 | 2.393.023.72
+vz 6.623.811.25 | 2.396.168.00
+V3 6.623.499.92 | 2.396.168.01
+va 6.623.499.88 | 2.393.023.81
+
+SUPERFICIE. 100 Has.
+
+AREA DE RECONOCIMIENTO. 3.147,46 HAS.
+
+AREA DE PEDIDO DE MENSURA. 100 HAS.
+
+OBSERVACIONES. Se informa las coordenadas de los vértices que conforman el perímetro
+de la mina tramitada en autos, se tienen presentes, las coordenadas de | pertenencia consignadas en
+Fs. 76/83, las que serán verificadas en campo al momento de las operaciones de Mensura, para
+posteriormente procederse a la registración definitiva, conforme lo establecido en el código de
+Minería y Código de procedimientos Mineros.
+
+Asimismo, se notifica que los colindantes de autos, son los siguientes derechos mineros. Cateo
+Expte. N* 1124539-C-2007, Expte. N* 1124-00009-2021, la Labor Legal denunciada a fs. 78, se
+ubica dentro de la pertenencia N* 1- TT
+
+Por Res. N* 70-DDM-25, Art. 1*, Publíquese por tres veces en el termino de 15 días, Cartel aviso
+en la puerta de la oficina, por quince días. Acrediten el peticionante en el término de treinta (30)
+días de haber efectuado la publicación ordenada, bajo apercibimiento de tener por no presentado el
+pedido de mensura y caducar sus derechos.
+Fdo. Dr. Leandro Bazan Fernández, Director Despacho Minero, Ministerio de Minería
+
+San Juan, 10 de Septiembre del 2025
+
+. M. afencia Beltrán
+Minisleño e
+N” 14.162 Octubre 16-23-30 $ 3.960.-
+
+Pág. 286.018 San Juan, Jueves 30 de Octubre de 2025
+
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+EXPTE. N” 1124-000691-X-2010. -
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha presentado
+
+Glencore Pachon S.A., Solicitando la Mensura de la Mina Pachon 24, en el Dpto. De
+
+Calingasta, se encuentra en las siguientes coordenadas:
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICES PLANAS X
+
+6483793.50 2366236.10
+
+v2 6483793.50 2367911.09
+6480838.97 2367911.09
+6481943.51 2366831.10
+648187351 2366761.10
+
+NOTA: por convención el Vértice A corresponde al esquinero superior-izquierdo (NO) los siguientes en sentido en sentido
+horario.
+
+COORDENADAS GAUSS KRUGER PGA 94
+
+VERTICES PLANAS X PLANAS Y
+LL 6481891.00 2366914.00
+
+NOTA: la Labor Legal se encuentra dentro del área de reconocimiento, ubicada en la pertenencia N' 3 y se registra según las
+coordenadas antes puestas. :
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA "94
+
+PERTENENCIA 1 PERTENENCIA 2
+Xx Y VERTICE X Y
+| —1 — | 6483793.50 | 2366236.10 1 6483164.02
+| —2 — | 648379350 | 2367911.09 2
+: 2367911.09 | 3 6482452.31 | 2367911.09
+6483164.02 | 2366408.22 4 | 6482452.31 | 2366602.83
+| SUPERFICIE 100 ha SUPERFICIE 100ha —_-
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 3 | PERTENENCIA 4
+VERTICE | Xx | Y | VERTICE | Xx
+| 6482452.31 | 2366602.83 | 1 6481524.14
+6482452.31 | 2367911.09 6481524.14
+6481524.14 | 2367911.09
+
+6481524.14
+6481943.51 | 2366831.10
+6481873.51 | 2366761.10
+SUPERFICIE 100 ha
+
+2367241.15
+
+SUPERFICIE 23.04 ha
+
+ú
+
+San Juan, Jueves 30 de Octubre de 2025
+
+Pág. 286.019
+
+di Boletín Oficial
+
+Observaciones: Se registran las coordenadas de los vértices que conforman el perímetro de
+la mina de autos. Se tienen presentes, las coordenadas de cada una de las 4 pertenencias
+consignadas en fs. 36/43 y Labor Legal replanteada a fs. 144/155 respectivamente, las que,
+verificadas al momento de las operaciones de mensura, se procederá a la registración
+definitiva, conforme al Código de Minería y Código de Procedimientos Mineros.
+
+Colindantes: Manifestación de Descubrimiento Expediente N* 1124-000602-P-1996 “SANDRA”,
+Manifestación de Descubrimiento Expediente N” 1124-000256-X-2013 “PACHON 27”, Manifestación de
+Descubrimiento Expediente N* 414-000170-P-2004 “MONDAQUITA”, Manifestación de Descubrimiento
+Expediente N* 1124-000259-X-2013 “MONDACA 11”. /////
+
+1111 "
+
+Por Res. N* 86-DDM-25, Art. 1*, Publíquese por tres veces en el termino de quince días, Cartel aviso en la
+puerta de la oficina, llamando por quince días Art. 84 del código de minería a quienes consideren con
+derechos a deducir oposiciones. Acrediten el peticionante en el término de treinta (30) días de haber
+efectuado la publicación ordenada, bajo apercibimiento de tener por no presentado el pedido de mensura y
+caducar sus derechos.
+
+Fdo. Dr. Leandro Bazán Fernández, Director Despacho Minero, Ministerio de Minería
+
+San Juan, 2ERROSE0s.
+—
+
+-IFrencia Belt-4
+
+Escribana de Minas
+
+N” 14.307 Octubre 29/31 $ 14.720.-
+
+Pág. 286.020 San Juan, Jueves 30 de Octubre de 2025
+
+Boletín Oficial
+
+| VERTICE x Y VERTICE x Y
+6.479793.51 | 2.378661.05 2 [ 647979351 | 2.379911.06
+| 647899351 | 2.378661.05 3 | 6.47899351 | 2.379911.04
+6.47899351 | 237741105 4 6.478993.51
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-000006-M-2010.-
+
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+
+presentado Glencore Pachon S.A., Solicitando la Mensura de la Mina MELISA, en el
+
+Dpto. De Calingasta, se encuentra en las siguientes coordenadas:
+
+COORDENADAS PERIMETRO MINA- GAUSS KRUGER PGA 94
+
+a
+
+vi 6.479793.51. 2.374911.06.
+6. 47979351, 2.379911.04.
+6.475793,53, 2.379911.04,
+6.475793.53. 2.374911.06.
+NOTA: por convención el Vértice A corresponde al esquinero superior-izquierdo (NO), y los siguientes en el sentido horario.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICE De a Y
+L.L. 6.475.823.00 2.377.417.00
+
+NOTA: la Labor Legal se encuentra dentro del area de reconocimiento, ubicada en la pertenencia N" 19 y se registra según las
+coordenadas antes puestas. PE:
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA "94
+PERTENENCIA 1 PERTENENCIA 2
+
+VERTICE x Y VERTICE Xx ;
+1 647979351 2374911.06 , 1 647979351 2376161.06
+2 647979351 2376161.06 2 6479793.51 - 2377411.05
+3 647899351 2376161.06 3 647899351 2377411:05
+4 647899351 2374911.06 4 647899351 2376161.06
+
+SUPERFICIE 100 Ha SUPERFICIE 100 Ha
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA '94
+PERTENENCIA 3 PERTENENCIA 4
+
+2.378661.05
+
+SUPERFICIE 100 Ha
+
+N
+
+,
+
+San Juan, Jueves 30 de Octubre de 2025
+
+Pág. 286.021
+
+Boletín Oficial
+
+. PLANILLA DE COORDENADAS GAUSS KRUGER PGA “94 |
+
+PERTENENCIA 5 PERTENENCIA 6
+VERTICE Xx Y
+6.478993.51 2.374911.06 6.478993.51 2.376161.06
+6.478993.51 2.376161.06 6.478993.51 2.377411.05
+2.376161.06 6.478193.50 2.377411.05
+2.374911.06 6.478193.50 2.376161.06
+SUPERFICIE 100 Ha
+
+VERTICE
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+E pee PERTENENCIA 7 | PERTENENCIA 8
+
+VERTICE Y | VERTICE Da
+6.478993.51
+
+Y
+
+2.377411.05 1 6.478993.51 2.378661.05
+6.478993.51 2.378661.05 6.478993.51 2.379911.04
+, 6.478193.50 2.378661.05
+
+6.478193.50 2.379911.04
+6.478193.50 2.377411.05
+
+NA 6.478193.50 2.378661.05
+
+| SUPERFICIE 100 Ha SUPERFICIE 100 Ha
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+PERTENENCIA 9 PERTENENCIA 10
+
+Y
+2.376161.06
+
+2.374911.06
+
+6.478193.50 1 | 6.478193.50
+
+| 2 6.478193.50 2.376161.06 6.478193.50 2.377411.05
+3 6.477393.50 2.376161.06 6.477393.50 2.377411.05
+4 6.477393.50 2.374911.06 6.477393.50 2.376161.06
+
+SUPERFICIE 100 Ha SUPERFICIE 100 Ha
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 11 PERTENENCIA 12
+
+De Y VERTICE De Y
+6.478193.50 2.377411.05 6.478193.50 2.378661.05
+6.477393.50 2.378661.05 3
+6.477393.50 2.377411.05 | 6.477393.50 2.378661.05
+
+SUPERFICIE 100 Ha | SUPERFICIE 100 Ha |
+
+Pág. 286.022 San Juan, Jueves 30 de Octubre de 2025
+
+Boletín Oficial
+
+VERTICE
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+PERTENENCIA 13 — |] — PERTENENCIA 14
+x Y VERTICE Y
+6.477393.50 2.374911.06 T 6.477393.50 2.376161.06
+6.477393.50 2.376161.06 2 6.477393.50 2.377411.05
+6.476593.50 2.376161.06 3 6.476593.50 2.377411.05
+6.476593.50 2.374911.06 4 6.476593.50 2.376161.06
+SUPERFICIE 100 Ha T SUPERFICIE 100 Ha |
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA '94
+
+PERTENENCIA 15
+
+PERTENENCIA 16
+
+6.477393.50 2.377411.05
+
+6.477393.50 2.378661.05
+
+VERTICE
+
+6.477393.50 2.378661.05 |-
+
+6.477393.50 2.379911.04
+
+6.476593.50 2.3378661.05
+
+6.476593.50 2.379911.04
+
+6.476593.50 2.377411.05
+
+6.476593.50 2.378661.05
+
+SUPERFICIE 100 Ha
+
+. SUPERFICIE 100 Ha
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+PERTENENCIA 17 — ..£.SW| PERTENENCIA 18
+VERTICE x Y VERTICE x Y
+1 6.476593.50 2.374911.06 1 6.476593.50 2.376161.06
+2 6.476593.50 2.376161.06 2 6.476593.50 237741105
+3 6.475793.53 2.376161.06 3 6.475793.53 2.377AL1.05
+4 6.475793.53 2.374911.06 4 | EN | ID
+
+SUPERFICIE 100 Ha
+
+SUPERFICIE 100 Ha
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA '94
+
+PERTENENCIA 19
+
+PERTENENCIA 20
+
+Y
+
+6.476593.50 2.378661.05
+
+6.476593.50 2.379911.04
+6.475793.53 2.379911.04
+
+VERTICE x Y VERTICE
+6.476593.50 237741105
+6.476593.50 2.378661.05
+6.475793.53 2.378661.05
+6.475793.53
+
+2.377411.05 |
+
+6.475793.53 2.378661.05
+
+SUPERFICIE 100 Ha |
+
+SUPERFICIE 100 Ha
+
+San Juan, Jueves 30 de Octubre de 2025
+
+ncia Beltrán
+de Minas
+Ministerip de Mineria
+
+Pág. 286.023
+
+Boletín Oficial
+
+AREA COMPRENDIDA. 2000. has.
+OBSERVACIONES. Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de las 20
+pertenencias consignadas a fs. 73/74, las que verificadas al momento de las
+operaciones de mensura, se procederse a la registración definitiva, conforme lo
+establecido en el Código de procedimientos Mineros. Colindante. Al Expediente de
+autos son los siguientes derechos Mineros N*1124-000133 —P-2008 (MONDACA 3),
+1124-000134-P-2008 (MONDACA 4),1124 -000465-1 -2008(Vanesa ), 1124-
+000659-2022( YUNQUE A), 1124-000661-2022 (YUNQUE C ),1124-000664-
+2022( YUNQUE F),1124-000665-2022(YUNQUE G),1124-000666-2022(YUNQUE
+H). 1124- 000005-X- 2010/////
+1111
+Por Res. N* 84-DDM-24, Art. 1*, Publíquese por tres veces en el termino de quince
+días, Cartel aviso en la puerta de la oficina, llamando por quince días Art. 84 del
+código de minería a quienes consideren con derechos a deducir oposiciones.
+Acrediten el peticionante en el término de treinta (30) días de haber efectuado la
+publicación ordenada, bajo apercibimiento de tener por no presentado el pedido de
+mensura y caducar sus derechos.
+Fdo. Prof. Roberto Villegas, Director Despacho Minero, Ministerio de Minería
+
+San Juan, 06 de Junio del 2024
+
+Y
+Escr. M.| Florencia Beltrán N e
+
+Escribana de Minas e [ No
+Ministerio de Minería
+
+AODE: vd
+
+N” 14.309 Octubre 29/31 $ 18.750.-
+
+Pág. 286.024 San Juan, Jueves 30 de Octubre de 2025
+
+Boletín Oficial
+
+San Juan, Jueves 30 de Octubre de 2025
+
+EDICTO DE CANTERA -
+BOLETIN OFICIAL DE LA PROVINCIA DE SAN JUAN
+Expediente N” 1124-326-M-21. -
+Solicitud de Canteras, - Registrada Catastralmente, Departamento de Iglesia, Nombre
+
+de la Cantera Argenta Unificada:
+
+COORDENADAS MENSURA GAUSS KRUGER PGA *94
+SUPERFICIE (SOLICITADA / REGISTRADA). 15,56 HA.
+
+VERTICES
+vi
+v3
+v4
+V6
+v7
+
+2.409.023.68
+
+2.409.047.50
+2.409.118.54
+2.409.142.10
+
+—ViI7 — | 6.74810.2 —| — 240921371 — |
+
+2.409.248.11
+
+20 — |  6.748.199662 | — 2409297115 |
+
+2.409.264.39
+
+2.409.380.06
+
+v25
+V26
+v27
+
+6.748.227.28 2.409.413.00
+
+6.748.214.15 2.409.450.83
+6.748.201.90 2.409.489.07
+
+Pág. 236.025
+
+di Boletín Oficial
+
+V28 6.748.171.18 2.409.513.68
+
+v29 6.748.131.22 2.409.515.14
+
+V30 6.748.092.06 2.409.505.49
+
+V31 6.748.053.22 2.409.494.58
+
+V32 6.748.013.42 2.409.487.94
+
+V33 6.747.976.07 2.409.473.50
+6.747.947.16 2.409.445.50
+
+V35 6.747.919.50 | 2.409.416.13
+
+V36 6.747.891.83 2.409.386.75
+
+V37 6.747.864.17 2.409.357.37
+
+NEL] 2.409.327.99
+
+Vv39
+
+Va40 6.747.781.18
+
+SUPERFICIE REGISTRADA. 15.56 Has.
+OBSERVACIONES. Teniendo en cuenta las coordenadas presentadas a Fs. 41, se
+cumple en informar que se registra la Cantera según las coordenadas que anteceden.
+Por Resolución N* 81-DDM-25 Ordena, Publíquese en el Boletín Oficial por Tres
+veces en el término de quince (15) días y fíjese cartel aviso en la puerta de la oficina.
+Llamando por veinte días posteriores al de la última publicación. Acredite la
+peticionante en el término de 20 días de haber efectuado la publicación ordenada.
+Fdo. Dr. Leandro Bazan Fernández, Director Despacho Minero, Ministerio de
+Minería.
+
+San Juan, 12 de Septiembre del 2025
+
+N” 14.310 Octubre 29/31 $ 6.630.-
+
+Pág. 286.026 San Juan, Jueves 30 de Octubre de 2025
+
+Boletín Oficial
+
+EDICTO DE REQUERIMIENTO
+Expte. NS 1124-366-G-24.
+
+El Sr. Director de Despacho Minero del Ministerio de Minería, comunica en autos, que se
+ha presentado Glencore Pachon S.A. s/ Servidumbre de Camino Y Ocupación, en el
+
+Departamento de Calingasta, quedando graficada de la siguiente manera. -
+
+CAMINO EL MOLLE
+
+6.466.608.48
+
+v9
+v10
+Vil | 6.465.856.08
+V12
+Vv13
+vi14
+v15
+
+PLANILLA DE COORDENADAS GAUS KRUGER PGA "94
+VERTICE PLANA X | PLANA Y
+
+Vi - 6.469.622.70 | 2.415.510.45
+v2 6.469.598.67 2.415.510.11
+V3 6.469.164.16 2.415.612.07
+Vá 6.469.192.36 2.415.344.20
+VS 6.468.679.43 2.415.283.07
+V6 6.467.996.12 2.415.694.13
+v7 6.467.386.50 | 2.415.290.54
+V8 6.467.243.41 2.415.093.17
+
+6.466.714.04 2.415.001.86
+
+2.414.799.71
+2.414.920.14
+
+6.465.098.41
+
+6.465.885.86 2.414.594.86
+6.465.632.09 | 2.414.537.90
+6.465.869.09 | 2.414.424.25
+6.465.437.18 2.414.430.35
+
+2.414.245.85
+
+v17 6.465.338.92 2.414.186.96
+Vi18 6.464,987.32 2.414.144.77
+V19 6.465.078.10 2.414.010.07
+
+PLATEA EL MOLLE
+
+PLANILLA DE COORDENADAS GAUS KRÚGER PGA 94
+
+VERTICE PLANA X PLANA Y
+| Vi 6.465.098.10 2.414.000.07
+v2 6.465.098.10 2.414.020.07
+
+2.414.020.07
+
+v3 6.465.078.10 |
+V4 6.465.078.10 |
+
+San Juan, Jueves 30 de Octubre de 2025
+
+2.414.000.07
+
+Pág. 286.027
+
+di Boletín Oficial
+
+Longitud de Camino Registrada. 10.36 Km.
+
+Ancho Camino Solicitado. 5 M
+
+Superficie Camino. 5.17 Hac. (5 Hac. 1785 M2).
+
+Superficie Platea. 0.04 Hac. (400M2).
+
+Ancho Declarado del Camino. 5 Metros
+
+OBSERVACIONES. La servidumbre de camino El Molle y Platea quedan registradas en
+las coordenadas que anteceden, de acuerdo a la presentación obrante a Fs. 16/18.
+
+Así mismo se informa que dicha Servidumbre beneficia a los siguientes derechos Mineros.
+Grupo Minero Pachon (Expte. N* 520946-P-97), Demasías Chorlo y Pachon 13 (Expte. N*
+942-P-97), Mondaquita (Expte. 414170-P-04), Sandra (Expte. N* 602-P-96), Mondaca 1
+(Expte. N* 1124096-P-08), Mondaca 2 (Expte. N* 1124-097-P-08), Mondaca 3 (Expte. N*
+1124133-P-08), Mondaca 4 (Expte. N* 1124134-P-08), Mondaca 5 (Expte. N* 1124135-P-
+08), Mondaca 6 (Expte. N* 1124136-P-08), Mondaca 7 (Expte. N* 1124137-P-08),
+Mondaca 8 (Expte. N* 1124138-P-08), Mondaca 9 (Expte. N* 1124139-P-08), Mondaca 10
+(Expte. N* 1124140-P-08), Mondaca 11 (Expte. N* 1124259-X-13), Mondaca 12 (Expte.
+N* 1124258-X-13), Mondaca 13 (Expte. N* 1124252-X-13), Chinchilla I (Expte. N* 373-
+C-96), Chinchilla II (Expte. N* 374-C-96), Chinchilla III (Expte. N* 375-C-96), Chinchilla
+1V (Expte. N* 376-C-96), Chinchilla V (Expte. N* 377-C-96), Patricia (Expte. N* 112405-
+X-10), Melisa (Expte. N* 112406-X-10), Pachon 23 (Expte. N* 962-P-96), Pachon 24
+(Expte. N* 1124691-X-10), Pachon 27 (Expte. N* 1124256-X-13), Carnicería I (expte. N*
+1124253-X-13), Carnicería II (Expte. N* 1124255-X-13), El Yeso (Expte. N* 1124439-X-
+14), Valentina (Expte. N* 677-B-96), Cateo 1124402-P-07, 1124507-P-07, 1013-B-95,
+1124149-P-07. la servidumbre de autos atraviesa los siguientes derechos Mineros, cateo
+Expte. N* 1124626-B-17.
+
+Platea el Molle se ubica dentro del cateo Expte. N* 1124626-B-17.
+
+Por Resolución N* 73-DDM-2025, se ordena practíquese el requerimiento a los propietario
+superficiales donde se ubica la servidumbre ocupación solicitada en autos, identificado en
+el informe adjunto de D.G. y Catastro NC. 16.20-210300 y que por Resolución N* 314-
+CM-24, se concedió la constitución previa de la servidumbre Minera de camino y
+Ocupación tramo El Molle, Departamento Calingasta a nombre de Glencore Pachon S.A.
+Publíquese en el Boletín Oficial por dos veces en el término de diez (10) días. Acredite la
+solicitante en el termino de treinta (30) días haber efectuado la publicación ordenada, bajo
+apercibimiento de tenerla por desistida. —
+
+Fdo. Dr, Leandro Bazan Fernández, Director de Despacho Minero, Ministerio de Minería
+
+San Juan, cd de 2.025. -
+
+N” 14.312 Octubre 29-30 $ 8.300.-
+
+Pág. 286.028 San Juan, Jueves 30 de Octubre de 2025

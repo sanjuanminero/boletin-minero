@@ -1,0 +1,211 @@
+Boletín Oficial
+
+EDICTOS DE MINAS
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-385-E-15
+El Director de Minería comunica que se ha presentado Elizondo Dina Myriam, solicitando la
+Mensura de la Mina ESPERANZA, en el Dpto. De Calingasta- SE ENCUENTRA EN LAS
+SIGUIENTES COORDENADAS...
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICE PLANA (X PLANA (Y
+les | 6.583.411.74 2.383.059.89
+
+Pág. 296.862
+
+VERTICE
+NA
+
+PLANA X
+6.585.594.90
+
+COORDENADAS PERIMETRO MINA- GAUSS- KRUGER PGA 94
+
+PLANA Y
+2.380.731.87
+
+v2 6.585.594.90 2.383.310.35
+v3 6.578.614.03 2.383.310.35
+v4 6.578.614.03 2.380.731.87
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE VERTICE DS Y
+6.585.206.81 | 2.380.731.87
+6.585.206.81 | 2.383.310.35
+6.584.818.69 | 2.383.310.35
+6.585.206.81 | 2.380.731.87 4 6.584.818.69 | 2.380.731.87
+SUPERFICIE. 100. HAS. SUPERFICIE. 100 HAS.
+E PERTENENCIA 3 PERTENENCIA 4
+VERTICE Xx Y VERTICE Xx Y
+1 6.584.818.69 | 2.380.731.87 1 6.584.430.56 | 2.380.731.87
+2 6.584.818.69 2.383.310.35 2 | 6.584.430.56 | 2.383.310.35
+3 6.584.430.56 | 2.383.310.35 3 | 6.584.042.44 | 2.383.310.35
+4 6.584.430.56 | 2.380.731.87 4 6.584.042.44 | 2.380.731.87
+SUPERFICIE. 100. HAS. SUPERFICIE. 100 HAS.
+
+UA
+
+Eser. M. Flogencl
+Ministerio de nNinena
+
+San Juan, Viernes 04 de Septiembre de 2026
+
+Boletín Oficial
+
+PERTENENCIA 5 PERTENENCIA 6
+VERTICE Xx Y VERTICE Xx Y
+1 6.584.042.44 | 2.380.731.87 1 6.583.654.32 | 2.380.731.87
+2 6.584.042.44 | 2.383.310.35 2 6.583.654.32 | 2.383.310.35
+3 6.583.654.32 | 2.383.310.35 3 6.583.266.20 2.383.310.35
+4 6.583.654.32 | 2.380.731.87 4 6.583.266.20 | 2.380.731.87
+SUPERFICIE. 100. HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 7 PERTENENCIA 8
+VERTICE Xx Y VERTICE Xx | Y
+1 6.583.266.20 | 2.380.731.87 1 6.582.878.08 | 2.380.731.87
+2 6.583.266.20 2.383.310.35 2 6.582.878.08 | 2.383.310.35
+3 6.582.878.08 | 2.383.310.35 3 6.582.489.96 | 2.383.310.35
+4 6.582.878.08 | 2.380.731.87 4 6.582.489.96 | 2.380.731.87
+
+SUPERFICIE. 100. HAS.
+
+SUPERFICIE. 100 HAS.
+
+4 6.580.549.35
+SUPERFICIE. 100. HAS.
+
+PERTENENCIA 9 PERTENENCIA 10
+VERTICE Xx Y VERTICE Xx Y
+6.562.489.96 | 2.380.731.87 1 6.582.101.83 | 2.380.731.87
+2 6.562.489.96 | 2.383.310.35 2 6.582.101.83 | 2.383.310.35
+3 6.582.101.83 2.383.310.35 3 6.581.713.71 |2.383.310.35
+| 4 6.582.101.83 | 2.380.731.87 4 6.581.713.71 |2.380.731.87
+SUPERFICIE. 100. HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 11 PERTENENCIA 12
+Y VERTICE Xx Y
+6.581.713.71 | 2.380.731.87 1 6.581.325.59 | 2.380.731.87
+6.581.713.71 | 2.383.310.35 2 6.581.325.59 | 2.383.310.35
+6.581.325.59 | 2.383.310.35 3 6.580.937.47 | 2.383.310.35
+6.581.325.59 | 2.380.731.87 4 6.580.937.47 | 2.380.731.87
+SUPERFICIE. 100. HAS. SUPERFICIE. 100 HAS.
+PERTENENCIA 13 PERTENENCIA 14
+Y VERTICE DS Y
+6.580.937.47 |2.380.731.87
+2 6.580.937.47 2.383.310.35
+3 6.580.549.35 2.383.310.35
+2.380.731.87
+
+"
+
+San Juan, Viernes 04 de Septiembre de 2026
+
+Pág. 296.863
+
+
+Boletín Oficial
+
+PERTENENCIA 15
+
+VERTICE | X Y
+1  |6.580.161.22|2.380.731.87
+
+2 6.580.161.22 | 2.383.310.35
+
+3 6.579.773.10 | 2.383.310.35
+4 6.579.773.10 | 2.380.731.87
+
+SUPERFICIE. 100. HAS.
+
+AREA COMPRENDIDA 1500 Has.
+
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes las coordenadas de cada una
+de las 15 pertenencias consignadas a Fs. 102/114 y labor Legal denunciada a fs.
+104, respectivamente, las que verificadas al momento de las operaciones de
+mensura, se procederá a la registración definitiva, conforme al Código de Minería y
+Código de Procedimientos mineros.
+COLINDANTES. Manifestación de Descubrimiento Expte. n* 1124-009-E-218,
+ESPERANZA 2, Manifestación de Descubrimiento Expte. n* 1124-000295-221,
+TRINIDAD 5.
+Por Resolución N? 77-DDM-2026, Ppublíquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, Llamando
+por 15 días Art. 84 del Código de Minería, Acredite la peticionante en el termino de
+30 días haber efectuado la publicación ordenada.
+
+San Juan, 19 de Agosto del 2.026. -
+
+N” 18.156 Agosto 21-28-Septiembre 04 $ 94.140.-
+
+Pág. 296.864
+
+San Juan, Viernes 04 de Septiembre de 2026
+
+Boletín Oficial ha
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-217-B-22
+El Director de Minería comunica que se ha presentado Bosque Hugo Arturo, solicitando la
+Mensura de la Mina MABEL 1, en el Dpto. De Calingasta- SE ENCUENTRA EN LAS
+
+SIGUIENTES COORDENADAS...
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 2007
+VERTICE ESTE (X NORTE (Y
+2.391.430.30 6.619.630.62
+
+COORDENADAS PERIMETRO MINA- GAUSS- KRUGER PGA 2007
+
+2.392.739.58 6.619.247.48
+2.390.239.58 6.619.247.81
+
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE| _X | Y — |vERTICE x Y
+448. 2.390.239.58
+
+— 1 |2.390.23958/6.620.448.19| 1 |2. -58 6.620.048.15
+— 2 |2392.73958/6.62044819| 2  |2.392.73958|6.620.047.83
+— 3 |25392.73958/6.620.047.83| 3  |2.392.739.58|6.619.647.84
+—4  12.390.239.58|6.620.048.15| 4 12.390.239.58|6.619.647.84
+SUPERFICIE.
+
+100 HAS.
+
+111
+
+San Juan, Viernes 04 de Septiembre de 2026 Pág. 296.865
+
+di Boletín Oficial
+
+PERTENENCIA 3
+
+VERTICE
+2.390.239.58 | 6.619.647.84 |
+2.392.739.58
+2.392.739.58 | 6.619.247.48 |
+2.390.239.58 | 6.619.247.81 |
+SUPERFICIE. 100. HAS.
+
+AREA COMPRENDIDA 300.00 Has.
+
+OBSERVACIONES: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presente, las coordenadas de cada una de
+las 3 pertenencias consignadas en Fs. 117/123 y Labor Legal denunciada a Fs.
+87/90, respectivamente las que verificadas al momento de las operaciones de
+Mensura, se procederá a la registración definitiva, conforme al Código de Minería y
+Código de procedimientos Mineros.
+Colindante. Cateo Expte. N* 1124009-21, ,Manif. de Descubrimiento Expte. N* 1360-
+B-95, DELTA 1 , Manif. de Descubrimiento Expte. N* 1124-591-B-08, VERDE, Manif.
+de Descubrimiento Expte. N* 1124-000218-22, MABEL 2.
+Las coordenadas informadas anteriormente se encuentran actualizadas según lo
+establecido en la Res. N* 241-CM-2025.
+Por Resolución N* 78-DDM-2026, Ppubliquese en el boletín oficial por tres veces en
+el termino de quince días, y fíjese cartel aviso en la puerta de la Oficina, Llamando
+por 15 días Art. 84 del Código de Minería, Acredite la peticionante en el termino de
+30 días haber efectuado la publicación ordenada.
+
+San Juan, 10 de Agosto del 2.026. -
+
+N? 18.155 Agosto 21-28-Septiembre 04 $ 57.420.-
+
+Pág. 296.866 San Juan, Viernes 04 de Septiembre de 2026

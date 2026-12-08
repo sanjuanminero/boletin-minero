@@ -37,6 +37,10 @@ def main():
     ap.add_argument("--sin-ocr", action="store_true", help="solo detectar días con minas")
     ap.add_argument("--ocr-detect", action="store_true",
                     help="OCR-detecta ediciones escaneadas sin capa de texto (2021). Caro.")
+    ap.add_argument("--incremental", action="store_true",
+                    help="Reusa calendario_minero.json + caché OCR: las ediciones ya vistas "
+                         "NO se re-bajan (sirve sin la caché de PDFs, p.ej. en la nube). "
+                         "Además conserva las ediciones previas que el mirror no liste.")
     a = ap.parse_args()
     os.makedirs(a.salida, exist_ok=True)
     pdf_dir = os.path.join(a.salida, "pdf"); os.makedirs(pdf_dir, exist_ok=True)
@@ -45,10 +49,51 @@ def main():
     ediciones = boletin.listar_ediciones(desde=a.desde, hasta=a.hasta)
     print(f"Ediciones en el rango: {len(ediciones)}")
 
+    # Modo incremental: calendario previo indexado por (fecha, item_id).
+    previo = {}
+    cal_path = os.path.join(a.salida, "calendario_minero.json")
+    if a.incremental and os.path.exists(cal_path):
+        try:
+            for c in json.load(open(cal_path, encoding="utf-8")):
+                previo[(c["fecha"], str(c["item_id"]))] = c
+        except Exception as ex:
+            print(f"  (calendario previo ilegible: {ex})")
+        vistos = {(e["fecha"], str(e["item_id"])) for e in ediciones}
+        faltan = [c for k, c in previo.items() if k not in vistos
+                  and a.desde <= c["fecha"] <= a.hasta]
+        if faltan:
+            print(f"  [incremental] {len(faltan)} ediciones previas que el mirror no listó: se conservan")
+            ediciones = list(ediciones) + [{"fecha": c["fecha"], "item_id": c["item_id"],
+                                            "item_url": None} for c in faltan]
+        print(f"  [incremental] {len(previo)} ediciones ya conocidas (no se re-bajan)")
+
     calendario, todos = [], []
     for e in sorted(ediciones, key=lambda x: x["fecha"]):
         destino = os.path.join(pdf_dir, f"{e['fecha']}_{e['item_id']}.pdf")
+        cache = os.path.join(ocr_dir, f"{e['fecha']}_{e['item_id']}.txt")
         pags = None
+
+        # Incremental: edición ya conocida y sin PDF local -> resolver desde calendario/caché.
+        prev = previo.get((e["fecha"], str(e["item_id"])))
+        if prev is not None and not os.path.exists(destino):
+            fila = {"fecha": e["fecha"], "item_id": e["item_id"],
+                    "paginas": prev.get("paginas"), "minas": bool(prev.get("minas")), "eventos": 0}
+            if fila["minas"] and not a.sin_ocr:
+                if not os.path.exists(cache):
+                    if not e.get("item_url"):
+                        print(f"  {e['fecha']}: con minas pero sin caché OCR ni URL — se omite")
+                        calendario.append(prev); continue
+                    prev = None  # sin caché: cae al flujo normal (baja y OCR-ea)
+                else:
+                    peds = P.parsear_boletin(open(cache, encoding="utf-8").read())
+                    fila["eventos"] = len(peds)
+                    for p in peds:
+                        p.crudo = f"[{e['fecha']}] " + p.crudo
+                        todos.append((e["fecha"], p))
+            if prev is not None:
+                calendario.append(fila); continue
+        if not e.get("item_url") and not os.path.exists(destino):
+            continue
         if not os.path.exists(destino):
             # solo consultamos el item (HTTP) si hay que bajar el PDF
             url, nombre, pags = boletin.link_descarga(e["item_url"])
@@ -65,7 +110,6 @@ def main():
             except Exception:
                 pags = None
         hay = boletin.tiene_edictos_de_minas(texto)
-        cache = os.path.join(ocr_dir, f"{e['fecha']}_{e['item_id']}.txt")
 
         # OCR-detección para años ESCANEADOS sin capa de texto (2021), solo con --ocr-detect.
         # Cachea el resultado (aunque sea vacío = marcador de 'sin minas') para no re-OCR-ear.
@@ -128,16 +172,21 @@ def main():
     # mirror del boletín falla y lista 0 ediciones) NO pisar un modelo.json que ya
     # tiene datos. Sin esto, un fallo de red en la corrida diaria borra toda la base.
     modelo_path = os.path.join(a.salida, "modelo.json")
-    if not expedientes and os.path.exists(modelo_path):
+    if os.path.exists(modelo_path):
         try:
             prev = json.load(open(modelo_path, encoding="utf-8"))
             n_prev = len(prev.get("expedientes", []))
         except Exception:
             n_prev = 0
-        if n_prev:
+        if n_prev and not expedientes:
             print(f"\n[GUARDIÁN] 0 expedientes en esta corrida y el modelo existente "
                   f"tiene {n_prev}. No se sobrescribe (probable fallo del listado/red).")
-            return
+            raise SystemExit(2)
+        # La base solo crece: una caída fuerte = listado parcial del mirror, no datos reales.
+        if n_prev and len(expedientes) < 0.9 * n_prev:
+            print(f"\n[GUARDIÁN] {len(expedientes)} expedientes vs {n_prev} previos (caída >10%). "
+                  f"No se sobrescribe (probable listado parcial del mirror).")
+            raise SystemExit(2)
 
     with open(os.path.join(a.salida, "calendario_minero.json"), "w", encoding="utf-8") as f:
         json.dump(calendario, f, ensure_ascii=False, indent=2)

@@ -1,0 +1,287 @@
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+presentado Desarrollo de Prospectos Mineros S.A., Solicitando la Mensura de la
+
+Mina JOSEMARIA 6, en el Dpto. De Iglesia, se encuentra en las siguientes
+
+coordenadas:
+
+EDICTOS DE MINAS
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-00034-D-22.-
+
+LANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+P
+VERTICE x
+LL. 6.847.075.00
+
+COORDENADAS PERIMETRO - GAUSS KRUGER PGA 94
+
+2.446.885.00
+
+6.846.467.46
+6.846.467.46
+6.846.591.94
+6.846.591.94
+6.847.351.96
+6.847.351.94
+
+VERTICES PLANAS X PLANAS Y
+vi 6.847.441.93 2.445.860.76
+
+Y2 6.847.441.93 2.453.018.79
+
+v3 6.849.591.92 2.453.004.72
+6.849.591.92 2.456.260.77
+
+vS 6.843.291.95 2.456.260.77
+
+VO 6.843.291.95 2.454.510.82
+
+v7 6.844.491.95 2.454.510.82
+
+v8 6.844.491.95 2.453.510.82
+
+2.453.510.82
+2.445.510.82
+2.445.510.82
+2.445.460.82
+2.445.460.82
+2.445.860.82
+
+Boletín Oficial
+
+Pág. 263.044
+
+San Juan, Jueves 29 de Febrero de 2024
+
+Boletín Oficial
+
+LA
+
+PERTENENCIA 1 PERTENENCIA 2 |
+VERTICE Xx | Y VERTICE Xx Y
+1 6.847.441.93 | 2.445.860.76 1 6.847.441.93 | 2.446.530.34
+2 6.847.441.93 | 2.446.530.34 2 | 6.847.441.93 | 2.447.556.54
+3 6.846.467.46 | 2.446.530.34 3 6.846.467.46 | 2.447.556.54
+4 6.846.467.46 | 2.445.510.82 4 6.846.467.46 | 2.446.530.34
+5 6.846.591.92 | 2.445.510.82 — —] s.
+6 6.846.591.92 | 2.445.460.82 —- mu. .
+: 6.847.351.96 | 2.445.460.82 m" . —
+6.847.351.96 | 2.445.860.76 _ —— == |
+ETA 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+¡e 3 PERTENENCIA 4
+VERTICE VERTICE Xx Y
+1 6.847. a = 2.447. -— 54 1 6.847.441.93 | 2.448.582.74
+2 6.847.441.93 | 2.448.582.74 2 6.847.441.93 | 2.449.608.93
+: 6.846.467.46 | 2.448.582.74 : [6 .846.467.46 | 2.449.608.94
+6.846.467.46 | 2.447.556.5 6.846.467.46 | 2.448.582.74
+ENTE 100 Has. 00M2 FERCA 100 Has. 00M2
+< iu 5 PERTENENCIA 6 |
+VERTICE mn Xx Y
+4 6. == 441.93 | 2.449. -— 94 E 847.441.93 OE
+E .93|2.450.635.13 6.847.441.93 | 2.451.661.33
+— 6.846.467.46 EE 450.635.13 6. jet 467.46 | 2.451.661.33
+6.846.467.46 | 2. 1 PEDO 94 — 846.467.46 | 2.450.635.13
+UFENEIO 100 Has. 00M2 E ——— 100 Has. 00M2
+PERTENENCIA 7 | PERTENENCIA 8 1
+VERTICE | Xx Y VERTICE DA Y
+.847.441.93 |2.451.661.33 1 6.847.441.93 | 2.452.687.53
+
+6.847.441.93 | 2.452.687.
+
+6.847.441.93 | 2.453.018.79
+
+6.849.591.92 | 2.453.004.72
+
+as | Cd | ED |
+
+6.846. 407: 46 | 2.451.661.33
+
+4 6.849.591.92 | 2.453.230.69
+
+E
+
+E 6.846.467.46 | 2.453.230.69
+
+53 2
+6.846.467.46 | 2.452.687.53 3
+
+6 6.846.467.46 |2.452.687.53 |
+
+SPERMCE 100 Has. 00M2
+
+SUPERFICIE. 100 Has. 00M2
+
+San Juan, Jueves 29 de Febrero de 2024
+
+Pág. 263.045
+
+LULA
+
+6.848.621.12 |2. 453 230. 69
+
+PERTENENCIA 9 PERTENENCIA 10
+VERTICE Y
+
+1 6.849,591.92 2.454.260.77
+
+2 | 6.849.591.92 | 2.454.260.77 : 6.849.591.92 | 2.455.260.77
+
+6.848.621.12 2.455.260.77
+
+6. 848. 591. 92 2.454.260.77 |
+
+SUPERFICIE. 100 Has. 00M2
+
+O 100 Has. 00M2
+
+PERTENENCIA 11
+
+PERTENENCIA 12
+
+VERTICE Y
+
+VERTICE
+
+1 6.849.591.,92 | 2.455.260.77
+
+: 6.849.591.92 ( 2.456.260.77
+
+6.848.591.92 | 2.456.260.77
+ri 6.848.591.92 | 2.455.260.77
+SUPERFICIE. 100 Has. 00M2
+
+.. 454. 260. 77
+
+6.847.591,92 | 2.455.260.77
+
+SUPERFICIE. 100 Has. 00M2
+
+SUPERFICIE. 100 Has. 00M2
+
+| PERTENENCIA 15
+
+PERTENENCIA 16
+
+Xx Y VERTICE Xx Y |
+6.847.650.32 | 2.453.230.69 1 6.847.591.92 | 2.454.260.77 |
+ML - 650.32 | 2.454.260.77 6.847.591.92 | 2.455.260.77
+
+2.454.260.77 6.846.591.92 | 2.455.260.77
+
+2.454.260.77
+
+Y
+
+— 1  |6.847.591.92|2.455.260.77
+
+2.456.260.77
+6.846.591.92 2.455.260.77
+
+1 2  |6.847.591.92|2.456.260.77
+3 “
+
+PERTENENCIA 18
+VERTICE Xx Y
+FP 1 |6846679.53|2.453.230.69|
+
+6.845.425.32 | 2.454.260.77
+6.845.425.32 | 2.453.510.82
+
+2
+3
+4
+5
+
+6.846.467.46 | 2.453.510.82
+
+6 6.846.467.46 | 2.453.230.69 |
+
+SUPERFICIE. 100 Has. 00M2
+
+| SUPERFICIE. 100 Has. 00M2
+
+Boletín Oficial
+
+Pág. 263.046
+
+San Juan, Jueves 29 de Febrero de 2024
+
+Boletín Oficial
+
+III
+PERTENENCIA 19 PERTENENCIA 20
+VERTICE VERTICE
+6.846.591.92 260. 260.
+
+1 92 |2.454.260.77| 1  |6.846591.92
+| 6.846.591.92 |2.455.260.77| 2 — |6.846591.2
+6.845.591.92
+6.845.591.92 |2.454.260.77| _4 _ |6.845.591.92
+
+PERTENENCIA 21 PERTENENCIA 22
+
+SUPERFICIE. 100 Has. 00M2
+
+VERTIE| XX | Y  |VERTIE| XX | Y
+| 1  |6845.425.32|2.453.510.82| 1 |6.845.591.92|2.454.260.77|
+— 2  |6845.42532|2.454260.77| 2 — |6.845.591.92|2.455.260.77
+— 4  |6844.591.92]|2.455260.77| 4 — |6.844.591.92|2.454.260.77|
+Ss  |6844225.19|245526077] — | — | — |
+— 6  |6804225.19)245451082] —— | — | — |
+— 7  |680449195|)2458451082| — | — | — |
+— 8  |680449195)245351082] -— | — | — |
+br RE
+| 1 — |6.845.591.92 | 2.455.260.77 1 6.844.591.92
+— 2  |6845.591.92]2.456260.77| 2 — |6.844.591.92|2.456.260.77|
+| 3  |6844.591.92|2.456.260.77| 3  |6.843.591.92|2.456.260.77|
+— 4  |6844.591.92]2.455260.77| 4 — |6.843.591.92|2.455.260.77|
+
+VERTICE | X | Y
+2.454.510.82
+2.455.260.77
+2.455.260.77
+
+2.456.260.77
+2.454.510.82
+
+AREA DE RECONOCIMIENTO. 2500.00.
+
+AREA DE PEDIDO DE MENSURA. 2500.00 HAS.
+
+6.843.591.92 | 2.456.260.77
+
+San Juan, Jueves 29 de Febrero de 2024 Pág. 263.047
+
+a Boletín Oficial
+
+117
+OBSERVACIONES. Se informa que la Manifestación tramitada en autos se registra
+en las coordenadas que anteceden, se tienen presente las coordenadas de cada una de
+las 25 pertenencias consignadas en Fs. 48/64. Dichas coordenadas serán verificadas
+en campo al momento de las operaciones de mensura, para posteriormente se
+procederá a la registración definitiva, conforme lo establecido en el código de
+Minería y Código de procedimientos Mineros.
+Del mismo modo se notifica que los colindantes de autos son los siguientes derechos
+Mineros Manifestación, Expte. 101-B-1998, VICUÑA 3, Expte. N* 490-B-1996,
+PANCHO III, Expte. N* 65-C-2006, BATIDERO II, Expte. 1124249-1-2012, JM I,
+Expte. N* 112400035-2022, JOSE MARIA 7, Expte. 145-C-2004, VICUÑA 6-
+Cateo, Expte. 1124237-D-2019, CANTERA Expte. 112400088-2022, CANTERA 22,
+SERVIDUMBRE, Expte. 425-000354-2002, SERVIDUMBRE DE CAMPAMENTO
+1124594-F-2017, SERVIDUMBRE DE CAMINO, Expte. 1124314-D-2018,
+servidumbre de camino, La labor legal denunciada a fs. 63 Vta. se ubica dentro de la
+pertenencia N* 2.
+Por Res. N* 07-DDM-24, Art. 1*, Publíquese por tres veces en el termino de 15 días,
+Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante en el
+término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+derechos.
+Fdo. Prof. Roberto Ariel Villegas, Director Despacho Minero, Ministerio de Minería
+San Juan, 21 de Febrero del 2024
+
+No 87.830 Febrero 27/29 $ 5.760.-
+
+Pág. 263.048 San Juan, Jueves 29 de Febrero de 2024

@@ -1,0 +1,876 @@
+EDICTOS DE MINAS
+
+EDICTO DE MENSURA
+
+Expediente N” 1124-486-G-21.-
+
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+
+presentado Golden Mining S.A., Solicitando la Mensura de la Mina ARGELIA, en el
+
+Dpto. De Ullum, se encuentra en las siguientes coordenadas:
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA "94 |
+
+VERTICES PLANAS X PLANAS Y
+vi 6.594.591.00 2.501.610.68
+v2 6.594.591.07 2.504.040.11
+v3 6.593.978.75 2.504.227.78
+v4 6.594.147.38 2.504.796.26
+vYS5 6.594.641.22 2.504.649.78
+VY6 6.594.640.52 2.505.507.67
+v7 6.598.590.72
+
+v8 6.598.590.71
+v9
+
+2.505.507.57
+
+2.506.615.36
+
+6.596.792.53
+V10 6.596.792.49 2.510.205.40
+Vii 6.591.732.99 2.510.205.37
+VI2 6.591.733.43 2.501.610.78
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+VERTICES PLANAS X PLANAS Y
+LL 6.593.917.51
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE X Y VERTICE De Y
+1 6.598.590.72 | 2.505.507.57 1 6.597.688.34 | 2.505.507.59
+2 6.598.590.72 | 2.506.615.33 2 6.597.688.34 2.506.615.32 |
+3 6.597.688.34 | 2.506.615.33 3 6.596.792.53 2.506.615.32 |
+4 |6.597.688.34 2.505.507.57 4 6.596.792.53 | 2.505.507.59
+
+SUPERFICIE, 100 Has. 00M2
+
+SUPERFICIE. 100 Has. 00M2
+
+Boletín Oficial
+
+Pág. 255.708
+
+San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial
+
+VERTICE
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+PERTENENCIA 5 PERTENENCIA 6
+vn VERTE :
+6.596.792.51 | 2.507.723.02 A 6.596.792.51 | 2.508.830.72
+2 6.596.792.51 | 2.508.830.72 6.596.792.51 | 2.509.938.43
+3 6.595.890.21 | 2.508.830.72 6.595.890.21 | 2.509.938.43
+
+6.595.890.21 | 2.507.723.02 6.595.890.21 | 2.508.830.72
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+PERTENENCIA 7 PERTENENCIA 8
+
+595.890.21 | 2.505.507.63 PO 6.595.890.21 | 2.506.615.32
+
+2 6.595.890.21 | 2.506.615.32 6.595.890.21 | 2.507.723.02
+
+3 6.594.987.21 | 2.506.615.32 6.594.987.21 | 2.507.723.02
+
+6.594.987.21 | 2.505.507.63 6.594.987.21 | 2.506.615.32
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+PERTENENCIA 9 PERTENENCIA 10
+
+6.595.890.21 | 2.507.723.02 A 6.595.890.21 | 2.508.830.72
+
+2 6.595.890.21 | 2.508.830.72 6.595.890.21 | 2.509.938.43
+
+3 6.594.987.21 | 2.508.830.72 6.594.987.21 | 2.509.938.43
+
+6.594.987.89 | 2.507.723.02 f a | 6.594.987.21 | 2.508.830.72
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+San Juan, Martes 29 de Agosto de 2023 Pág. 255.709
+
+a Boletín Oficial
+
+PERTENENCIA 11 PERTENENCIA 12
+
+6.594.987.21 | 2.505.507.66 E A | 6.594.987.21 | 2.506.615.32
+2 6.594.987.21 | 2.506.615.32 6.594.987.21 | 2.507.723.02
+3 6.594.084.21 | 2.506.615.32 6.594.084.21 | 2.507.723.02
+
+6.594.084.21 | 2.505.507.66 6.594.084.21 | 2.506.615.32
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+2.507.723.02 2.508.830.72
+
+2 2.508.830.74 2.509.938.43
+
+3 2.508.830.72 2.509.938.43
+
+4 2.507.723.02 2.508.830.72
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+PERTENENCIA 15 PERTENENCIA 16
+
+do 6.594.591.06 | 2.502.174.36 A 6.594.591.06 | 2.503.174.36
+6.594.591.06 | 2.503.174.36 6.594.591.06 | 2.504.040.11
+6.593.591.06 | 2.503.174.36 6.593.978.74 | 2.504.227.74
+6.593.591.06 | 2.502.174.36 6.593.591.06 | 2.504.227.74
+
+1
+mo] 6.593.591.06 | 2.503.174.36
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+Pág. 255.710 San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial ha
+
+EE
+—
+—
+
+6.593.627.10 | 2.504.227.74 6.593.181.21 | 2.505.507.67
+6.593.978.75 | 2.504.227.78 == |]
+
+6.594.147.38 | 2.504.796.26
+SUPERFICIE. 100 Has. 00M2
+
+SUPERFICIE. 100 Has. 00M2
+
+PERTENENCIA 19 PERTENENCIA 20
+
+6.594.084.21 | 2.506.615.32 Ma 6.594.084.21 | 2.507.722.97
+6.594.084.21 | 2.507.722.97 6.594.084.21 | 2.508.830.62
+3
+4
+
+1
+6.593.181.21 | 2.507.722.97 593.181.21 | 2.508.830.62
+6.593.181.21 | 2.506.615.32 6.593.181.21 | 2.507.722.97
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+PERTENENCIA 21 PERTENENCIA 22
+
+6.594.084.21 | 2.508.830.62 6.596.792.49 | 2.509.938.43
+6.594.084.21 | 2.509.938.43 596.792.49 | 2.510.205.40
+6.593.181.21 | 2.509.938.43 6.593.031.18 | 2.510.205.40
+6.593.181.21 | 2.508.830.62 6.593.031.18 | 2.509.938.43
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+San Juan, Martes 29 de Agosto de 2023 Pág. 255.711
+
+a Boletín Oficial
+
+LLLA
+
+PERTENENCIA 25 PERTENENCIA 26
+
+Ml | 593.627.10 | 2.504.227.74 o 6.593.181.21 | 2.505.507.67
+6.593.627.10 | 2.505.143.81 6.593.181.21 | 2.506.615.32
+2505.14381| 3 |
+
+2.505.143.81 2.506.615.32
+2.504.174.36 4 2.505.507.67
+Ss fem - |
+ma... cz
+
+PERTENENCIA 27 PERTENENCIA 28
+NA] 6.593.181.21 | 2.506.615.32 6.593.181.21 | 2.507.722.97
+
+6.592.278.21 | 2.506.615.32 6.592.278.21 | 2.507.722.97
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+Pág. 255.712 San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial E
+
+[69938121 [2508006] Y 69259106 |250217436]
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+PERTENENCIA 31 PERTENENCIA 32
+6.592.591.01 | 2.503.342.10 o 6.593.627.10 | 2.505.143.81
+6.592.591.01 | 2.504.509.83 6.593.627.10 | 2.505.507.67
+6.591.732.74 | 2.504.509.83 6.591.974.32 | 2.505.507.67
+6.591.732.74 | 2.503.342.10 6.591.974.32 | 2.504.509.83
+| - | so 6.592.591.01 | 2.504.509.83
+| == + 6. | 6.592.591.01 | 2.505.143.81
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+2.505.507.67 1 [659227821 | 2.506.902.69
+2.506.902.69 2.508.736.33
+2.506.902.69 2.508.736.33
+a
+LL
+us
+
+2
+3
+4
+
+6.591.732.84 | 2.504.509.83 6.591.732.92 | 2.506.902.69
+6.591.974.32 | 2.504.509.83 E.
+6.591.974.32 | 2.505.507.67 E
+
+SUPERFICIE. 100 Has. 00M2 SUPERFICIE. 100 Has. 00M2
+
+San Juan, Martes 29 de Agosto de 2023 Pág. 255.713
+
+LLL
+
+PERTENENCIA 35
+
+6.593.031.18 | 2.509.938.43
+
+6.593.031.18
+6.591.732.99
+6.591.732.99
+6.592.278.21
+
+2.510.205.37
+2.510.205.37
+2.508.736.33
+2.508.736.33
+
+6.592.278.21
+
+2.509.938.43
+
+Boletín Oficial
+
+SUPERFICIE. 100 Has. 00M2
+
+AREA PEDIDO DE MENSURA. 3500 HAS.
+OBSERVACIONES. Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de cada una de las
+35-pertenencias consignadas a fs. 114/123 las que verificadas al momento de las
+operaciones de mensura, se procederse a la registración definitiva, conforme lo
+establecido en el Código de Minería.
+Minas Colindante al expediente de autos, son los siguientes derechos mineros, cuyos
+Números de Expte. son Manifestaciones. Expte. 1124331-2011, LO QUE SE
+VENDRA, Expte. 425152-D-2002, JULIA 1- Expte. 545605-C-94, SOLITARIO 1-
+4- Expte. 1124157-2023, EL RELINCHO, Expte. N* 1124-328-2021, ELENA,
+Expte. 1124487-2021 ANA MARIA- CATEO, Expte. 339152-R-92,
+SERVIDUMBRE DE CAMINO, Expte. 1124369-2020, RELINCHO SUR Expte.
+1124369-2020, RELINCHO NORTE. -
+Por Res. N* 103-DDM-23, Art. 1*, Publíquese por tres veces en el termino de 15
+días, Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante
+en el término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+derechos.
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería
+San Juan, 28 de Agosto del 2023
+
+No 85.491 Agosto 29/31 $ 6.600.-
+
+Pág. 255.714
+
+San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial E
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-487-G-21.-
+
+El Director de Despacho Minero del Ministerio de Minería, comunica que
+se ha presentado Golden Mining S.A., Solicitando la Mensura de la Mina
+
+ANA MARIA, en el Dpto. De Ullum, se encuentra en las siguientes
+
+coordenadas:
+
+COORDENADAS PERIMETRO MINA - GAUSS KRUGER - PGA '94
+
+VERTICES PLANAS X PLANAS Y
+—v2 | me | — 40M
+
+v2
+V3 6590918.05 2510205.53
+6590918.05 2513705.51
+
+6594893.03 2513705.51
+
+6594893.03 2514910.50
+
+6587056.15 2514910.50
+
+vs 6587056.15 250548855
+
+v9 6587206.06 2505488.55
+
+v10 6587206.06 2503974.55
+6587056.15 2503974.55
+v12 6587056.15 2501610.56
+
+NOTA: por convención el Vértice A corresponde al esquinero superior-izquierdo (NO), y los siguientes en sentido horario.
+
+COORDENADA - GAUSS KRÚGER - PGA '94
+VERTICES PLANAS X PLANAS Y
+
+6587637.99 2504891.95
+
+NOTA: la Labor Legal se encuentra dentro del área de reconocimiento, ubicada en la pertenencia
+N%5 y se registra según las coordenadas antes puestas.
+
+PERTENENCIA 1 PERTENENCIA 2
+
+6591732.64 2503110.78
+
+6591732.64 2502110.78
+
+San Juan, Martes 29 de Agosto de 2023 Pág. 255.715
+
+Boletín Oficial
+
+2503110.78 |
+
+6591732.64 2504110.78
+
+2503110.78 | 6590732,64 2504110.78
+
+2502110.78 6590732.64 2503110.78
+
+SUPERFICIE: 100 ha
+
+PERTENENCIA 4 |
+
+Y
+
+6591732.64
+
+2504110.78 2505110.78
+
+6591732.64
+
+6591732.64
+
+2505110.78 6591732.64 2506110.78
+
+6590732.64
+
+2505110.78 6590732.64 2506110.78
+
+6590732.64
+
+2505110.78
+
+2504110.78 4 | 6590732.64
+
+SUPERFICIE: 100 ha
+
+SUPERFICIE: 100 ha
+
+PERTENENCIA 5
+
+VERTICE
+
+6591732.33
+
+6591732.33
+
+PERTENENCIA 6
+
+2506110.78 6591732.33 2507110.78
+
+2507110.78 659173233 2508110.78
+
+6590732.33
+
+659073233
+
+2507110.78 6590732.33 2508110.78
+
+2506110,78 6590732.33 2507110.78
+
+SUPERFICIE: 100 ha
+
+SUPERFICIE: 100 ha
+
+VERTICE
+
+PERTENENCIA 7
+
+6591732.33
+
+6590732.33
+
+6591732.33 2509110.78 2
+
+PERTENENCIA 8
+
+VERTICE x Y
+
+2508110.78 1 659173233 2509110.78
+
+659173233 2510110.78
+
+2509110,78 3 659073233 2510110.78
+
+Pág. 255.716 San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial
+
+SUPERFICIE: 100ha
+
+EEE
+vemee |x| Yue
+EM
+==
+
+a 659073233 2509110.78
+
+SUPERFICIE: 100 ha
+
+6590732.64 2502110.78
+2503110.78
+2503110.78
+
+2502110.78
+
+2504110.78
+
+2505110.78
+
+VERTICE ox | | VERTICE
+
+San Juan, Martes 29 de Agosto de 2023 Pág. 255.717
+
+6589732.64 2505110.78
+
+2504110.78
+
+Y
+
+6590732.33 2506110.78
+6590732.33 2507110.78
+
+Pág. 255.718
+
+Boletín Oficial
+
+CA
+ms |
+me e
+Cm
+me me
+
+SUPERFICIE: 100ha SUPERFICIE: 100 ha
+
+2509110.78 6587733.43
+SUPERFICIE: 100 ha
+EEE
+
+VERTICE
+
+659073233 2508110.78
+
+6590732.33 2509110.78
+658973233 2509110.78
+
+6589732.33 2508110.78
+
+6589733.43 2501610.78
+
+658973343 2502110.78
+6587733.43 2502110.78
+
+2501610.78
+
+2503110.78
+2504110.78
+6588732.64 2504110.78
+
+2503110.78
+
+6589732.64
+
+San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial
+
+6588732.64 2506110.78
+
+EME
+e
+E
+
+"e
+=
+
+2505110.78
+
+6589732.33 2507110.78
+2508110.78
+
+2508110.78
+
+6588732.33 2507110.78
+
+SUPERFICIE: 100 ha
+
+2509110.78
+2510110.78
+
+6588732.33 2510110.78
+
+ox | y mex |
+
+San Juan, Martes 29 de Agosto de 2023 Pág. 255.719
+
+2509110.7
+
+
+Boletín Oficial
+
+PERTENENCIA 29 | PERTENENCIA 30
+
+Xx Y VERTICE Xx Y
+
+VERTICE
+
+6588732.64 2504110.78 1 6588732.64 2505110.78
+
+6588732.64 2505110.78 2 6588732.64
+3 6587732.64 2505110.78 6587732.64 250611078
+4 6587732.64 2504110.78 6587732.64 2505110.78
+SUPERFICIE: 100 ha SUPERFICIE: 100 ha
+PERTENENCIA 31 PERTENENCIA 32
+1 6588732.33 2506110.78 1 6588732.33 2507110.78
+a 6588732.33 2507110,78 2 6588732.33 2508110.78
+ES
+3 6587732.33 ; 3 6587732.33 2508110.78
+| 4 658773233 1 4 6587732,33 2507110.78
+SUPERFICIE: 100ha TE SUPERFICIE: 100 ha
+PERTENENCIA 33 — PERTENENCIA 34
+| VERTICE | x Y VERTICE Xx Y
+6587733.44 2501610.56 1 6587732.64 2503089.54
+6587732.64 2 6587732.64 2504753,78
+
+6587056.15 2503090.56 3 6587206.06 2504754.56
+
+6587056.15 2501610.56 4 6587206.06 2503974.55
+
+SUPERFICIE: 100ha SUPERFICIE: 100 ha
+
+PERTENENCIA 35
+
+VERTICE Xx Y
+
+Pág. 255.720 San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial
+
+1 658773264 2504753,78
+2 6587731.06 | 2506403.3 s
+3 6587056.15 250640434
+4 6587056.15 2505488.55
+| 5 | 6587206.06 2505488,55
+6 6587206,06 2504754.56
+SUPERFICIE: 100ha
+
+Observaciones: Se registran las coordenadas de los vértices que conforman el perímetro
+de la mina de autos. Se tienen presentes, las coordenadas de cada una de las 35
+pertenencias consignadas en fs. 100 /114 y Labor Legal denunciada a fs.108
+respectivamente, las que, verificadas al momento de las operaciones de mensura, se
+procederá a la registración definitiva, conforme al Código de Minería y Código de
+Procedimientos Mineros.
+
+Dentro de dicha Manifestación se encuentra los siguientes derechos mineros:
+Expediente N* 156107B1973 “RELAVES Y ESCORIALES"
+
+Colindantes: MANIFESTACIONES: Exp- 11240004862021 “ARGELIA”;
+11240003282021 "ELENA"; Exp-11124429N2016 * HUALILAN 4”; CATEO: Exp-013-1-
+2007; Exp-11244012-1-2007; Exp-11240003282022; Exp-1124000564202.
+
+AREA PEDIDO DE MENSURA. 3500 HAS. .
+
+OBSERVACIONES. Se registran las coordenadas de los vértices que conforman el
+
+perímetro de la mina de autos, se tienen presentes, las coordenadas de cada una de las
+
+35-pertenencias consignadas a fs. 100/114 las que verificadas al momento de las
+
+operaciones de mensura, se procederse a la registración definitiva, conforme lo
+
+establecido en el Código de Minería.
+
+Por Res. N* 102-DDM-23, Art. 1*, Publíquese por tres veces en el termino de 15
+
+días, Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante
+
+en el término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+
+derechos.
+
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería
+San Juan, 28 de Agosto del 2023
+
+SEI
+
+sees cmo NE MINERÍA
+
+No 85.492 Agosto 29/31 $ 6.600.-
+
+San Juan, Martes 29 de Agosto de 2023 Pág. 255.721
+
+Boletín Oficial
+
+EDICTO DE MENSURA
+
+Expediente N? 414-1193-M-05.-
+El Director de Despacho Minero del Ministerio de Minería, comunica que se ha
+presentado Minas Argentina S.A., Solicitando la Mensura de la Mina
+GUALCAMAYO 2, en el Dpto. De Jachal, se encuentra en las siguientes
+
+coordenadas:
+
+COORDENADAS - GAUSS KRUGER PGA *94.
+
+VERTICE PLANA X PLANA Y
+6.712.859.56 2.536.067.44
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+
+VERTICE Y VERTICE Xx Y
+2.533.680.16 1 6.716.661.20 2.536.370.70
+
+6.716.661.20 2.536.370.70 alii 6.716.658.39 2.537.302.70
+6.716.292.52 2.536.370.70 Na.” 6.716.292.52 2.537.302.70
+6.716.292.52 2.533.680.16 GET UNS 6.716.292.52 2.536.370.70
+
+SUPERFICIE. 100 HAS. SUPERFICIE 34.23 HAS.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+PERTENENCIA 4
+
+VERTICE X | Y | VERTICE x
+
+x
+— 1 |671665839]2.537.302.70] 1 — |6715.062.06|2.537.680.14
+— BB |671665561|2.53822433| 2 — |6715.062.06|2.538.218.83
+— 3  |6715.062.06]2.53821883| 3 — |6-713.183.17
+4  |6715.062.06]2.537.680.14| 4  |6713.183.17
+— 5 l671629252]253760.14) - | - | -— |
+— e |676299292]257327| - | - | - |
+
+Pág. 255.722 San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial
+
+771
+. —- PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+
+PERTENENCIA 5 PERTENENCIA 6
+
+[VERTICE] X | Y j|vermcEN x | Y |
+1 |6713.183.17|2.537680.14] 1 — |6716.292.52|2.533.680.16
+2 |6713.183.17|2.538.212.43| 2 — |6-716.292.52|2.534.680.16
+F € |6711.29254|2.53820596| 3  |6715292.52|2.534.680.16 |
+4 |671129254]253760.14| 4 — |6715.292.52]2.533.680.16
+
+SUPERFICIE 100 HAS.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+PERTENENCIA 7 PERTENENCIA 8
+
+UPERFICIE. 100 HAS.
+
+[VERTICE] _X | Y j|verTICE) XX | Y |
+1 |671629252|2.534.680.16| 1 — |6.716.292.52|2.535.680.15|
+| 2 |671629252]2.535680.15| 2  |6716.292.52|2.536.680.15
+3  |671529252]2.535.680.15| 3  |6.715292.52|2.536.680.15|
+4  |671529252]2534.60.16| 4 — |6715.292.52|2.535.680.15
+SUPERFICIE. 100 HAS.
+
+PERTENENCIA 10
+
+x
+H 1 |6716.292.52|2.536.680.15| 1 — |6715292.52
+— 2 |6716.292.52]2.537.680.14| 2 — (6715.292.52
+3  |6715.292.52]2.537.6800.14| 3 167142953
+> 4  |6715.292.52]2.536.680.15| 4 — |6.714292.53
+SUPERFICIE 100 HAS.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+PERTENENCIA 11 PERTENENCIA 12
+
+:
+-
+
+F 1  |6715.292.52|2.534680.16| 1 |6715.292.52|2.535.680.15|
+- 2  |6715.29252]2.535.680.15| 2 |6.715.292.52|2.536.680.15|
+— 3  |671429253]2.535680.15] 3  |6714.292.53|2.536.680.15|
+4 |671429253]2534680.16| 4 — |6714.292.53|2.535.680.15
+
+SUPERFICIE. 100 HAS. SUPERFICIE 100 HAS.
+
+San Juan, Martes 29 de Agosto de 2023
+
+Pág. 255.723
+
+Boletín Oficial
+
+117
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94 Ñ
+PERTENENCIA 13 PERTENENCIA 14
+
+VERTICE Xx Y VERTICE De N
+6.715.292.52 | 2.536.680.15 6.714.292.53 | 2.533.680.16
+6.715.292.52 6.714.292.53 | 2.534.680.16
+
+1
+
+2.537.680.14| 2
+
+6.714.292.53 | 2.537.680.14 3 6.713.292.53 | 2.534.680.16
+6.713.292.53 | 2.533.680.16
+
+SUPERFICIE. 100 HAS. SUPERFICIE 100 HAS.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+PERTENENCIA 15
+
+PERTENENCIA 16
+
+VERTICE Xx Y VERTICE Xx Y
+1 6.714.292.53 | 2.534.680.16 | |6.714.292.53 | 2.535.680.15 |
+2 6.714.292.53 | 2.535.680.15 6.714.292.53 | 2.536.680.15
+3 6.713.292.53 | 2.535.680.15 6.713.292.53 | 2.536.680.15
+4 6.713.292.53 | 2.534.680.16 4 6.713.292.53 | 2.535.680.15
+
+SUPERFICIE. 100 HAS. SUPERFICIE 100 HAS.
+
+PLANILLA DE COORDENAD
+
+AS GAUSS KRUGER- PGA 94
+
+PERTENENCIA 18
+VERTICE Y VERTICE De Y
+1 6.714.292.53 | 2.536.680.15 1 6.713.292.53 | 2.533.680.16
+
+TE 6.714.292.53 | 2.537.680.14 | 2 6.713.292.53 | 2.534.680.16
+3 6.713.292.53 | 2.537.680.14 3 6.712.292.54 | 2.534.680.16
+4 6.713.292.53 | 2.536.680.15 | 4 6.712.292.54 | 2.533.680.16
+| SUPERFICIE. 100 HAS. SUPERFICIE 100 HAS.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+PERTENENCIA 19 a PERTENENCIA 20
+Y VERTICE
+6.713.292.53 | 2.534.680.16
+
+Y
+
+6.713.292.53 | 2.535.680.15
+6.713.292.53 | 6.536.680.15
+6.712.292.54 | 2.536.680.15
+
+6.712.292.54 | 2.535.680.15
+SUPERFICIE 100 HAS.
+
+Pág. 255.724
+
+San Juan, Martes 29 de Agosto de 2023
+
+Boletín Oficial
+
+71
+
+VERTICE N VERTICE Da Y
+EP 14  (6.713.292.53|2.536.680.15]) 1 — |6.712.292.54|2.533.680.16 |
+
+3 2.537.680.14 3 6.711.292.54 | 2.534.680.16
+| 4  |671229254|2.536680.15| D  |6.711.292.54|2.533.680.16|
+
+PLANILLA DE COORDENADAS GAUSS KRUGER- PGA 94
+
+[VERTICE! X | Y  |vERTIE] X | Y |
+| 1  |6712.29254]2534.680.16| 1  |6.712.292.54|2.535.680.15|
+2 |6712.292.54]2.535.680.15] 2 — |6.712.292.54|2.536.680.15]
+| 3  |6711.29254|2.535.680.15| 3 — |6.711.292.54|2.536.680.15|
+| a  |6711.29254|2.534.680.16| 4 — |6.711.292.54|2.535.680.15|
+SUPERFICIE. 100 HAS.
+
+PERTENENCIA 25
+YERTICE]  x  [ Y |
+| 1 — |6.712.292.54|2.536.680.15
+| 2  |6.712.292.54|2.537.680.14
+| 3  |6.711.292.54|2.537.680.14
+4 680.
+
+6.711.292.54 | 2.536.680.15
+SUPERFICIE. 100 HAS.
+
+AREA COMPRENDIDA. 2435.16 HAS.
+
+OBSERVACIONES, Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos, se tienen presentes, las coordenadas de cada una de las
+25-pertenencias consignadas a fs. 78/81 las que verificadas al momento de las
+operaciones de mensura, se procederse a la registración definitiva, conforme lo
+establecido en el Código de Minería.
+
+Debe Respetar los siguientes derechos Mineros. Minas Expte. 258893-C-84- C-
+TAMBERIAS.
+
+Minas PGA, Expte. 258899-C-84, Chañi, Expte. 16-B-50, San Nicolas de Bari,
+Expte. 295.052-C-84, Irigoyen, Expte. 157315-P-77, Patrimonio III, Expte. 258.897-
+C-84, Sosneado, Expte. 157.716-P-77, Patrimonio IV, Expte. 258.901-C-84,
+Coranzuli, Expte. 258.903-C-84, Alfarcito, Expte. 58-B-50, Leticia, Expte. 258900-
+C-84, Pululus, Expte. 2502-B-67, Elsa, Expte. 2504-B-67, Chela, Expte. 18-B-
+SOMaria, Expte. 258902-C-84, Quevar, Expte. 2501-B-67, Susana, Expte. 19-B-50,
+Hilda Edith, Expte. 157.232-A77, Patrimonio, Expte. 157.233-A77, Patrimonio 1,
+Expte. 20-B50, Magdalena, Expte. 157.234-A77, Patrimonio II, Expte. 17-B-50, ////
+
+San Juan, Martes 29 de Agosto de 2023 Pág. 255.725
+
+E Boletín Oficial
+
+111
+
+Amelia Inés, Expte. 157.564-M-76EI Filo, Expte. 157.630-0-76, Jorge Alfredo,
+
+Expte. 156.084-0-75, Don Felipe, Expte. 258.892-C-84, Mercedario, Expte. 258.891-
+
+C-84, Aconcagua, Expte. 156.089-0-75, Chacho, Expte. 258.894-C-84, Alaya, Expte.
+
+62-G-43 General Belgrano, Expte. 2437-B-65 Los Ranchos, Expte. 258.895-C-84
+
+Tontal, Expte. 22-M-50, Beatriz Eugenia.
+
+Los colindantes son. Manifestación Expte. N* 053-M-01, VANCOUVER 1, Manif.
+
+de Descubrimiento 425-169-M-00, SUZI, Manifestación de Descubrimiento, Expte.
+
+1124-588-M-10, Gualcamayo 3, Manifestación de Descubrimiento 1192-M-05,
+
+Gualcamayo 1.
+
+Por Res. N* 88-DDM-23, Art. 1*, Publíquese por tres veces en el termino de 15 días,
+
+Cartel aviso en la puerta de la oficina, por quince días. Acrediten el peticionante en el
+
+término de treinta (30) días de haber efectuado la publicación ordenada, bajo
+
+apercibimiento de tener por no presentado el pedido de mensura y caducar sus
+
+derechos.
+
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería
+San Juan, 28 de Julio del 2023
+
+—Scr. M. Femanda Llarena
+, Escribana de Minas
+“STERIO DE MINERÍA
+
+No 85.380 Agosto 17-23-29 $ 5.700.-
+
+Pág. 255.726 San Juan, Martes 29 de Agosto de 2023

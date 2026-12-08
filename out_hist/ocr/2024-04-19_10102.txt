@@ -1,0 +1,465 @@
+EDICTOS DE MINAS
+
+Boletín Oficial
+
+E D
+
+I
+
+C TO D E
+
+M ENSURA
+
+EXPTE. N” 1124-001783-B-1995
+
+La Manifestación Registrada Catastralmente: Departamento de Calingasta, tomando como punto de
+referencia las coordenadas: Y= 2.422.792.00 X= 6.604.168.00 determinando, así el lugar de extracción de
+
+muestras (LEM):
+T PLANILLA DE COORDENADAS GAUSS KRUGER-PGA 94
+VERTICE | Xx Y
+L.L. | 6.604.168.00 2.422.792.00
+
+COORDENADAS PERIMETRO MINA- GAUSS KRUGER- PGA 94
+
+VERTICES PLANAS X PLANAS Y
+Vi 6606292.99 2423673.89
+v2 6606292.99 2423729.89
+V3 6606275.73 2425750.88
+va 6606247.99 2425750.88
+VS 6603799.93 2432810.85
+V6 6603793.00 2432810.85
+v7 6603793.00 2421610.90
+nz 6605682.00 2421610.90
+v9 6605682.00 2423673.89
+PLANILLA DE COORDENADAS GAUSS KRUGER-PGA 94
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE Xx Y VERTICE Xx Y
+6605681.99 | 2421610.90 1 6604793.13 | 2422730.07
+6605681.99 | 2422730.07 2 6605681.99 | 2422730.07
+6604793.13 | 2422730.07 3 6605681.99 | 2423673.88
+6604793.00 | 2421610.90 4 6606292.99 | 2423673.88
+E E 5 6606292.08 | 2423782.81
+EC uMIL e uri 6 6604792.05 | 2423781.55
+SUPERFICIE: 99.48 ha SUPERFICIE: 100 ha
+PERTENENCIA 3 PERTENENCIA 4
+VERTICE Xx Y VERTICE x Y
+1 | 6606292.08 | 2423782.81 1 6606286.54 | 2424449.07
+2 6606286.54 | 2424449.07 2 6606281.01 | 2425115.34
+3 6604791.90 | 2424449.07 3 6604792.15 | 2425115.34
+4 6604792.05 | 2423781.55 4 6604791.90 | 2424449.07
+SUPERFICIE: 99.85 ha SUPERFICIE: 99.39 ha
+
+Pág. 264.792 San Juan, Viernes 19 de Abril de 2024
+
+Boletín Oficial
+
+m , PERTENENCIA 5 PERTENENCIA 6
+| VERTICE D Y VERTICE Xx Y
+1 6606281.01 | 2425115.34 1 6606237.33 | 2425781.61
+2 6606275.74 | 2425750.81 2 6605980.57 | 2426522.07
+3 6606248.00 | 2425750.18 3 6604792.88 | 2426522.07
+4 6606237.33 | 2425781.61 4 6604792.09 | 2425781.61
+5 6604792.09 | 2425781.61 | __——- | ——
+6 6604792.15 | 2425115.34 | |] ——
+SUPERFICIE: 98.91 ha SUPERFICIE: 97.47 ha
+PERTENENCIA 7 PERTENENCIA 8
+VERTICE D Y VERTICE Xx Y
+1 6605980.57 | 2426522.07 1 6605022.56 | 2429284.89
+2 6605647.53 | 2427482.53 2 6604792.92 | 2429285.25
+3 6604792.54 | 2427478.78 3 6604792.54 | 2427478.78
+4 6604792.88 | 2426522.07 4 6605647.53 | 2427482.53
+SUPERFICIE: 97.93 ha SUPERFICIE: 97.90 ha
+PERTENENCIA 9 PERTENENCIA 10
+VERTICE Da Y VERTICE Da Y
+1 6603793.00 | 2421610.90 1 6603793.00 | 2422610.90
+2 6603793.00 | 2422610.90 3 6603793.00 | 2423610.90
+3 6604793.11 | 2422610.90 3 6604792.22 | 2423610.90
+4 6604793.00 | 2421610.90 4 6604793.11 | 2422610.90
+SUPERFICIE: 100 ha SUPERFICIE: 99.96 ha
+PERTENENCIA 11 PERTENENCIA 12
+VERTICE Xx Y VERTICE Xx Y
+1 6603793.00 | 2423610.90 1 6603793.00 | 2424610.90
+2 6603793.00 | 2424610.90 2 6603793.00 | 2425610.90
+3 6604791.86 | 2424610.90 3 6604791.93 | 2425610.90
+4 6604792.22 | 2423610.90 4 6604791.86 | 2424610.90
+SUPERFICIE: 99.90 ha SUPERFICIE: 99.98 ha
+PERTENENCIA 13 PERTENENCIA 14
+VERTICE Xx Y VERTICE Da Y
+1 6603793.00 | 2425610.90 1 6603793.00 | 2426610.90
+2 6603793.00 | 2426610.90 2 | 6603793.00 | 2427610.90
+3 6604792.84 | 2426610.90 3 6604792.57 | 2427610.87
+4 6604791.93 | 2425610.90 4 6604792.84 | 2426610.90
+SUPERFICIE: 99.93 ha SUPERFICIE: 99.96 ha
+
+San Juan, Viernes 19 de Abril de 2024
+
+Pág. 264.793
+
+Boletín Oficial
+
+, PERTENENCIA 15
+
+Xx
+
+A |6603793.00 | 2427610.90
+
+2 — |e60370300/2086100 |
+3 6604792.78
+4 6604792.57 | 2427610.87
+
+SUPERFICIE: 99.97 ha
+
+ÁREA DE RECONOCIMIENTO: 1776.253 ha.
+AREA DE PEDIDO DE MENSURA: 1489.53 ha.
+
+Observaciones: Se registran las coordenadas de los vértices que conforman el perímetro de la mina de
+autos. Se tienen presentes, las coordenadas de cada una de las 15 pertenencias consignadas en fs. 92/93 y
+Labor legal denunciada a fs. 93 respectivamente, las que, verificadas al momento de las operaciones de
+mensura, se procederá a la registración definitiva, conforme al Código de Minería y Código de
+Procedimientos Mineros. Así mismo, se notifica que los colindantes de autos, son los siguientes
+derechos mineros: MANIFESTACIONES: Mina Expte. N* 716-B-1996 “San Francisco 7”, Expte. N* 219-
+G-1996 “Toba IX”, Expte. 1124-486-B-2014 “Las Leñas”, Expte. N* 461-B-1995 “San Francisco 4” y
+Expte. 1124-483-2022 “Buen Paso”. CATEO: Expte. N* 1124-710-C-2010, Expte. N? 462-B-1995.
+
+Por Resolución N* 49-DDM-23, publíquese en el Boletín Oficial por tres (3) veces en el término de quince
+(15) días y fijese cartel de aviso en la puerta de la oficina, llamando por quince (15) días a quienes se
+consideren con derecho a deducir oposiciones, acredite el peticionante en el término de treinta (30) días
+haber efectuado la Publicación ordenada.
+
+San Juan, 22 de Marzo de 2.024.
+
+Escr. M. Fernanda Llare
+Escribana de Minas
+MINISTERIO 5E MINERÍ
+
+N” 89.067 Abril 19/23 $ 3.700.-
+
+Pág. 264.794 San Juan, Viernes 19 de Abril de 2024
+
+Boletín Oficial d
+AA
+
+EDICTO DE CATEO
+
+BOLETIN OFICIAL DE LA PROVINCIA DE SAN JUAN
+
+-
+
+Expte. N* 1124-105-B-2023
+
+Solicitud de Cateo Registrado Catastralmente: Departamento Ullum.
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+[ VERTICES PLANAS X PLANAS Y
+Vi 6530243.35 2501918.99
+V2 6530243.35 2504210.55
+V3 6524343.33 2504210.55
+V4 6524343.33 2509350.00
+VS [ 6521904.06 2509350.00
+V6 6521904.06 2504093.30
+V7 6520020.10 2504093.30
+VS 6520020.10 | 2501836.56
+v9 6524989.94 2501577.97
+v10 6524989.94 2501918.99
+NOTA: por convención el Vértice V1 corresponde al esquinero superior-izquierdo, los siguientes en sentido horario.
+
+SUPERFICIE: 3679.50 Has.
+
+OBSERVACIONES: Se cumple en informar que el Cateo tramitado en autos se
+superpone de forma parcial al Permiso de exploración expediente N*1124630V2017 y
+al perilago de los Diques Caracoles —Punta Negra. Queda registrado el pedido en las
+coordenadas que anteceden. -
+
+Por Resolución N” 21 DDM-2024, se inscribe el presente pedido a nombre de
+"BAMASA MINING SERVICES S.R.L.”, publíquese Edicto 2 veces en el término de
+10 días, en el boletín oficial, cartel aviso en la puerta de la oficina. CITESE a: Parcela
+N.C. N? 07-30-220550- Propietario: IGGAN S.A.I. Ubicación: Calle Jose Aguilera sin
+n”- Dpto. Ullum- Inscripción de Dominio N* 59-F*-059-T*1- Ullum Año 1963. El
+Registro General Inmobiliario de la Provincia de San Juan, en fecha 01 de
+Diciembre de 2023, informo que al N*59 F*59 T*1- Dpto. Ullum- Año 1963, figura a
+
+San Juan, Viernes 19 de Abril de 2024 Pág. 264.795
+
+d Boletín Oficial
+a TT]
+
+nombre de *SAINT GOBAIN ARGENTINA S.A CUIT 30-50052907-1 con superficie
+en mayor extensión. Nota: De las constancias registrales, surge inscripta
+provisoriamente por 180 días, en MATRICULA N? 7-1364, Compra venta a favor de
+
+* ESCOBAR, Damián DNI 13.563.747, y de LLORVANDI, María Inés DNI
+14.475.768. Esc ROJAS CLARIA, Mariana, Tit. Reg. 46, F*48 del 11 de marzo 2021.
+Presentación 19324 del 04/07/2023.
+
+Para que en el término de 20 días formulen las presentaciones que crean conveniente a
+sus derechos. Acredite la peticionante en el término de 30días, haber efectuado la
+publicación ordenada.
+
+Fdo. Prof. Roberto Ariel Villegas, Director de Despacho Minero, Ministerio de
+
+Minería.
+
+San Juan 11 de Abril de 2024.
+
++
+Escr. M. Fernanda Llarena
+Escribana de Minas
+MINISTERIO DE MINERÍA
+
+No 89.068 Abril 19-22 $ 1.340.-
+
+Pág. 264.796 San Juan, Viernes 19 de Abril de 2024
+
+Boletín Oficial
+
+EDICTO DE CANTERA -
+
+Expediente N* 1124-104-A-23. -
+
+Solicitud de Cantera, - Registrada Catastralmente, Departamento de Calingasta, de
+
+Mineral de Aridos:
+
+COORDENADAS GAUSS KRUGER PGA *94
+
+CANTERA KM 0.3
+
+1
+
+VERTICES
+
+PLANA X
+
+PLANA Y
+
+6.527.240,3500
+
+SUPERFICIE (SOLICITADA/ AÑ HAS./ 0.04 HAS.
+
+2.430.664,9400
+
+CANTERA KM 6.4
+
+V2 6.527.240,5800 2.430.699,8100
+
+V3 6.527.235,0200 2.430.696,6800
+
+v4 6.527.223,6800 | 2.430.658,7100 |
+L COORDENADAS GAUSS KRUGER PGA 94 —]
+
+SUPERFICIE (SOLICITADA/ REGISTRADA) 0.52 HAS./ 0.52 HAS.
+
+PLANA X
+
+PLANA Y
+
+6.529.331,1900
+
+2.425.546,6600
+
+6.529.299,1400
+
+2.425.570,5500
+
+6.529.227,4800
+
+2.425.621,2300
+
+6.529.198,9300
+
+2.425.637,5500
+
+6.529.156,4000
+
+2.425.710,9600
+
+6.529.138,3400
+
+2.425.684,1600
+
+6.529.166.3100
+
+2.425.642,7900
+
+Vs 6.529.332,3500 2.425.522,1900
+-— v9 6.529.331,1900 2.425.546,6600
+COORDENADAS GAUSS KRUGER PGA *94 —]
+CANTERA KM 14.2 _]
+SUPERFICIE (SOLICITADA/ REGISTRADA) 0.33 HAS./ 0.33 HAS. —_|
+VERTICES PLANA X PLANA Y
+V1 6.530.848,9800 2.419.369,7900
+v2 6.530.834,4200 2.419.439,1200
+T V3 6.530.832,6300 2.419.498,7400 E
+V4 6.530.810,3300 2.419.483,050 |
+Ta VS 6.530.797,1600 2.419.453,0200
+V6 6.530.806,0500 2.419.406,9600
+
+San Juan, Viernes 19 de Abril de 2024
+
+Pág. 264.797
+
+d Boletín Oficial
+al =—.qz mL. .í LL. - _Ld—ISQ-->- > -<-—-----Yx----"---  _ - Ñ- -v ->->->->vx- Ñ.  M- -- -="--- -- - - > É Éd>D>»vÑÉ-Lc2=x9
+
+COORDENADAS GAUSS KRUGER PGA *94 E
+mi CANTERA KM 25.2
+SUPERFICIE (SOLICITADA/ REGISTRADA) 0.60 HAS./ 0.60 HAS.
+VERTICES PLANA X PLANA Y
+6.534.638,3800 2.410.429,3600
+6.534.627,8900 2.410.453,2500
+V3 6.534.614,4900 2.410.484,1300
+V4 6.534.592,3500 2.410.478,3000
+VS 6.534.557,9800 2.410.477,7200
+V6 6.534.580,7000 2.410.415,9600
+V7 6.534.602,2500 2.410.358,8700
+- VS — 6.534.617,9900 2.410.355,9500
+v9 6.534.632,2000 2.410.362,9800
+V10 6.534.625.0400 2.410.390,0100
+
+==
+
+COORDENADAS GAUSS KRUGER PGA *94
+
+CANTERA KM 26.5
+SUPERFICIE (SOLICITADA/ REGISTRADA) 1.74 HAS./ 1.74 HAS.
+VERTICES PLANA X PLANA Y
+6.534.704,7900 2.409.040,1200
+6.534.708,2900 2.409.115,8600
+6.534.708,2900 2.409.171,7900
+6.534.689,6500 2.409.195,3900
+
+6.534.604,5900 2.409.172,9600
+
+6.534.597,5900 2.409.066,9200
+
+v7 6.534.608,0800 2.409.030,8000
+Vs 6.534.645,3700 2.409.015,6500
+2.409.040,1200
+
+6.540.332,9500 2.399.662,5500
+6.540.306,7300 2.399.744,1200
+6.540.279,9300 2.399.765,6700
+
+6.540.264,7800 2.399.746,4500
+6.540.242,0600 2.399.713,2400
+6.540.242,0600 2.399.651,4800
+
+Pág. 264.798 San Juan, Viernes 19 de Abril de 2024
+
+Boletín Oficial d
+Llica
+
+v9 6.540.293,3300 2.399.590,8900
+v10 6.540.331,7800 2.399.600,2100
+
+COORDENADAS GAUSS KRUGER PGA *94
+CANTERA KM 51.9
+
+SUPERFICIE (SOLICITADA/ REGISTRADA) 0.43 HAS./ 0.43 HAS.
+VERTICES PLANA X PLANA Y
+V1 6.544.333,6500 2.391.021,7100
+
+|
+6.544.299,6800 | 2.391.048,8900
+6.544.282,2000 | 2.391.048,8900
+6.544.263,5500 2.391.030,8300
+6.544.253,6500 2.390.991,8000
+6.544.257,1400 2.390.966,7400
+6.544.271,9300 2.390.950,8800
+
+6.544.273,7400 2.390.947,6800
+6.544.299,0900 2.390.988,8800
+COORDENADAS GAUSS KRUGER PGA *94
+
+CANTERA KM 80.5
+SOLICITADA/ REGISTRADA) 4.81 HAS./ 4.81 HAS.
+
+u SUPERFICIE
+
+VERTICES PLANA X PLANA Y
+6.554.102,7400 2.381.638,5100
+6.553.851,0500 2.381.880,2900
+6.553.817,2600
+
+6.553.795,7000 2.381.720,6600
+
+NE 6.553.832,9900 2.381.681,0400
+V6 6.554.043,9000 2.381.526,0700
+COORDENADAS GAUSS KRUGER PGA *94
+CANTERA KM 84.00
+SUPERFICIE (SOLICITADA/ REGISTRADA) 4.04 HAS./ 4.04 HAS.
+VERTICES PLANA X PLANA Y
+
+V1 6.557.036,7800 2.379.967,8600
+
+_ v2 6.557.039,7000 2.380.009,2300
+v3 6.556.897,5400 2.380.097,7900
+
+Va4 6.556.841,6100 2.380.138,5700
+
+VS 6.556.786,2600 2.380.149,6400
+
+V6 6.556.741,9800 2.380.158,9600
+
+Vv7 6.556.708,7700 2.380.159,5400
+6.556.674,4000 2.380.134,4900
+
+6.556.630,1200 2.380.114,6800
+
+6.556.607,9800
+6.556.755,9600
+6.556.857,3400
+
+2.380.077,4000
+2.380.033,1200
+2.380.001,6600
+
+San Juan, Viernes 19 de Abril de 2024 Pág. 264.799
+
+Vv13
+
+Boletín Oficial
+
+6.556.981,6600 2.379.971,8900
+
+COORDENADAS GAUSS KRUGER PGA *94
+
+CANTERA KM 87.5
+
+SUPERFICIE (SOLICITADA/ REGISTRADA) 1.24 HAS./ 1.24 HAS.
+
+VERTICES
+
+PLANA X
+6.559.918,8300
+
+6.559.912,7200
+6.559.914,4400
+
+Inmueble. N.C.N* 16-20-520310/600160.
+Actividad. Cantera de Áridos sobre Camino de acceso a Proyecto Los Azules.
+
+6.559.842,9700
+
+PLANA Y
+2.378.225,1300
+2.378.260,6700
+2.378.344,5600
+
+Por Resolución N* 186-DMM- 2023, Ordena Publíquese en el Boletín Oficial por
+Tres veces en el termino de quince (15) días y fíjese cartel aviso en la puerta de la
+oficina. llamando por veinte días posteriores al de la última publicación, Acredite la
+peticionante en el termino de 20 días de haber efectuado la publicación ordenada.
+Fdo. Dr. Juan Ricardo Quiroga, Director Despacho Minero, Ministerio de Minería.
+San Juan, 13 de Marzo de 2.024.
+
+. M. Femanda
+Escribana de Minas
+MINISTERIO DE MINERÍA
+
+No 89.015 Abril 17/19 $ 3.470.-
+
+Pág. 264.800
+
+San Juan, Viernes 19 de Abril de 2024

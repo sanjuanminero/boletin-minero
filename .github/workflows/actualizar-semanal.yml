@@ -1,0 +1,89 @@
+# Actualización semanal automática del Boletín Minero San Juan (en la nube, sin depender de la PC).
+#
+# Lee el Boletín Oficial (sólo baja las ediciones NUEVAS: el resto sale de out_hist/ocr y
+# calendario_minero.json, modo --incremental), refresca Catastro y SIM, recalcula el modelo
+# y commitea los datos a main. Cloudflare Pages (conectado al repo) redeploya solo con cada push.
+#
+# Corre los lunes 07:00 (hora San Juan = 10:00 UTC). También se puede lanzar a mano desde
+# la pestaña Actions -> "Actualización semanal" -> Run workflow.
+
+name: Actualización semanal
+
+on:
+  schedule:
+    - cron: "0 10 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OUT: ./out_hist
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Dependencias (Python + Tesseract con español)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-spa
+          pip install -q -r requirements.txt pytesseract Pillow
+
+      - name: 1 · Boletín Oficial (incremental, sólo ediciones nuevas)
+        id: boletin
+        continue-on-error: true
+        run: python escanear.py 2020-01-01 "$(date +%F)" --salida "$OUT" --datum posgar2007 --ocr-detect --incremental
+
+      - name: 2 · Reproyectar + limpieza de geometría
+        run: python reproyectar.py "$OUT" --datum posgar2007
+
+      - name: 3 · Padrón del Catastro Minero (best-effort)
+        continue-on-error: true
+        run: python -c "from bsj import catastro; catastro.descargar_padron('$OUT/catastro')"
+
+      - name: 4 · Cruce boletín ↔ catastro
+        run: python -m bsj.cruce "$OUT"
+
+      - name: 5 · Sociedades / entramado
+        run: python -m bsj.sociedades "$OUT"
+
+      - name: 6 · Análisis histórico
+        run: python -m bsj.historico "$OUT"
+
+      - name: 7 · Padrón SIM Producción (best-effort)
+        continue-on-error: true
+        run: python -m bsj.sim "$OUT"
+
+      - name: 8 · Informe avanzado
+        run: python -m bsj.informe "$OUT"
+
+      - name: Commit de datos actualizados
+        run: |
+          git config user.name  "boletin-minero-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A out_hist
+          if git diff --cached --quiet; then
+            echo "Sin cambios esta semana."
+          else
+            git commit -m "Datos: actualización semanal $(date +%F)"
+            git push
+          fi
+
+      - name: Avisar si el Boletín no se pudo leer
+        if: steps.boletin.outcome == 'failure'
+        run: |
+          echo "::error::El paso del Boletín falló (mirror caído o guardián activado). Se publicaron igual Catastro/SIM; el modelo del boletín quedó como estaba."
+          exit 1

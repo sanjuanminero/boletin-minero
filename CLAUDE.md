@@ -38,6 +38,11 @@ planilla Excel. Incluye una app de mapa (`mapa_catastro_minero.html`, Leaflet + 
 - `bsj/pipeline.py`  — orquesta un PDF suelto (legado).
 - `escanear.py`      — **orquestador principal**: escanea un rango de fechas → modelo.json + geojson + xlsx + calendario.
 - `actualizar.ps1`   — **corrida diaria** (Programador de tareas, tarea `BoletinMinero-Diario` 07:00): encadena escanear→reproyectar→descargar_padron→cruce sobre `out_<año>`. Logs en `logs/`. Incremental por caché de PDF/OCR.
+- `.github/workflows/actualizar-semanal.yml` — **actualización semanal en la nube** (GitHub Actions,
+  lunes 10:00 UTC = 07:00 SJ, o a mano con "Run workflow"): misma cadena que `actualizar.ps1` pero con
+  `escanear.py --incremental` (reusa `calendario_minero.json` + `out_hist/ocr/`, versionado en git;
+  sólo baja ediciones nuevas) y commitea `out_hist` a main. El sitio se publica en **Cloudflare Pages**
+  conectado al repo (redeploy automático en cada push). Guardián: si el modelo cae >10% no se pisa.
 - `visor.html`       — **visor nuevo**: mapa + panel de expedientes + filtros año/mes/tipo/búsqueda + resumen anual (carga modelo.json). Tiene control de capas con el **padrón del catastro** (GeoJSON local de `out_2026/catastro/`, lazy + clickeable). OJO: el navegador no puede pegarle al GeoServer por CORS → el padrón se baja server-side.
 - `scan_junio.py`, `mapa_catastro_minero.html` — versiones viejas (formato "pedimento" suelto), superadas por `escanear.py`/`visor.html`.
 

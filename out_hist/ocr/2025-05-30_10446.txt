@@ -1,0 +1,68 @@
+Boletín Oficial
+
+EDICTOS DE MINAS
+
+EDICTO DE MENSURA
+
+Expediente N* 1124-299-B-2021
+El Director del Registro Minero y Catastro del Ministerio de Minería comunica que se ha presentado
+la empresa GWK MINERALS S.A, solicitando Mensura de la mina “TAMBO SUR IV”, en el Dpto. de
+
+Iglesia; se encuentra en las siguientes coordenadas:
+
+PLANILLA DE COORDENADAS GAUSS KRUGER PGA 94
+
+VERTICE x Y
+LL 6801850.00 2430550.00
+COORDENADAS PERIMETRO- GAUSS KRUGER PGA 94
+VERTICES PLANAS X PLANAS Y
+vi 6802742.13 2429260.88
+vz 6802742.13 2435110.86
+V3 6801742.14 2435110.86
+va 6801742.14 2429260.88
+PLANILLA DE COORDENADAS GAUSS KRUGER — PGA 94
+PERTENENCIA 1 PERTENENCIA 2
+VERTICE x Y VERTICE x Y
+1 6802742.13 | 2429260.89 1 6802742.13 | 2430260.89
+2 6802742.13 | 2430260.89 2 6802742.13 | 2431260.89
+3 6801742.13 | 2430260.89 3 6801742.13 | 2431260.89
+4 6801742.13 | 2429260.89 4 6801742.13 | 2430260.89
+SUPERFICIE: 100Has SUPERFICIE 100 Has.
+PERTENENCIA 3 PERTENENCIA 4
+VERTICE a Y VERTICE x Y
+1 6802742.13 | 2431260.89 1 6802742.13 | 2432260.89
+2 6802742.13 | 2432260.89 2 6802742.13 | 2433260.89
+3 6801742.13 | 2432260.89 3 6801742.13 | 2433260.89
+4 6801742.13 | 2431260.89 4 6801742.13 | 2432260.89
+SUPERFICIE: 100Has SUPERFICIE: 100Has
+PERTENENCIA 5 PERTENENCIA 6
+VERTICE x Y VERTICE x Y
+1 6802742.13 | 2433260.89 1 6802742.13 | 2434260.89
+2 6802742.13 | 2434260.89 2 6802742.13 | 2435110.89
+3 6801742.13 | 2434260.89 3 6801742.13 | 2435110.89
+4 6801742.13 | 2433260.89 4 6801742.13 | 2434260.89
+SUPERFICIE: 100Has. SUPERFICIE: 85 Has.
+
+Área comprendida: 585,00 Has.
+
+Observaciones: Se registran las coordenadas de los vértices que conforman el
+perímetro de la mina de autos. Se tienen presentes, las coordenadas de cada una
+de las 6 pertenencias consignadas en fs. 57/62 y Labor Legal denunciada a fs. 47/41
+respectivamente, las que verificadas al momento de las operaciones de mensuras se
+procederá a la registración definitiva, conforme al Código de Minería y Código de
+Procedimientos Mineros.
+
+Del mismo modo se notifica que los colindantes de autos son los siguientes
+derechos mineros: MANIFESTACION: Exp. 1124-054-1-2022 “GIRASOL”, Exp. 1124-
+188-R-2007 “TAMBO SUR”, Exp. 1124-425330-K-2000 “SARMIENTO 2”.
+Por Res. N*183-ddm-24, Art. 1, publíquese por tres veces en el término de quince
+días, cartel de aviso en la puerta de la oficina. Acrediten la peticionante en el término
+de treinta (30) días de haber efectuado la publicación ordenada bajo apercibimiento
+de tener por no presentados el pedido de mensura y caducar sus derechos.
+
+San Juan, 17 de Diciembre del 2.024. -
+
+MINISTERIO DE MINERÍA
+
+N” 12.545 Mayo 30-Junio 06-12 $ 9.030.-
+San Juan, Viernes 30 de Mayo de 2025 Pág. 280.357
