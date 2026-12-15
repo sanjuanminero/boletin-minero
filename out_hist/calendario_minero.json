@@ -11744,5 +11744,33 @@
     "paginas": 80,
     "minas": true,
     "eventos": 1
+  },
+  {
+    "fecha": "2026-12-04",
+    "item_id": "10815",
+    "paginas": 76,
+    "minas": true,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-12-09",
+    "item_id": "10816",
+    "paginas": 84,
+    "minas": true,
+    "eventos": 3
+  },
+  {
+    "fecha": "2026-12-10",
+    "item_id": "10817",
+    "paginas": 48,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-12-11",
+    "item_id": "10818",
+    "paginas": 72,
+    "minas": false,
+    "eventos": 0
   }
 ]
