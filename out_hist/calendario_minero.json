@@ -11772,5 +11772,40 @@
     "paginas": 72,
     "minas": false,
     "eventos": 0
+  },
+  {
+    "fecha": "2026-12-14",
+    "item_id": "10819",
+    "paginas": 44,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-12-15",
+    "item_id": "10820",
+    "paginas": 64,
+    "minas": false,
+    "eventos": 0
+  },
+  {
+    "fecha": "2026-12-16",
+    "item_id": "10821",
+    "paginas": 64,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-12-17",
+    "item_id": "10822",
+    "paginas": 88,
+    "minas": true,
+    "eventos": 1
+  },
+  {
+    "fecha": "2026-12-18",
+    "item_id": "10823",
+    "paginas": 84,
+    "minas": false,
+    "eventos": 0
   }
 ]

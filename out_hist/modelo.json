@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generado": "2026-12-15T07:34:16+00:00",
+    "generado": "2026-12-21T19:48:24+00:00",
     "desde": "2020-01-01",
-    "hasta": "2026-12-15",
+    "hasta": "2026-12-21",
     "datum": "posgar2007",
-    "n_ediciones": 1706,
-    "n_ediciones_con_minas": 832,
-    "n_expedientes": 854,
+    "n_ediciones": 1711,
+    "n_ediciones_con_minas": 835,
+    "n_expedientes": 855,
     "calendario": [
       {
         "fecha": "2020-01-02",
@@ -11781,6 +11781,41 @@
         "paginas": 72,
         "minas": false,
         "eventos": 0
+      },
+      {
+        "fecha": "2026-12-14",
+        "item_id": "10819",
+        "paginas": 44,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-12-15",
+        "item_id": "10820",
+        "paginas": 64,
+        "minas": false,
+        "eventos": 0
+      },
+      {
+        "fecha": "2026-12-16",
+        "item_id": "10821",
+        "paginas": 64,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-12-17",
+        "item_id": "10822",
+        "paginas": 88,
+        "minas": true,
+        "eventos": 1
+      },
+      {
+        "fecha": "2026-12-18",
+        "item_id": "10823",
+        "paginas": 84,
+        "minas": false,
+        "eventos": 0
       }
     ],
     "tipos": {
@@ -11795,10 +11830,10 @@
       "caducidad": "Caducidad",
       "otro": "Otro / sin clasificar"
     },
-    "catastro_features": 7100,
+    "catastro_features": 7108,
     "cruce": {
-      "total": 854,
-      "expediente": 665,
+      "total": 855,
+      "expediente": 666,
       "nombre_mina": 31,
       "espacial": 129,
       "sin_match": 29
@@ -28614,13 +28649,13 @@
       "catastro": {
         "match_metodo": "espacial",
         "match_confianza": "baja",
-        "capa": "manifestaciones",
-        "expediente": "1124-000205-2026-EXP-MANIF",
-        "denominacion": "AURORA",
+        "capa": "permisos",
+        "expediente": "1124-546184-1994-EXP",
+        "denominacion": null,
         "titular": null,
         "minerales": null,
         "tipo_yacimiento": null,
-        "sup_reg_ha": 666.0423,
+        "sup_reg_ha": 666.233,
         "cantidad_pertenencias": null,
         "departamento": null,
         "fechaInscripcion": null,
@@ -48226,13 +48261,13 @@
       "catastro": {
         "match_metodo": "espacial",
         "match_confianza": "baja",
-        "capa": "proyectos",
-        "expediente": "",
+        "capa": "permisos",
+        "expediente": "1124-000149-2023-EXP-CATEO",
         "denominacion": null,
         "titular": null,
         "minerales": null,
         "tipo_yacimiento": null,
-        "sup_reg_ha": null,
+        "sup_reg_ha": 4575.4024,
         "cantidad_pertenencias": null,
         "departamento": null,
         "fechaInscripcion": null,
@@ -48240,10 +48275,6 @@
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
         "poligono_wgs84": [
-          [
-            -70.204,
-            -31.3334
-          ],
           [
             -70.204,
             -31.3321
@@ -48267,10 +48298,14 @@
           [
             -70.204,
             -31.3334
+          ],
+          [
+            -70.204,
+            -31.3321
           ]
         ],
         "centroide": [
-          -31.340657142857143,
+          -31.340471428571426,
           -70.13257142857142
         ],
         "linea_wgs84": null
@@ -49022,16 +49057,16 @@
       "catastro": {
         "match_metodo": "espacial",
         "match_confianza": "baja",
-        "capa": "manifestaciones",
-        "expediente": "1124-546450-1994-EXP",
-        "denominacion": "NEVADA II",
-        "titular": "MIRANDA S.A.",
-        "minerales": "Cobre - Oro - Plata",
-        "tipo_yacimiento": "Diseminado",
-        "sup_reg_ha": 1797.8033,
-        "cantidad_pertenencias": 18,
-        "departamento": "Iglesia",
-        "fechaInscripcion": "2022-02-25T00:00:00Z",
+        "capa": "permisos",
+        "expediente": "1124-338812-1992-EXP",
+        "denominacion": null,
+        "titular": null,
+        "minerales": null,
+        "tipo_yacimiento": null,
+        "sup_reg_ha": 1797.8057,
+        "cantidad_pertenencias": null,
+        "departamento": null,
+        "fechaInscripcion": null,
         "fechaResolucionMensura": null,
         "fechaInscripcionMensura": null,
         "numeroInscripcionMensura": null,
@@ -170506,9 +170541,10 @@
           "tipo_label": "Edicto de mensura",
           "etapa": "constitucion",
           "fechas": [
-            "2026-12-02"
+            "2026-12-02",
+            "2026-12-16"
           ],
-          "apariciones": 1,
+          "apariciones": 2,
           "anios": [
             "2026"
           ],
@@ -170569,6 +170605,180 @@
       }
     },
     {
+      "clave": "1124-593-B-08",
+      "expediente": "1124-593-B-08",
+      "departamento": "Calingasta",
+      "datum": "posgar2007",
+      "titulares": [
+        {
+          "nombre": "Abraplata Argentina S.A.U",
+          "desde": "2026-12-17",
+          "hasta": null
+        }
+      ],
+      "titular_actual": "Abraplata Argentina S.A.U",
+      "minerales": [
+        "plata"
+      ],
+      "minas": [
+        "AMARILLA"
+      ],
+      "mina": "AMARILLA",
+      "agrimensores": [],
+      "superficie_ha": null,
+      "n_vertices": 7,
+      "n_vertices_ocr": 36,
+      "vertices_gk": [
+        [
+          6607471.62,
+          2388946.33
+        ],
+        [
+          6607496.62,
+          2391423.52
+        ],
+        [
+          6607509.08,
+          2392657.86
+        ],
+        [
+          6608149.78,
+          2393892.19
+        ],
+        [
+          6612905.62,
+          2392937.23
+        ],
+        [
+          6612905.61,
+          2390285.02
+        ],
+        [
+          6612157.72,
+          2388954.85
+        ]
+      ],
+      "poligono_wgs84": [
+        [
+          -70.15875628630475,
+          -30.66579273589522
+        ],
+        [
+          -70.13291051450808,
+          -30.665795174342367
+        ],
+        [
+          -70.1200319584866,
+          -30.665794443479488
+        ],
+        [
+          -70.10708887134992,
+          -30.660126717852936
+        ],
+        [
+          -70.11655817515748,
+          -30.617151397624784
+        ],
+        [
+          -70.1442134432761,
+          -30.61691112396221
+        ],
+        [
+          -70.15816363829354,
+          -30.623533053974413
+        ]
+      ],
+      "centroide": [
+        -30.645014949590202,
+        -70.13396041248235
+      ],
+      "estado": "edicto_mensura",
+      "estado_label": "Edicto de mensura",
+      "eventos": [
+        {
+          "tipo": "edicto_mensura",
+          "tipo_label": "Edicto de mensura",
+          "etapa": "constitucion",
+          "fechas": [
+            "2026-12-17"
+          ],
+          "apariciones": 1,
+          "anios": [
+            "2026"
+          ],
+          "meses": [
+            "2026-12"
+          ]
+        }
+      ],
+      "anios": [
+        "2026"
+      ],
+      "meses": [
+        "2026-12"
+      ],
+      "catastro": {
+        "match_metodo": "expediente",
+        "match_confianza": "alta",
+        "capa": "manifestaciones",
+        "expediente": "1124-000593-2008-EXP",
+        "denominacion": "AMARILLA",
+        "titular": "Dina Myriam Elizondo - Hugo Arturo Bosque",
+        "minerales": "Cobre - Oro",
+        "tipo_yacimiento": "Diseminado",
+        "sup_reg_ha": 2367.4493,
+        "cantidad_pertenencias": 24,
+        "departamento": "Calingasta",
+        "fechaInscripcion": "2008-12-22T00:00:00Z",
+        "fechaResolucionMensura": null,
+        "fechaInscripcionMensura": null,
+        "numeroInscripcionMensura": null,
+        "poligono_wgs84": [
+          [
+            -70.1581,
+            -30.6168
+          ],
+          [
+            -70.1166,
+            -30.6171
+          ],
+          [
+            -70.1165,
+            -30.6463
+          ],
+          [
+            -70.1071,
+            -30.6463
+          ],
+          [
+            -70.1071,
+            -30.6658
+          ],
+          [
+            -70.1588,
+            -30.6658
+          ],
+          [
+            -70.1588,
+            -30.6597
+          ],
+          [
+            -70.1586,
+            -30.6597
+          ],
+          [
+            -70.1581,
+            -30.6168
+          ]
+        ],
+        "centroide": [
+          -30.643811111111113,
+          -70.13774444444445
+        ],
+        "linea_wgs84": null
+      }
+    },
+    {
       "clave": "243.114-P-87",
       "expediente": "243.114-P-87",
       "departamento": "Calingasta",
@@ -170586,28 +170796,93 @@
       ],
       "minas": [
         "LA PAULITAS Il",
+        "LA PAULITAS ll",
         "tramitada en autos"
       ],
       "mina": "LA PAULITAS Il",
       "agrimensores": [],
       "superficie_ha": null,
-      "n_vertices": 1,
-      "n_vertices_ocr": 1,
+      "n_vertices": 9,
+      "n_vertices_ocr": 51,
       "vertices_gk": [
         [
-          6537345.0,
-          2372595.0
+          6624291.55,
+          2452238.07
+        ],
+        [
+          6623264.9,
+          2452242.54
+        ],
+        [
+          6619555.64,
+          2452258.71
+        ],
+        [
+          6617639.58,
+          2452267.07
+        ],
+        [
+          6617643.35,
+          2453217.3
+        ],
+        [
+          6617650.58,
+          2455038.06
+        ],
+        [
+          6620528.91,
+          2458489.02
+        ],
+        [
+          6621667.47,
+          2459371.04
+        ],
+        [
+          6624303.55,
+          2455117.06
         ]
       ],
       "poligono_wgs84": [
         [
-          -70.3381285629943,
-          -31.29650471398499
+          -69.49761803854301,
+          -30.518290586284447
+        ],
+        [
+          -69.49761864983165,
+          -30.527551084644124
+        ],
+        [
+          -69.49762075867305,
+          -30.561008918028907
+        ],
+        [
+          -69.49762183963158,
+          -30.57829187156003
+        ],
+        [
+          -69.48771575172489,
+          -30.578295359373005
+        ],
+        [
+          -69.46873441133354,
+          -30.57829988021963
+        ],
+        [
+          -69.4326435301755,
+          -30.552462025605205
+        ],
+        [
+          -69.4234064686428,
+          -30.54222242876345
+        ],
+        [
+          -69.46762314195783,
+          -30.518293428458065
         ]
       ],
       "centroide": [
-        -31.29650471398499,
-        -70.3381285629943
+        -30.55052395365965,
+        -69.47451139894598
       ],
       "estado": "edicto_mensura",
       "estado_label": "Edicto de mensura",
@@ -170618,9 +170893,10 @@
           "etapa": "constitucion",
           "fechas": [
             "2026-12-01",
-            "2026-12-09"
+            "2026-12-09",
+            "2026-12-14"
           ],
-          "apariciones": 2,
+          "apariciones": 3,
           "anios": [
             "2026"
           ],
@@ -170638,13 +170914,13 @@
       "catastro": {
         "match_metodo": "espacial",
         "match_confianza": "media",
-        "capa": "manifestaciones",
-        "expediente": "1124-000328-2019-EXP",
-        "denominacion": "FLORENCIA 13",
+        "capa": "proyectos",
+        "expediente": "",
+        "denominacion": null,
         "titular": null,
         "minerales": null,
         "tipo_yacimiento": null,
-        "sup_reg_ha": 610.738,
+        "sup_reg_ha": null,
         "cantidad_pertenencias": null,
         "departamento": null,
         "fechaInscripcion": null,
@@ -170653,29 +170929,105 @@
         "numeroInscripcionMensura": null,
         "poligono_wgs84": [
           [
-            -70.3447,
-            -31.2563
+            -69.4976,
+            -30.5183
           ],
           [
-            -70.3341,
-            -31.2564
+            -69.4676,
+            -30.5183
           ],
           [
-            -70.3348,
-            -31.3105
+            -69.4676,
+            -30.5422
           ],
           [
-            -70.3455,
-            -31.3104
+            -69.4234,
+            -30.5422
           ],
           [
-            -70.3447,
-            -31.2563
+            -69.4234,
+            -30.5525
+          ],
+          [
+            -69.4687,
+            -30.5525
+          ],
+          [
+            -69.4687,
+            -30.5533
+          ],
+          [
+            -69.4685,
+            -30.5535
+          ],
+          [
+            -69.4687,
+            -30.5537
+          ],
+          [
+            -69.4687,
+            -30.5783
+          ],
+          [
+            -69.4976,
+            -30.5783
+          ],
+          [
+            -69.4976,
+            -30.5517
+          ],
+          [
+            -69.5039,
+            -30.5489
+          ],
+          [
+            -69.5015,
+            -30.5449
+          ],
+          [
+            -69.5052,
+            -30.5433
+          ],
+          [
+            -69.5038,
+            -30.5409
+          ],
+          [
+            -69.5002,
+            -30.5425
+          ],
+          [
+            -69.4997,
+            -30.5417
+          ],
+          [
+            -69.4976,
+            -30.5426
+          ],
+          [
+            -69.4976,
+            -30.5357
+          ],
+          [
+            -69.4983,
+            -30.5358
+          ],
+          [
+            -69.4998,
+            -30.5278
+          ],
+          [
+            -69.4976,
+            -30.5275
+          ],
+          [
+            -69.4976,
+            -30.5183
           ]
         ],
         "centroide": [
-          -31.277980000000003,
-          -70.34076
+          -30.54352916666667,
+          -69.48420416666667
         ],
         "linea_wgs84": null
       }
