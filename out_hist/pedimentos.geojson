@@ -36578,6 +36578,60 @@
     {
       "type": "Feature",
       "properties": {
+        "clave": "1124-581-A-24",
+        "expediente": "1124-581-A-24",
+        "titular": "AGUILAR ANDRES ALEJANDRO",
+        "mina": null,
+        "minerales": "",
+        "departamento": null,
+        "estado": "cateo_exploracion",
+        "estado_label": "Permiso de cateo / exploración",
+        "superficie_ha": null,
+        "n_eventos": 1,
+        "meses": "2026-12",
+        "datum": "posgar2007",
+        "centroide_lat": -29.78898,
+        "centroide_lon": -68.785976
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -68.82777548176665,
+              -29.747737471752753
+            ],
+            [
+              -68.82766352054927,
+              -29.812592581731135
+            ],
+            [
+              -68.78322916910928,
+              -29.83829128395459
+            ],
+            [
+              -68.75208859711861,
+              -29.83812292945178
+            ],
+            [
+              -68.75230718558824,
+              -29.749403405925918
+            ],
+            [
+              -68.77279246946608,
+              -29.747731981430736
+            ],
+            [
+              -68.82777548176665,
+              -29.747737471752753
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "clave": "1124-593-B-08",
         "expediente": "1124-593-B-08",
         "titular": "Abraplata Argentina S.A.U",
